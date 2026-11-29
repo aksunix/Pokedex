@@ -1,0 +1,15 @@
+name: Teste Wooting
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: Codigo do perfil Wooting
+        default: 1bd596e9066fbd984d1c0e089a97b0b3d3ba
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests -q && python3 scripts/probe_wooting.py "${{ inputs.code }}"
