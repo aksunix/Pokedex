@@ -1118,10 +1118,7 @@ function dexCard(p, rank, onOpen) {
   const open = el('button', 'dcard-open'); open.type = 'button';
   open.append(dexAvatar(p), el('span', 'dcard-name', p.name), el('span', 'dcard-sub', sub));
   open.onclick = onOpen;
-  const tags = el('div', 'dcard-tags');
-  if (findCrosshair(p)) tags.appendChild(el('span', 'dtag', 'Mira'));
-  if (kbCurrent(p)) tags.appendChild(el('span', 'dtag kb', 'Teclado'));
-  card.append(top, open, tags);
+  card.append(top, open);
   return card;
 }
 
