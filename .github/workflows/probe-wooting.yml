@@ -12,4 +12,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install requests -q && python3 scripts/probe_wooting3.py "${{ inputs.code }}"
+      - run: pip install requests -q && python3 scripts/probe_wooting4.py "${{ inputs.code }}"
