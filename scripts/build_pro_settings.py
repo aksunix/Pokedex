@@ -11,7 +11,7 @@ import requests
 from bs4 import BeautifulSoup
 
 BASE = "https://prosettings.net"
-KEYBOARD_PARSER_VERSION = "7"
+KEYBOARD_PARSER_VERSION = "8"
 UA = "cs2-demo-analyzer-prosettings-sync/1.0 (projeto pessoal; 1 req a cada poucos segundos)"
 FIELDS = {"sensitivity": "sensitivity", "dpi": "dpi", "edpi": "edpi",
           "zoom sensitivity": "zoom_sensitivity", "hz": "hz"}
@@ -125,6 +125,97 @@ def fetch_rest_comments(html, delay, max_pages=8):
         if len(items) < 100:
             break
     return "".join(out)
+
+
+WOOTING_CODE = re.compile(r"(?<![0-9a-f])([0-9a-f]{36})(?![0-9a-f])", re.I)
+# Matriz do Wooting 60HE/80HE (ANSI): (linha, coluna) das teclas de movimento.
+WOOTING_WASD = {(2, 2): "W", (3, 1): "A", (3, 2): "S", (3, 3): "D"}
+
+
+def find_wooting_codes(html):
+    """Codigos de perfil do Wootility (36 hex) citados na pagina do jogador."""
+    found = []
+    for m in WOOTING_CODE.finditer(html):
+        code = m.group(1).lower()
+        if re.search(r"[a-f]", code) and re.search(r"\d", code) and code not in found:
+            found.append(code)
+    return found[:4]
+
+
+def _wooting_mm(v):
+    """Valores em mm vem como decimais (<= 4.0). Perfis em formato antigo guardam inteiros codificados: ignora."""
+    try:
+        f = float(v)
+    except (TypeError, ValueError):
+        return None
+    return round(f, 2) if 0 < f <= 4.0 else None
+
+
+def _fmt(v):
+    return ("%g" % v) if v is not None else ""
+
+
+def fetch_wooting_keyboard(code, profile_url, delay):
+    """Le o perfil do Wootabase (profiles.wooting.io) e devolve o registro de teclado, ou None."""
+    time.sleep(delay)
+    r = S.get(f"https://profiles.wooting.io/fetch-profile/{code}", timeout=30)
+    if r.status_code != 200:
+        return None
+    try:
+        d = r.json()
+    except ValueError:
+        return None
+    d = d.get("data", d) if isinstance(d, dict) else {}
+    an = d.get("analog") or {}
+    base = _wooting_mm(an.get("actPoint"))
+    per_act = {}
+    for c in d.get("customActuations") or []:
+        i, v = c.get("index") or {}, _wooting_mm(c.get("value"))
+        if v is not None:
+            per_act[(i.get("rowNr"), i.get("colNr"))] = v
+    per_rt = {}
+    for c in an.get("perKeyRapidTrigger") or []:
+        i, v = c.get("index") or {}, _wooting_mm((c.get("value") or {}).get("sensitivity"))
+        if v is not None:
+            per_rt[(i.get("rowNr"), i.get("colNr"))] = v
+    rt_global_on = bool(an.get("rapidTrigger"))
+    rt_global = _wooting_mm(an.get("rapidTriggerSensitivity"))
+
+    wasd_act = [per_act.get(k, base) for k in WOOTING_WASD]
+    wasd_rt = [per_rt.get(k, rt_global if rt_global_on else None) for k in WOOTING_WASD]
+    def pick(vals):
+        vals = [v for v in vals if v is not None]
+        return max(set(vals), key=vals.count) if vals else None
+    w_act, w_rt = pick(wasd_act), pick(wasd_rt)
+    if w_act is None and w_rt is None and base is None:
+        return None
+    keys = list(WOOTING_WASD.values())
+    groups = [{
+        "label": "WASD", "actuation": _fmt(w_act), "rapid_trigger": _fmt(w_rt),
+        "rapid_trigger_disabled": w_rt is None and not rt_global_on,
+        "actuation_scope": "Teclas específicas", "rapid_trigger_scope": "Teclas específicas",
+        "actuation_keys": keys, "rapid_trigger_keys": keys,
+    }]
+    if base is not None and base != w_act:
+        groups.append({
+            "label": "Demais teclas", "actuation": _fmt(base),
+            "rapid_trigger": _fmt(rt_global) if rt_global_on else "",
+            "rapid_trigger_disabled": not rt_global_on,
+            "actuation_scope": "Demais teclas", "rapid_trigger_scope": "Demais teclas",
+            "actuation_keys": [], "rapid_trigger_keys": [],
+        })
+    cur = dict(groups[0])
+    if len(groups) > 1:
+        cur["groups"] = groups
+    url = f"https://profiles.wooting.io/profile/{code}"
+    cur.update({
+        "rapid_trigger_activate": "", "rapid_trigger_deactivate": "",
+        "author": "Perfil Wooting", "date": "", "date_iso": dt.date.today().isoformat(),
+        "source_url": profile_url, "evidence_urls": [url], "evidence_url": url,
+        "confidence": "wooting", "status": "Perfil do Wootility", "raw_text": d.get("name") or "",
+        "support_count": 1, "score": 100,
+    })
+    return cur
 
 
 def _comment_date(node):
@@ -316,7 +407,7 @@ def _keyboard_values(text):
 def _is_keyboard_evidence_url(url):
     # Links genéricos de ajuda (por exemplo, a página inicial do Wootility) não são prova do ajuste.
     return bool(re.search(
-        r"(twitch\.tv|clips\.twitch|youtube\.com|youtu\.be|streamable\.com|twitter\.com|x\.com|imgur\.com|gyazo\.com|t\.me|telegram\.org|hltv\.org|cybershoke\.net|steamcommunity\.com)",
+        r"(twitch\.tv|clips\.twitch|youtube\.com|youtu\.be|streamable\.com|twitter\.com|x\.com|imgur\.com|gyazo\.com|t\.me|telegram\.org|hltv\.org|cybershoke\.net|steamcommunity\.com|wooting\.io|wootability\.com|wootabase\.com)",
         url, re.I
     ))
 
@@ -679,6 +770,16 @@ def main():
                 except Exception as e:
                     print("aviso: comentarios extras indisponiveis:", url, e)
                 name, steam, mouse, video, keyboard, viewmodel = parse_player(html, url, extra)
+                try:
+                    for code in find_wooting_codes(html + extra):
+                        wk = fetch_wooting_keyboard(code, url, a.delay)
+                        if wk:
+                            alts = ([keyboard["current"]] if keyboard and keyboard.get("current") else []) + (keyboard or {}).get("alternatives", [])
+                            keyboard = {"current": wk, "alternatives": alts[:3], "scanned_at": dt.date.today().isoformat()}
+                            print(f"[wooting] {name}: codigo {code} -> AP {wk['actuation']} RT {wk['rapid_trigger']}")
+                            break
+                except requests.RequestException as e:
+                    print("aviso: perfil Wooting indisponivel:", url, e)
                 if url in prio_todo:
                     print(f"[prioridade] {url} nome={name!r} steam={'sim' if steam else 'nao'} campos={sorted(mouse)} video={sorted(video)}")
                 if name:

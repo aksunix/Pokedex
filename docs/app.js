@@ -394,7 +394,7 @@ let cardSeq = 0;
 function safeEvidenceUrl(url) {
   try {
     const x = new URL(url);
-    const hosts = ['twitch.tv', 'clips.twitch.tv', 'youtube.com', 'youtu.be', 'streamable.com', 'twitter.com', 'x.com', 'imgur.com', 'gyazo.com', 't.me', 'telegram.me', 'telegram.org', 'hltv.org', 'cybershoke.net', 'steamcommunity.com'];
+    const hosts = ['twitch.tv', 'clips.twitch.tv', 'youtube.com', 'youtu.be', 'streamable.com', 'twitter.com', 'x.com', 'imgur.com', 'gyazo.com', 't.me', 'telegram.me', 'telegram.org', 'hltv.org', 'cybershoke.net', 'steamcommunity.com', 'wooting.io'];
     return x.protocol === 'https:' && hosts.some(h => x.hostname === h || x.hostname.endsWith('.' + h)) ? x.href : null;
   } catch (e) { return null; }
 }
@@ -559,7 +559,7 @@ function renderPlayer(p) {
     }
     const evidenceUrl = safeEvidenceUrl(current.evidence_url || (current.evidence_urls || [])[0]);
     if (evidenceUrl) {
-      const evidenceLink = el('a', 'keyboard-source', 'Abrir prova / referência');
+      const evidenceLink = el('a', 'keyboard-source', /wooting\.io/.test(evidenceUrl) ? 'Ver perfil Wooting' : 'Abrir prova / referência');
       evidenceLink.href = evidenceUrl;
       evidenceLink.target = '_blank';
       evidenceLink.rel = 'noopener noreferrer';
