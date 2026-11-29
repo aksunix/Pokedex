@@ -1246,7 +1246,7 @@ paintChips();
 dexSearch.addEventListener('input', () => { dex.q = dexSearch.value; dex.page = 1; dexClear.hidden = !dexSearch.value; dexRender(); });
 dexSearch.addEventListener('keydown', e => { if (e.key === 'Escape' && dexSearch.value) dexClear.click(); });
 dexClear.onclick = () => { dexSearch.value = ''; dex.q = ''; dex.page = 1; dexClear.hidden = true; dexRender(); dexSearch.focus(); };
-dexSort.onchange = () => { dex.sort = dexSort.value; dex.page = 1; dexRender(); };
+if (dexSort) dexSort.onchange = () => { dex.sort = dexSort.value; dex.page = 1; dexRender(); };
 Promise.all([proSettingsReady, csLinksReady, xhReady, proMetaReady]).then(() => { dex.ready = true; dexRender(); paintFav(); });
 
 route();
