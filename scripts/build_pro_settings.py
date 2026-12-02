@@ -151,6 +151,11 @@ def _wooting_mm(v):
     return round(f, 2) if 0 < f <= 4.0 else None
 
 
+def _as_dict(v):
+    """Alguns perfis trazem bool/None onde se espera um objeto (ex.: value: true)."""
+    return v if isinstance(v, dict) else {}
+
+
 def _fmt(v):
     return ("%g" % v) if v is not None else ""
 
@@ -166,16 +171,20 @@ def fetch_wooting_keyboard(code, profile_url, delay):
     except ValueError:
         return None
     d = d.get("data", d) if isinstance(d, dict) else {}
-    an = d.get("analog") or {}
+    an = _as_dict(d.get("analog"))
     base = _wooting_mm(an.get("actPoint"))
     per_act = {}
     for c in d.get("customActuations") or []:
-        i, v = c.get("index") or {}, _wooting_mm(c.get("value"))
+        if not isinstance(c, dict):
+            continue
+        i, v = _as_dict(c.get("index")), _wooting_mm(c.get("value"))
         if v is not None:
             per_act[(i.get("rowNr"), i.get("colNr"))] = v
     per_rt = {}
     for c in an.get("perKeyRapidTrigger") or []:
-        i, v = c.get("index") or {}, _wooting_mm((c.get("value") or {}).get("sensitivity"))
+        if not isinstance(c, dict):
+            continue
+        i, v = _as_dict(c.get("index")), _wooting_mm(_as_dict(c.get("value")).get("sensitivity"))
         if v is not None:
             per_rt[(i.get("rowNr"), i.get("colNr"))] = v
     rt_global_on = bool(an.get("rapidTrigger"))
