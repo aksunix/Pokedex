@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-03",
  "top": [
   {
    "nick": "TenZ",
@@ -132,11 +132,6 @@
    "nick": "Twistzz",
    "slug": "twistzz",
    "team": "FaZe Clan"
-  },
-  {
-   "nick": "jL",
-   "slug": "jl",
-   "team": "Team Vitality"
   },
   {
    "nick": "w0nderful",
@@ -731,7 +726,7 @@
   {
    "nick": "Moose",
    "slug": "moose",
-   "team": "QoR"
+   "team": "YFP Gaming"
   },
   {
    "nick": "b1st",
@@ -1102,11 +1097,6 @@
    "nick": "levi",
    "slug": "levi-brazilian",
    "team": "Imperial Esports"
-  },
-  {
-   "nick": "isak",
-   "slug": "isak",
-   "team": "Metizport"
   },
   {
    "nick": "eraa",
@@ -1641,7 +1631,7 @@
   {
    "nick": "Zellsis",
    "slug": "zellsis",
-   "team": "Cloud9"
+   "team": "Sentinels"
   },
   {
    "nick": "steel",
@@ -1981,7 +1971,7 @@
   {
    "nick": "Snappi",
    "slug": "snappi",
-   "team": "Ninjas in Pyjamas"
+   "team": "HEROIC"
   },
   {
    "nick": "Luken",
@@ -2569,11 +2559,6 @@
    "team": "Sangal"
   },
   {
-   "nick": "Dragon",
-   "slug": "dragon",
-   "team": "Metizport"
-  },
-  {
    "nick": "Chay",
    "slug": "chay",
    "team": "RED Canids"
@@ -3024,11 +3009,6 @@
    "team": "Drama Esports"
   },
   {
-   "nick": "L00m1",
-   "slug": "l00m1",
-   "team": "Metizport"
-  },
-  {
    "nick": "nestee",
    "slug": "nestee",
    "team": "500 Rush"
@@ -3069,14 +3049,9 @@
    "team": "Nemiga Gaming"
   },
   {
-   "nick": "riskyb0b",
-   "slug": "riskyb0b",
-   "team": "Nemiga Gaming"
-  },
-  {
    "nick": "1eer",
    "slug": "1eer",
-   "team": "Nemiga Gaming"
+   "team": "PRIVATE"
   },
   {
    "nick": "majky",
@@ -3606,7 +3581,7 @@
   {
    "nick": "sowalio",
    "slug": "sowalio",
-   "team": "Nemiga Gaming"
+   "team": "PRIVATE"
   },
   {
    "nick": "jresy",

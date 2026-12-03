@@ -240,6 +240,7 @@
   "beyaz": "2026-11-11",
   "beyn": "2026-11-11",
   "biank": "2026-11-11",
+  "biazik": "2026-12-03",
   "bibiahn": "2026-11-11",
   "bibooaf": "2026-11-11",
   "bibu": "2026-11-11",
@@ -1408,6 +1409,7 @@
   "mizu": "2026-11-11",
   "ml7": "2026-11-11",
   "mlhzin": "2026-11-11",
+  "mmonch": "2026-12-03",
   "mo0n": "2026-11-11",
   "moco": "2026-11-11",
   "moddii": "2026-11-11",
@@ -1677,7 +1679,7 @@
   "poka": "2026-11-12",
   "pokamolodoy": "2026-11-12",
   "poko": "2026-11-12",
-  "polbandana": "2026-11-02",
+  "polbandana": "2026-12-03",
   "pollo": "2026-11-12",
   "pollofn": "2026-11-12",
   "pollu": "2026-11-12",
@@ -2080,6 +2082,7 @@
   "stfn": "2026-11-12",
   "stizo": "2026-11-12",
   "stompy": "2026-11-12",
+  "stonezy": "2026-12-03",
   "stormen": "2026-11-12",
   "stormyrite": "2026-11-12",
   "story": "2026-11-12",
@@ -2412,6 +2415,7 @@
   "yacine": "2026-11-12",
   "yami": "2026-11-12",
   "yamzzi": "2026-11-12",
+  "yasiek": "2026-12-03",
   "yasir": "2026-11-12",
   "yassa": "2026-11-12",
   "yassien": "2026-11-16",
@@ -13433,7 +13437,7 @@
   },
   "polbandana": {
    "faceit": {
-    "elo": 3289,
+    "elo": 3545,
     "name": "Polbandana",
     "skill_level": 10,
     "url": "https://www.faceit.com/ru/players/Polbandana"
@@ -16222,6 +16226,15 @@
     "url": "https://www.faceit.com/ru/players/stompy666"
    },
    "name": "Stompy"
+  },
+  "stonezy": {
+   "faceit": {
+    "elo": 1989,
+    "name": "KAMEHb-",
+    "skill_level": 9,
+    "url": "https://www.faceit.com/ru/players/KAMEHb-"
+   },
+   "name": "stonezy"
   },
   "stormyrite": {
    "faceit": {
