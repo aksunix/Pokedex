@@ -1,4 +1,4 @@
-  /* SetupDex: tema escuro (padrão do :root) e tema claro coral/creme/lima */
+  /* Pokédex: tema escuro (padrão do :root) e tema claro coral/creme/lima */
   :root {
     --md-primary: #D9F23A; --md-on-primary: #1B1B1B;
     --md-primary-container: #46510F; --md-on-primary-container: #EEFA9A;
@@ -498,7 +498,7 @@
     * { transition: none !important; }
     .linear.indeterminate .bar { animation: none; left: 0; width: 100%; opacity: .5; }
   }
-  /* ===== SetupDex: visual de "dex" (painéis com contorno, sombra dura e destaque em lima) ===== */
+  /* ===== Pokédex: visual de "dex" (painéis com contorno, sombra dura e destaque em lima) ===== */
   body { background: var(--sd-page); }
   .appbar { height: 76px; padding: 0 20px; background: transparent; border-bottom: 0; color: var(--sd-on-page); }
   .brand { transform: rotate(-2deg); }
@@ -603,9 +603,9 @@
   }
   @media (max-width: 480px) { .brand svg { width: 34px; height: 34px; } }
 
-  /* SetupDex: grade de jogadores, abas da demo e detalhe */
+  /* Pokédex: grade de jogadores, abas da demo e detalhe */
   .side a { border: 2.5px solid var(--sd-border, #1B1B1B); border-radius: 16px; font-weight: 600; }
-  /* SetupDex: catálogo de jogadores, painel de detalhe e abas da demo */
+  /* Pokédex: catálogo de jogadores, painel de detalhe e abas da demo */
   .dex { display: flex; gap: 20px; align-items: flex-start; }
   .dex-main { flex: 1; min-width: 0; }
   .dex-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 16px; }

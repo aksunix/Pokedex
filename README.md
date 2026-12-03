@@ -1,4 +1,4 @@
-# SetupDex
+# CS2 Pokédex
 
 Catálogo de setups de CS2 com visual de "dex". Extrai a mira (crosshair code) e os comandos de viewmodel de cada jogador de um demo do CS2, e permite
 pesquisar o perfil de jogadores profissionais (mira, mouse, vídeo e CFG).

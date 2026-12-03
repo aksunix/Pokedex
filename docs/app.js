@@ -1015,7 +1015,7 @@ function goHome() {
 }
 document.querySelectorAll('.side a[data-page="demo"]').forEach(a => a.addEventListener('click', () => { demoTab('demo'); goHome(); }));
 
-// ---------- SetupDex: catálogo de jogadores, favoritos e abas da demo ----------
+// ---------- Pokédex: catálogo de jogadores, favoritos e abas da demo ----------
 const dexSearch = document.getElementById('dexSearch'), dexClear = document.getElementById('dexClear');
 const dexGrid = document.getElementById('dexGrid'), dexPages = document.getElementById('dexPages'), dexCount = document.getElementById('dexCount');
 const dexSort = document.getElementById('dexSort'), dexChips = document.getElementById('dexChips');
@@ -1211,7 +1211,7 @@ function paintFav() {
   if (!dex.ready) return;
   favGrid.innerHTML = '';
   const idx = buildIndex(), l = favKeys().map(k => idx.find(p => p.key === k)).filter(Boolean);
-  if (!l.length) { favGrid.appendChild(el('p', 'dex-empty', 'Nenhum favorito ainda. Toque na estrela de um jogador no SetupDex para guardá-lo aqui.')); return; }
+  if (!l.length) { favGrid.appendChild(el('p', 'dex-empty', 'Nenhum favorito ainda. Toque na estrela de um jogador na Pokédex para guardá-lo aqui.')); return; }
   l.forEach((p, i) => favGrid.appendChild(dexCard(p, dexNum(p), () => { location.hash = '#/inicio'; dexSelect(p, true); })));
 }
 function demoTab(t) {
