@@ -344,6 +344,7 @@ const MOUSE_FIELDS = [
 
 const VIDEO_FIELDS = [['resolution', 'Resolução'], ['screen_height', 'cl_crosshair_screen_height']];
 const DEMO_RESOLUTIONS = {
+  480: '640x480',
   600: '800x600',
   720: '1280x720',
   768: '1024x768',
@@ -356,8 +357,18 @@ const DEMO_RESOLUTIONS = {
   1080: '1920x1080',
   1200: '1600x1200',
   1440: '2560x1440',
+  1600: '2560x1600',
+  1800: '3200x1800',
   2160: '3840x2160',
 };
+
+// A altura sozinha nao define a largura (1080 pode ser 1920x1080, 1440x1080, 1728x1080...).
+// Se o perfil profissional traz uma resolucao com a mesma altura, ela e mais precisa que a tabela.
+function resolutionFor(screenHeight, proResolution) {
+  const m = /^(\d{3,5})\s*[x×]\s*(\d{3,5})$/i.exec(String(proResolution || '').trim());
+  if (m && Number(m[2]) === screenHeight) return m[1] + 'x' + m[2];
+  return DEMO_RESOLUTIONS[screenHeight] || (screenHeight + 'p');
+}
 
 const PRO_LABELS = { zoom_sensitivity: 'Zoom' };
 const KEYBOARD_FIELDS = [
@@ -411,7 +422,7 @@ function renderPlayer(p) {
   const hasKeyboard = !!(keyboardCurrent && (keyboardCurrent.actuation || keyboardCurrent.rapid_trigger || keyboardCurrent.rapid_trigger_disabled || (keyboardCurrent.groups && keyboardCurrent.groups.length)));
   // A resolução vem do cl_crosshair_screen_height (não é exibido): 960 -> 1280x960, 1080 -> 1920x1080...
   const videoInfo = screenHeight !== null
-    ? { resolution: DEMO_RESOLUTIONS[screenHeight] || (mouse && mouse.resolution) || (screenHeight + 'p'), screen_height: String(screenHeight) }
+    ? { resolution: resolutionFor(screenHeight, mouse && mouse.resolution), screen_height: String(screenHeight) }
     : (mouse && mouse.resolution ? { resolution: mouse.resolution } : null);
   const hasMouse = !!(mouse && MOUSE_FIELDS.some(([k]) => mouse[k]));
   const hasVideo = !!videoInfo;

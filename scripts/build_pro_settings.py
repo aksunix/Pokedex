@@ -751,6 +751,7 @@ def main():
     print(f"{len(urls)} jogadores no sitemap; {len(prio_todo)} prioritarios; {len(todo)} para buscar agora")
     no_mouse_logged = 0
     steam_ok = True
+    failures = []  # (url, erro) de jogadores que falharam; nao derrubam a execucao
 
     # tenta resolver SteamIDs que ficaram pendentes por limite do Steam em execucoes anteriores
     for url, info in list(data["pending"].items())[:150]:
@@ -823,8 +824,13 @@ def main():
                 data.setdefault("keyboard_done", {})[url] = today.isoformat()
                 data.setdefault("viewmodel_done", {})[url] = today.isoformat()
                 data.setdefault("keyboard_parser_version", {})[url] = KEYBOARD_PARSER_VERSION
+            except (Blocked, KeyboardInterrupt):
+                raise
             except requests.RequestException as e:
                 print("erro (pulando):", url, e)
+            except Exception as e:  # dado inesperado em um perfil: registra e segue para o proximo
+                failures.append((url, f"{type(e).__name__}: {e}"))
+                print(f"::warning::falha ao processar {url}: {type(e).__name__}: {e}")
             if i % 50 == 0:
                 print(i, "paginas")
     except Blocked as e:
@@ -843,6 +849,15 @@ def main():
         "| com limites RT separados:", sum(1 for v in keyboard_profiles if v.get("rapid_trigger_activate") or v.get("rapid_trigger_deactivate")),
         "| com RT desativado:", sum(1 for v in keyboard_profiles if v.get("rapid_trigger_disabled"))
     )
+    if failures:
+        print(f"{len(failures)} jogador(es) com erro de processamento (ficam para a proxima execucao):")
+        for url, err in failures[:20]:
+            print("  -", url, err)
+        # poucas falhas isoladas sao toleradas; muitas indicam mudanca no site de origem
+        if len(failures) > max(5, len(todo) // 20):
+            print("::error::muitas falhas de processamento; verifique se o formato do site mudou")
+            return 1
+    return 0
 
 
 if __name__ == "__main__":
