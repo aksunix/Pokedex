@@ -11,7 +11,7 @@ import requests
 from bs4 import BeautifulSoup
 
 BASE = "https://prosettings.net"
-KEYBOARD_PARSER_VERSION = "8"
+KEYBOARD_PARSER_VERSION = "9"
 UA = "cs2-demo-analyzer-prosettings-sync/1.0 (projeto pessoal; 1 req a cada poucos segundos)"
 FIELDS = {"sensitivity": "sensitivity", "dpi": "dpi", "edpi": "edpi",
           "zoom sensitivity": "zoom_sensitivity", "hz": "hz"}
@@ -262,21 +262,22 @@ def _setting_number(text, patterns):
     for pattern in patterns:
         m = re.search(pattern, text, re.I)
         if m:
-            return m.group(1).replace(",", ".")
+            num = m.group(1).replace(",", ".")
+            return "0" + num if num.startswith(".") else num
     return ""
 
 
 def _setting_scope(text, setting):
     lower = text.lower()
     own_pattern = (
-        r"\b(?:actuation(?:\s+point)?|action\s+point|act|ap)\b"
+        r"\b(?:actuation(?:\s+point)?|activation\s+point|action\s+point|act|ap)\b"
         if setting == "actuation" else
         r"\b(?:rapid(?:\s*trigger)?|rt)\b"
     )
     other_pattern = (
         r"\b(?:rapid(?:\s*trigger)?|rt)\b"
         if setting == "actuation" else
-        r"\b(?:actuation(?:\s+point)?|action\s+point|act|ap)\b"
+        r"\b(?:actuation(?:\s+point)?|activation\s+point|action\s+point|act|ap)\b"
     )
     chunks = re.split(r"[|;\n]+", lower)
     chunk = next((part for part in chunks if re.search(own_pattern, part)), lower)
@@ -336,14 +337,14 @@ def _setting_scope(text, setting):
 
 def _keyboard_values_basic(text):
     actuation = _setting_number(text, [
-        r"\b(?:actuation(?:\s+point)?|action\s+point|act|ap)(?:\s*(?:[:=\-~]|is|at|to|of|set\s+to|set\s+at|around|about)\s*|\s+)(\d+(?:[.,]\d+)?)",
-        r"\b(\d+(?:[.,]\d+)?)\s*mm?\s*(?:actuation(?:\s+point)?|action\s+point|act)\b",
-        r"\b(\d+(?:[.,]\d+)?)\s*(?:actuation(?:\s+point)?|action\s+point|act)\b",
+        r"\b(?:actuation(?:\s+point)?|activation\s+point|action\s+point|act|ap)(?:\s*(?:[:=\-~–—−]|is|at|to|of|set\s+to|set\s+at|around|about)\s*|\s+)(\d*[.,]?\d+)",
+        r"(?<![\d.,])(\d*[.,]?\d+)\s*mm?\s*(?:actuation(?:\s+point)?|activation\s+point|action\s+point|act)\b",
+        r"(?<![\d.,])(\d*[.,]?\d+)\s*(?:actuation(?:\s+point)?|activation\s+point|action\s+point|act)\b",
     ])
     rapid = _setting_number(text, [
-        r"\b(?:rapid(?:\s*trigger)?|rt)(?:\s*(?:[:=\-~]|is|at|to|of|set\s+to|set\s+at|around|about)\s*|\s+)(\d+(?:[.,]\d+)?)",
-        r"\b(\d+(?:[.,]\d+)?)\s*mm?\s*(?:rapid(?:\s*trigger)?|rt)\b",
-        r"\b(\d+(?:[.,]\d+)?)\s*(?:rapid(?:\s*trigger)?|rt)\b",
+        r"\b(?:rapid(?:\s*trigger)?|rt)(?:\s*(?:[:=\-~–—−]|is|at|to|of|set\s+to|set\s+at|around|about)\s*|\s+)(\d*[.,]?\d+)",
+        r"(?<![\d.,])(\d*[.,]?\d+)\s*mm?\s*(?:rapid(?:\s*trigger)?|rt)\b",
+        r"(?<![\d.,])(\d*[.,]?\d+)\s*(?:rapid(?:\s*trigger)?|rt)\b",
     ])
     rapid_disabled = bool(re.search(
         r"\b(?:no|without|disabled|off|not\s+using|does\s+not\s+use|doesn't\s+use)\s+(?:rapid(?:\s*trigger)?|rt)\b"
@@ -356,14 +357,14 @@ def _keyboard_values_basic(text):
     act_scope, act_keys = _setting_scope(text, "actuation") if actuation else ("Não informado", [])
     rapid_scope, rapid_keys = _setting_scope(text, "rapid_trigger") if rapid or rapid_disabled else ("Não informado", [])
     activate = _setting_number(text, [
-        r"\b(?:rapid(?:\s*trigger)?|rt)\s*[:=]?\s*(\d+(?:[.,]\d+)?)\s*(?:mm\s*)?(?:activate|activation)\b",
-        r"\b(?:activate|activation)\s*[:=]?\s*(\d+(?:[.,]\d+)?)",
-        r"\b(\d+(?:[.,]\d+)?)\s*(?:mm\s*)?(?:activate|activation)\b",
+        r"\b(?:rapid(?:\s*trigger)?|rt)\s*[:=]?\s*(\d*[.,]?\d+)\s*(?:mm\s*)?(?:activate|activation)\b",
+        r"\b(?:activate|activation)\s*[:=]?\s*(\d*[.,]?\d+)",
+        r"(?<![\d.,])(\d*[.,]?\d+)\s*(?:mm\s*)?(?:activate|activation)\b",
     ])
     deactivate = _setting_number(text, [
-        r"\b(?:rapid(?:\s*trigger)?|rt)\s*[:=]?\s*(\d+(?:[.,]\d+)?)\s*(?:mm\s*)?(?:deactivate|deactivation)\b",
-        r"\b(?:deactivate|deactivation)\s*[:=]?\s*(\d+(?:[.,]\d+)?)",
-        r"\b(\d+(?:[.,]\d+)?)\s*(?:mm\s*)?(?:deactivate|deactivation)\b",
+        r"\b(?:rapid(?:\s*trigger)?|rt)\s*[:=]?\s*(\d*[.,]?\d+)\s*(?:mm\s*)?(?:deactivate|deactivation)\b",
+        r"\b(?:deactivate|deactivation)\s*[:=]?\s*(\d*[.,]?\d+)",
+        r"(?<![\d.,])(\d*[.,]?\d+)\s*(?:mm\s*)?(?:deactivate|deactivation)\b",
     ])
     if rapid and re.search(r"activate\s*(?:\+|and|&)\s*deactivate", text, re.I):
         activate = activate or rapid

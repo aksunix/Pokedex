@@ -11565,7 +11565,7 @@
       "evidence_urls": [
        "https://www.twitch.tv/deko/clip/AbnegateBadQuailGrammarKing-WHWem-VxyLt2get6"
       ],
-      "rapid_trigger": "4",
+      "rapid_trigger": "0.4",
       "rapid_trigger_activate": "",
       "rapid_trigger_deactivate": "",
       "rapid_trigger_disabled": false,
@@ -12641,7 +12641,7 @@
      }
     ],
     "current": {
-     "actuation": "0.4",
+     "actuation": "1.5",
      "actuation_keys": [],
      "actuation_scope": "Não informado",
      "author": "pukikaki",
@@ -12652,7 +12652,7 @@
      "evidence_urls": [
       "https://www.youtube.com/watch?v=LThOQa2knik"
      ],
-     "rapid_trigger": "1.5",
+     "rapid_trigger": "0.4",
      "rapid_trigger_activate": "",
      "rapid_trigger_deactivate": "",
      "rapid_trigger_disabled": false,
@@ -15207,7 +15207,7 @@
       "date_iso": "2025-04-23",
       "evidence_url": "",
       "evidence_urls": [],
-      "rapid_trigger": "55",
+      "rapid_trigger": "0.55",
       "rapid_trigger_activate": "",
       "rapid_trigger_deactivate": "",
       "rapid_trigger_disabled": false,
@@ -24408,7 +24408,7 @@
       "date_iso": "2026-06-06",
       "evidence_url": "",
       "evidence_urls": [],
-      "rapid_trigger": "4",
+      "rapid_trigger": "0.4",
       "rapid_trigger_activate": "",
       "rapid_trigger_deactivate": "",
       "rapid_trigger_disabled": false,
@@ -36003,7 +36003,7 @@
    "keyboard": {
     "alternatives": [],
     "current": {
-     "actuation": "",
+     "actuation": "5",
      "actuation_keys": [],
      "actuation_scope": "Não informado",
      "author": "FR34KK",
@@ -36014,7 +36014,7 @@
      "evidence_urls": [
       "https://www.youtube.com/watch?v=C_ynN7TXsN8"
      ],
-     "rapid_trigger": "1",
+     "rapid_trigger": "2",
      "rapid_trigger_activate": "",
      "rapid_trigger_deactivate": "",
      "rapid_trigger_disabled": false,
@@ -54633,7 +54633,7 @@
       "evidence_urls": [
        "https://www.twitch.tv/deko/clip/AbnegateBadQuailGrammarKing-WHWem-VxyLt2get6"
       ],
-      "rapid_trigger": "4",
+      "rapid_trigger": "0.4",
       "rapid_trigger_activate": "",
       "rapid_trigger_deactivate": "",
       "rapid_trigger_disabled": false,
@@ -55892,7 +55892,7 @@
      }
     ],
     "current": {
-     "actuation": "0.4",
+     "actuation": "1.5",
      "actuation_keys": [],
      "actuation_scope": "Não informado",
      "author": "pukikaki",
@@ -55903,7 +55903,7 @@
      "evidence_urls": [
       "https://www.youtube.com/watch?v=LThOQa2knik"
      ],
-     "rapid_trigger": "1.5",
+     "rapid_trigger": "0.4",
      "rapid_trigger_activate": "",
      "rapid_trigger_deactivate": "",
      "rapid_trigger_disabled": false,
