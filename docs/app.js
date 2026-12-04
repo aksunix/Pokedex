@@ -95,6 +95,10 @@ function route() {
   document.querySelectorAll('.side a').forEach(a => a.dataset.page === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (narrow.matches) toggleMenu(false);
   if (v === 'demo') renderHistory();
+  if (v !== 'inicio') { // a folha do jogador só existe na Pokédex; não deixa a rolagem travada ao sair
+    document.body.classList.remove('dex-lock');
+    const d = document.getElementById('searchResult'); if (d) d.classList.remove('sheet-open');
+  }
   window.scrollTo({ top: 0 });
 }
 addEventListener('hashchange', route);
@@ -1145,6 +1149,7 @@ function dexEmptyPanel() {
 // Clicar de novo no card selecionado (ou no X do painel) tira a seleção
 function dexPick(p) { if (dex.sel && dex.sel.key === p.key) dexDeselect(); else dexSelect(p, true); }
 function dexDeselect() {
+  dexSheet(false);
   dex.sel = null; dex.none = true;
   dexGrid.querySelectorAll('.dcard.sel').forEach(c => c.classList.remove('sel'));
   detail.replaceChildren(dexEmptyPanel());
@@ -1159,8 +1164,18 @@ function dexSelect(p, byUser) {
   detail.append(renderSearchCard(p, rank));
   if (kbCurrent(p)) detail.appendChild(renderKeyboardProfile(p));
   detail.scrollTop = 0;
-  if (byUser && matchMedia('(max-width: 1300px)').matches) detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  // Em janelas estreitas o painel abre como uma tela sobreposta. Antes ele ficava depois da lista e a rolagem
+  // ate ele nunca chegava: a rolagem infinita carregava mais cards e empurrava o painel para baixo.
+  if (byUser && matchMedia('(max-width: 1300px)').matches) dexSheet(true);
 }
+
+function dexSheet(on) {
+  detail.classList.toggle('sheet-open', on);
+  document.body.classList.toggle('dex-lock', on);
+  if (on) detail.scrollTop = 0;
+}
+addEventListener('keydown', e => { if (e.key === 'Escape' && detail.classList.contains('sheet-open')) dexDeselect(); });
+matchMedia('(max-width: 1300px)').addEventListener('change', e => { if (!e.matches) dexSheet(false); });
 
 // Rolagem infinita: o fim da lista (dexPages) é observado e, ao chegar perto, entram mais DEX_PER cards.
 function dexMore() {

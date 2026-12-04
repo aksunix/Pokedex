@@ -816,3 +816,16 @@
   /* A faixa coral continua por cima da barra de rolagem, até a borda arredondada do painel */
   .dex-detail:has(.pd-cover) { background-image: linear-gradient(var(--md-surface-container), var(--md-surface-container)), linear-gradient(#1B1B1B, #1B1B1B), linear-gradient(#F25C54, #F25C54); background-repeat: no-repeat; background-attachment: local, scroll, scroll; background-position: 0 0, 0 calc(101px - var(--st, 0px)), 0 calc(0px - var(--st, 0px)); background-size: 100% 100%, 100% 3px, 100% 104px; }
 .pro-tiles dt span { overflow-wrap: anywhere; }
+
+  /* Janelas estreitas (celular, navegador da Steam): o painel do jogador abre como uma tela sobreposta.
+     Antes ele ficava depois da lista infinita e a rolagem até ele nunca chegava. */
+  @media (max-width: 1300px) {
+    .dex-detail:not(.sheet-open) { display: none; }
+    .dex-detail.sheet-open {
+      position: fixed; inset: 8px; z-index: 60; width: auto; max-height: none;
+      overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+      box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .5), 0 4px 0 var(--sd-border);
+    }
+    body.dex-lock { overflow: hidden; }
+    body.dex-lock .appbar, body.dex-lock .side, body.dex-lock .scrim { visibility: hidden; }
+  }
