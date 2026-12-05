@@ -860,131 +860,178 @@ function keyboardScope(setting, type) {
   return { label: 'Escopo não informado', keys: [] };
 }
 
-// ---------- Teclado: arte com Actuation Point (AP) e Rapid Trigger (RT) por grupo de teclas ----------
-const kbKey = (l, u, id) => ({ l, u: u * 4, id: (id || l).toUpperCase() }); // largura em 1/4 de tecla; cada linha soma 60
-const KB_LAYOUT = [
-  [kbKey('Esc', 1), kbKey('1', 1), kbKey('2', 1), kbKey('3', 1), kbKey('4', 1), kbKey('5', 1), kbKey('6', 1), kbKey('7', 1), kbKey('8', 1), kbKey('9', 1), kbKey('0', 1), kbKey('-', 1), kbKey('=', 1), kbKey('Backspace', 2, 'BKSP')],
-  [kbKey('Tab', 1.5), kbKey('Q', 1), kbKey('W', 1), kbKey('E', 1), kbKey('R', 1), kbKey('T', 1), kbKey('Y', 1), kbKey('U', 1), kbKey('I', 1), kbKey('O', 1), kbKey('P', 1), kbKey('[', 1), kbKey(']', 1), kbKey('\\', 1.5)],
-  [kbKey('Caps', 1.75), kbKey('A', 1), kbKey('S', 1), kbKey('D', 1), kbKey('F', 1), kbKey('G', 1), kbKey('H', 1), kbKey('J', 1), kbKey('K', 1), kbKey('L', 1), kbKey(';', 1), kbKey("'", 1), kbKey('Enter', 2.25)],
-  [kbKey('Shift', 2.25, 'LSHIFT'), kbKey('Z', 1), kbKey('X', 1), kbKey('C', 1), kbKey('V', 1), kbKey('B', 1), kbKey('N', 1), kbKey('M', 1), kbKey(',', 1), kbKey('.', 1), kbKey('/', 1), kbKey('Shift', 2.75, 'RSHIFT')],
-  [kbKey('Ctrl', 1.25, 'LCTRL'), kbKey('Win', 1.25, 'LWIN'), kbKey('Alt', 1.25, 'LALT'), kbKey('Espaço', 6.25, 'SPACE'), kbKey('Alt', 1.25, 'RALT'), kbKey('Win', 1.25, 'RWIN'), kbKey('Menu', 1.25), kbKey('Ctrl', 1.25, 'RCTRL')],
-];
-const KB_ALIAS = { SHIFT: ['LSHIFT', 'RSHIFT'], CTRL: ['LCTRL', 'RCTRL'], CONTROL: ['LCTRL', 'RCTRL'], ALT: ['LALT', 'RALT'], WIN: ['LWIN', 'RWIN'], SPACEBAR: ['SPACE'], BACKSPACE: ['BKSP'] };
-const KB_CLASS = ['kx-g0', 'kx-g1', 'kx-g2']; // lima, demais teclas, amarelo
-const kbExpand = keys => keys.flatMap(k => { const u = String(k).toUpperCase(); return KB_ALIAS[u] || [u]; });
-function kbNum(v) {
+// ---------- Teclado: Ponto de Atuação, Rapid Trigger e ajustes por grupo de teclas ----------
+const KT_COLORS = ['#D9F23A', '#FFE14D', '#BFE3F2', '#FFB878', '#F25C54', '#C9A7F2', '#7FD6B0'];
+const KT_TOTAL = 61; // teclas de um teclado 60%
+const KT_PAIR = { SHIFT: 2, CTRL: 2, CONTROL: 2, ALT: 2, WIN: 2 }; // nomes que valem para as duas teclas
+const ktCount = keys => keys.reduce((n, k) => n + (KT_PAIR[String(k).toUpperCase()] || 1), 0);
+function ktNum(v) {
   const t = String(v == null ? '' : v).trim().replace(',', '.');
   if (t === '') return null;
   const n = Number(t);
   return Number.isFinite(n) ? n : null;
 }
-const kbFmt = v => v == null ? '–' : String(Math.round(v * 100) / 100);
+const ktFmt = v => v == null ? '–' : (Math.round(v * 100) / 100).toFixed(2).replace('.', ',');
+const ktMm = v => ktFmt(v) + ' mm';
+const ktPct = v => Math.max(4, Math.min(96, v / 4 * 100));
+function ktDate(iso) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || '');
+  return m ? m[3] + '/' + m[2] + '/' + m[1] : '';
+}
 
-// O registro "current" vira uma lista de grupos de teclas (um grupo quando o relato não separa as teclas)
-function kbGroups(cur) {
+// O registro "current" vira uma lista de grupos de teclas (um grupo só quando o relato não separa as teclas)
+function ktGroups(cur) {
   const raw = Array.isArray(cur.groups) && cur.groups.length > 1 ? cur.groups : [cur];
-  let others = 0;
-  return raw.map((g, i) => {
+  const gs = raw.map(g => {
     const sa = keyboardScope(g, 'actuation'), sr = keyboardScope(g, 'rapid_trigger');
     const keys = sa.keys.length ? sa.keys : sr.keys;
     const rest = [sa.label, sr.label].some(l => l === 'Demais teclas' || l === 'Todas as teclas');
-    const act = kbNum(g.rapid_trigger_activate), deact = kbNum(g.rapid_trigger_deactivate);
+    const scope = [sa.label, sr.label].find(l => l !== 'Escopo não informado') || '';
     return {
-      idx: i, rest, keys: kbExpand(keys), known: keys.length > 0 || rest,
-      ci: rest ? 1 : (others++ === 0 ? 0 : 2),
-      label: g.label || (keys.length ? keys.join('') : sa.label !== 'Escopo não informado' ? sa.label : 'Valor relatado'),
-      ap: kbNum(g.actuation), rt: kbNum(g.rapid_trigger), rtOff: !!g.rapid_trigger_disabled, act, deact,
+      keys, rest, scope, known: keys.length > 0 || rest,
+      label: g.label || (keys.length ? keys.join('') : scope || 'Valor relatado'),
+      ap: ktNum(g.actuation), rt: ktNum(g.rapid_trigger), rtOff: !!g.rapid_trigger_disabled,
+      act: ktNum(g.rapid_trigger_activate), deact: ktNum(g.rapid_trigger_deactivate),
     };
   });
+  const listed = gs.filter(g => !g.rest).reduce((n, g) => n + ktCount(g.keys), 0);
+  gs.forEach(g => { g.n = g.rest ? Math.max(0, KT_TOTAL - listed) : ktCount(g.keys); });
+  return gs;
 }
-const kbGroupOf = (groups, id) => groups.find(g => g.keys.includes(id)) || groups.find(g => g.rest) || null;
 
-// numbers=true escreve AP (canto de cima) e RT (canto de baixo) em cada tecla; false mostra só as cores
-function kbBoard(groups, sel, anyKnown, numbers) {
-  const scroll = el('div', 'kx-scroll');
-  const board = el('div', 'kx-board' + (numbers ? ' kx-full' : ''));
-  const keys = el('div', 'kx-keys');
-  KB_LAYOUT.forEach(row => {
-    const rowEl = el('div', 'kx-row');
-    row.forEach(k => {
-      const cell = el('div', 'kx-cell');
-      cell.style.gridColumn = 'span ' + k.u;
-      const g = anyKnown ? kbGroupOf(groups, k.id) : null;
-      const key = el('div', 'kx-key', k.l);
-      const use = anyKnown ? g : groups[0]; // escopo desconhecido: valor só como referência
-      if (!anyKnown || !g) key.classList.add('kx-unk');
-      if (anyKnown && g) key.classList.add(KB_CLASS[g.ci]);
-      if (use && numbers) {
-        key.append(el('span', 'kx-ap', kbFmt(use.ap)), el('span', 'kx-rt', use.rtOff ? 'off' : use.rt == null ? '' : kbFmt(use.rt)));
+const ktToggle = on => {
+  const t = el('span', 'kt-sw' + (on ? ' on' : ''));
+  t.setAttribute('role', 'img');
+  t.setAttribute('aria-label', on ? 'Ligado' : 'Desligado');
+  t.appendChild(el('i'));
+  return t;
+};
+function ktEnds() {
+  const e = el('div', 'kt-ends');
+  e.append(el('span', '', 'Alto'), el('span', '', 'Baixo'));
+  return e;
+}
+// Controle de sensibilidade do Rapid Trigger: trilha com preenchimento, marcador e valor
+function ktRt(label, v) {
+  const box = el('div', 'kt-rt');
+  box.appendChild(el('div', 'kt-lab', label));
+  const row = el('div', 'kt-sl');
+  const track = el('div', 'kt-track');
+  const fill = el('span', 'kt-fill'), thumb = el('span', 'kt-thumb');
+  fill.style.width = thumb.style.left = ktPct(v == null ? 0 : v) + '%';
+  track.append(fill, thumb);
+  row.append(track, el('div', 'kt-val', ktMm(v)));
+  box.append(row, ktEnds());
+  return box;
+}
+
+function ktCards(groups) {
+  const out = [];
+  const multi = groups.length > 1;
+  const order = groups.slice().sort((a, b) => (a.ap == null ? 99 : a.ap) - (b.ap == null ? 99 : b.ap));
+  order.forEach((g, i) => { g.color = KT_COLORS[i % KT_COLORS.length]; });
+
+  // Ponto de Atuação
+  const withAp = groups.filter(g => g.ap != null);
+  if (withAp.length) {
+    const main = withAp.slice().sort((a, b) => b.n - a.n || a.ap - b.ap)[0];
+    const c = el('section', 'kt-card');
+    c.appendChild(el('h4', '', 'Ponto de Atuação'));
+    c.appendChild(el('p', 'kt-desc', 'Distância que a tecla precisa ser pressionada antes de registrar o clique.'));
+    const chip = multi ? 'Ajuste por grupos de teclas' : (main.keys.length ? main.keys.join('') : main.scope);
+    if (chip) c.appendChild(el('span', 'kt-chip', chip));
+    if (multi) c.appendChild(el('div', 'kt-lab', 'Valor mais usado'));
+    const big = el('div', 'kt-big', ktFmt(main.ap));
+    big.appendChild(el('small', '', ' mm'));
+    c.appendChild(big);
+    const row = el('div', 'kt-sl');
+    const track = el('div', 'kt-track');
+    withAp.slice().sort((a, b) => (a === main) - (b === main)).forEach(g => { // o mais usado fica por cima
+      const d = el('span', 'kt-dot' + (g === main ? ' kt-main' : ''));
+      d.style.left = ktPct(g.ap) + '%';
+      d.style.background = g.color;
+      track.appendChild(d);
+    });
+    row.append(track, el('div', 'kt-val', ktMm(main.ap)));
+    c.append(row, ktEnds());
+    out.push(c);
+  }
+
+  // Rapid Trigger
+  const rtOn = groups.filter(g => !g.rtOff && (g.rt != null || g.act != null || g.deact != null));
+  const rtOff = groups.filter(g => g.rtOff);
+  if (rtOn.length || rtOff.length) {
+    const rg = rtOn.slice().sort((a, b) => b.n - a.n)[0];
+    const c = el('section', 'kt-card');
+    const head = el('div', 'kt-head');
+    head.append(el('h4', '', 'Rapid Trigger'), ktToggle(!!rg));
+    c.appendChild(head);
+    c.appendChild(el('p', 'kt-desc', 'Ativa e reinicia a tecla de acordo com a sua intenção de pressionar ou soltar, depois do ponto de atuação.'));
+    if (!rg) {
+      c.appendChild(el('span', 'kt-chip', 'Desativado'));
+    } else {
+      const act = rg.act != null ? rg.act : rg.rt, deact = rg.deact != null ? rg.deact : rg.rt;
+      // mesmo Rapid Trigger em todos os grupos: vale para todas as teclas que têm ajuste
+      const same = rtOn.length === groups.length && rtOn.every(g => (g.act != null ? g.act : g.rt) === act && (g.deact != null ? g.deact : g.rt) === deact);
+      const chip = same && (multi || rg.rest) ? 'Todas as teclas com ajuste' : rg.keys.length ? rg.keys.join('') : rg.rest ? rg.label : rg.scope;
+      if (chip) c.appendChild(el('span', 'kt-chip', chip));
+      const split = rg.act != null && rg.deact != null && rg.act !== rg.deact;
+      const sw = el('div', 'kt-switchrow');
+      sw.append(el('span', 'kt-lab', 'Sensibilidade dividida'), ktToggle(split));
+      c.appendChild(sw);
+      if (split) {
+        c.append(ktRt('Pressionamento de tecla · ativar', act), ktRt('Largada de tecla · desativar', deact));
+        c.appendChild(el('p', 'kt-desc kt-sum', 'Ativação ' + ktMm(act) + ' · Desativação ' + ktMm(deact)));
+      } else {
+        c.appendChild(ktRt('Sensibilidade do Rapid Trigger', rg.rt != null ? rg.rt : act));
       }
-      if (groups.length > 1 && g) key.classList.add(g === sel ? 'kx-sel' : 'kx-dim');
-      cell.appendChild(key);
-      rowEl.appendChild(cell);
+      if (rtOff.length) c.appendChild(el('p', 'kt-desc kt-sum', 'Desativado em: ' + rtOff.map(g => g.label.toLowerCase()).join(', ')));
+    }
+    out.push(c);
+  }
+
+  // Ajustes por grupo de teclas
+  if (multi) {
+    const c = el('section', 'kt-card');
+    c.appendChild(el('h4', '', 'Ajustes por grupo de teclas'));
+    c.appendChild(el('p', 'kt-desc', 'Este jogador usa valores diferentes de Actuation em teclas diferentes.'));
+    order.forEach(g => {
+      const row = el('div', 'kt-grow');
+      const top = el('div', 'kt-gtop');
+      const sq = el('span', 'kt-sq');
+      sq.style.background = g.color;
+      top.append(sq, el('b', '', ktMm(g.ap)));
+      if (g.known) top.appendChild(el('span', 'kt-gmeta', g.n + (g.n === 1 ? ' tecla' : ' teclas') + (g.rest ? ' · demais teclas' : '')));
+      row.appendChild(top);
+      if (!g.rest && g.keys.length) {
+        const ks = el('div', 'kt-keys');
+        g.keys.forEach(k => ks.appendChild(el('span', 'kt-key', k)));
+        row.appendChild(ks);
+      }
+      c.appendChild(row);
     });
-    keys.appendChild(rowEl);
-  });
-  board.appendChild(keys);
-  scroll.appendChild(board);
-  return scroll;
+    out.push(c);
+  }
+  return out;
 }
 
-function kbArt(cur) {
-  const groups = kbGroups(cur);
-  const anyKnown = groups.some(g => g.known);
-  const root = el('div', 'kx-art');
-  let sel = 0, moreOpen = false;
-
-  const paint = () => {
-    root.textContent = '';
-    const board = kbBoard(groups, groups[sel], anyKnown, false);
-    board.setAttribute('role', 'img');
-    board.setAttribute('aria-label', 'Teclado: ' + groups.map(g => g.label + ', AP ' + kbFmt(g.ap) + ' mm, RT ' + (g.rtOff ? 'desativado' : kbFmt(g.rt) + ' mm')).join('; '));
-    root.appendChild(board);
-
-    const list = el('div', 'kx-list');
-    groups.forEach((g, i) => {
-      const b = el('button', 'kx-gr' + (groups.length > 1 ? '' : ' kx-static'));
-      b.type = 'button';
-      b.setAttribute('aria-pressed', groups.length > 1 && i === sel ? 'true' : 'false');
-      const dot = el('span', 'kx-dot ' + (anyKnown ? KB_CLASS[g.ci] : 'kx-unk'));
-      const split = g.act != null && g.deact != null && g.act !== g.deact;
-      const rtText = g.rtOff ? 'off' : split ? kbFmt(g.act) + '/' + kbFmt(g.deact) : kbFmt(g.rt);
-      const val = el('span', 'kx-gv');
-      val.append(document.createTextNode('AP ' + kbFmt(g.ap) + ' · '), el('i', '', 'RT ' + rtText));
-      if (split) val.title = 'Ativação ' + kbFmt(g.act) + ' mm · Desativação ' + kbFmt(g.deact) + ' mm';
-      b.append(dot, el('span', 'kx-gn', anyKnown ? g.label : 'Teclas não informadas'), val);
-      const bars = el('span', 'kx-bars');
-      const bar = (lab, v, max, cls) => {
-        const t = el('span', 'kx-bar ' + cls + (v == null ? ' kx-na' : ''));
-        const f = el('i');
-        f.style.width = (v == null ? 0 : Math.max(4, Math.min(100, v / max * 100))) + '%';
-        t.appendChild(f);
-        bars.append(el('span', '', lab), t);
-      };
-      bar('AP', g.ap, 4, '');
-      bar('RT', g.rtOff ? null : (g.act != null ? g.act : g.rt), 2, 'kx-rtb');
-      b.appendChild(bars);
-      if (groups.length > 1) b.onclick = () => { sel = i; paint(); };
-      list.appendChild(b);
-    });
-    root.appendChild(list);
-
-    const s = groups[sel];
-    if (!anyKnown) root.appendChild(el('p', 'keyboard-note', 'O relato não diz em quais teclas o valor vale. Ele aparece como referência, com contorno tracejado.'));
-    else if (groups.length === 1 && !s.rest) root.appendChild(el('p', 'keyboard-note', 'O relato só informa ' + s.label + '. As demais teclas ficam tracejadas, sem valor.'));
-    else if (groups.length > 1) root.appendChild(el('p', 'keyboard-note', 'As cores são os grupos de teclas. Toque num grupo para destacá-lo no teclado.'));
-
-    const more = el('details', 'keyboard-history kx-more');
-    more.open = moreOpen;
-    more.addEventListener('toggle', () => { moreOpen = more.open; });
-    const sum = el('summary', '', 'Ver números em cada tecla');
-    const legend = el('p', 'keyboard-note', 'AP no canto de cima e RT no canto de baixo, em mm.');
-    more.append(sum, legend, kbBoard(groups, s, anyKnown, true));
-    root.appendChild(more);
-  };
-  paint();
-  return root;
+function ktFooter(cur, keyboard, hasEvidence, multi) {
+  const f = el('div', 'kt-foot');
+  if (cur.status) f.appendChild(el('div', 'kt-status', cur.status));
+  const wooting = cur.confidence === 'wooting';
+  const coll = ktDate(keyboard.collected_at);
+  const meta = (wooting
+    ? ['Perfil do Wootility', coll ? 'coletado em ' + coll : ktDate(cur.date_iso)]
+    : ['Comentário de ' + (cur.author || 'jogador da comunidade'), ktDate(cur.date_iso), coll ? 'coletado em ' + coll : '']
+  ).filter(Boolean).join(' · ');
+  f.appendChild(el('p', 'kt-meta', meta));
+  const note = (multi ? 'Os marcadores são ilustrativos; os' : 'Os') + ' valores e o escopo ' +
+    (wooting ? 'vêm do perfil do Wootility.' : 'são dos dados informados no comentário.') +
+    (hasEvidence ? '' : ' Sem link de evidência neste relato.');
+  f.appendChild(el('p', 'kt-meta', note));
+  return f;
 }
+
 function keyboardSourceLink(label, url, safe) {
   if (!safe) return null;
   const a = el('a');
@@ -1010,51 +1057,20 @@ function renderKeyboardProfile(p) {
     return empty;
   }
 
-  const card = el('article', 'keyboard-profile');
-  const head = el('header', 'keyboard-profile-head');
-  head.appendChild(el('div', 'keyboard-profile-avatar', (p.name || '?').charAt(0)));
-  const main = el('div', 'keyboard-profile-main');
-  main.append(el('h3', 'keyboard-profile-name', p.name), el('p', 'keyboard-profile-sub', 'Configurações encontradas nos comentários do ProSettings'));
-  head.appendChild(main);
-
-  const links = el('div', 'keyboard-profile-links');
+  const card = el('article', 'kt');
+  card.appendChild(el('h3', 'kt-title', 'Teclado'));
+  const links = el('div', 'kt-links');
   const profileUrl = safeUrl(current.source_url || p.info.url, 'prosettings.net');
   const source = keyboardSourceLink('Ver comentário', profileUrl, profileUrl);
   if (source) links.appendChild(source);
   const clipUrl = safeEvidenceUrl(current.evidence_url || (current.evidence_urls || [])[0]);
   const clip = keyboardSourceLink('Abrir evidência', clipUrl, clipUrl);
-  if (clip) links.appendChild(clip);
-  if (links.childNodes.length) head.appendChild(links);
-  card.appendChild(head);
-  card.appendChild(el('div', 'keyboard-divider'));
+  links.appendChild(clip || el('span', 'kt-off', 'Abrir evidência'));
+  card.appendChild(links);
 
-  card.appendChild(kbArt(current));
-
-  if (Array.isArray(current.groups) && current.groups.length > 1) {
-    const details = el('details', 'keyboard-history');
-    details.appendChild(el('summary', '', 'Ver ajustes por grupo de teclas'));
-    const list = el('ul', 'keyboard-history-list');
-    current.groups.forEach(group => {
-      const li = el('li');
-      const bits = [];
-      if (group.actuation) bits.push('Actuation ' + group.actuation + ' mm');
-      if (group.rapid_trigger) bits.push('Rapid Trigger ' + group.rapid_trigger + ' mm');
-      else if (group.rapid_trigger_disabled) bits.push('Rapid Trigger desativado');
-      if (group.rapid_trigger_activate || group.rapid_trigger_deactivate) {
-        if (group.rapid_trigger_activate && group.rapid_trigger_deactivate && group.rapid_trigger_activate === group.rapid_trigger_deactivate) {
-          bits.push('Ativação/desativação ' + group.rapid_trigger_activate + ' mm');
-        } else {
-          if (group.rapid_trigger_activate) bits.push('Ativação ' + group.rapid_trigger_activate + ' mm');
-          if (group.rapid_trigger_deactivate) bits.push('Desativação ' + group.rapid_trigger_deactivate + ' mm');
-        }
-      }
-      li.append(el('b', '', group.label || 'Grupo de teclas'), document.createTextNode(' — ' + bits.join(' · ')));
-      list.appendChild(li);
-    });
-    details.appendChild(list);
-    card.appendChild(details);
-  }
-
+  const groups = ktGroups(current);
+  ktCards(groups).forEach(c => card.appendChild(c));
+  card.appendChild(ktFooter(current, keyboard, !!clipUrl, groups.length > 1));
 
   if (keyboard.alternatives && keyboard.alternatives.length) {
     const details = el('details', 'keyboard-history');

@@ -830,44 +830,45 @@
     body.dex-lock .appbar, body.dex-lock .side, body.dex-lock .scrim { visibility: hidden; }
   }
 
-  /* Arte do teclado (AP no canto de cima de cada tecla, RT no de baixo) */
-  :root { --kx-other: #6D4C48; --kx-rt: #FFB4A9; --kx-keycap: #3C2625; --kx-yellow: #FFE14D; }
-  :root[data-theme="light"] { --kx-other: #EADFC8; --kx-rt: #C9362E; --kx-keycap: #FFFFFF; }
-  .kx-art { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-  .dex-detail .keyboard-profile .kx-art { padding: 12px 0 0; }
-  .kx-scroll { overflow-x: auto; padding-bottom: 6px; }
-  .kx-board { container-type: inline-size; padding: 7px; border: 2.5px solid var(--sd-border); border-radius: 12px; background: var(--md-surface-container-high); box-shadow: inset 0 -5px 0 rgba(0,0,0,.18); }
-  .kx-board.kx-full { min-width: 560px; padding: 12px; border-radius: 18px; }
-  .kx-keys { aspect-ratio: 15 / 5.1; display: grid; grid-template-rows: repeat(5, 1fr); }
-  .kx-row { display: grid; grid-template-columns: repeat(60, 1fr); }
-  .kx-cell { padding: 1.5px; min-width: 0; }
-  .kx-full .kx-cell { padding: 2.5px; }
-  .kx-key { position: relative; height: 100%; display: grid; place-items: center; overflow: hidden; border: 1.5px solid var(--sd-border); border-radius: 5px; background: var(--kx-keycap); color: var(--md-on-surface); box-shadow: 0 2px 0 var(--sd-border); font-size: 7px; font-size: clamp(5px, 1.7cqw, 8px); font-weight: 700; white-space: nowrap; transition: opacity .15s; }
-  .kx-full .kx-key { border-width: 2px; border-radius: 9px; box-shadow: 0 3px 0 var(--sd-border); font-size: 11px; font-size: clamp(8px, 1.35cqw, 13px); }
-  .kx-ap, .kx-rt { position: absolute; font-size: 9px; font-size: clamp(6.5px, 1.05cqw, 10.5px); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
-  .kx-ap { left: 5px; top: 4px; }
-  .kx-rt { right: 5px; bottom: 4px; color: var(--kx-rt); }
-  .kx-g0, .kx-g2 { color: #1B1B1B; } .kx-g0 .kx-rt, .kx-g2 .kx-rt { color: #8A1D17; }
-  .kx-g0 { background: var(--sd-lime); }
-  .kx-g1 { background: var(--kx-other); }
-  .kx-g2 { background: var(--kx-yellow); }
-  .kx-key.kx-unk { border-style: dashed; background: var(--kx-keycap); }
-  .kx-unk .kx-ap, .kx-unk .kx-rt { opacity: .5; }
-  .kx-dim { opacity: .38; }
-  .kx-list { display: flex; flex-direction: column; gap: 6px; }
-  .kx-gr { appearance: none; font: inherit; color: inherit; text-align: left; cursor: pointer; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 4px 10px; width: 100%; padding: 8px 10px; border: 2px solid var(--sd-border); border-radius: 12px; background: var(--md-surface-container-low); }
-  .kx-gr[aria-pressed="true"] { background: var(--md-surface-container-high); box-shadow: 0 3px 0 var(--sd-border); transform: translateY(-1px); }
-  .kx-gr.kx-static { cursor: default; }
-  .kx-dot { width: 14px; height: 14px; border: 2px solid var(--sd-border); border-radius: 50%; background: var(--kx-keycap); }
-  .kx-dot.kx-g0 { background: var(--sd-lime); } .kx-dot.kx-g1 { background: var(--kx-other); } .kx-dot.kx-g2 { background: var(--kx-yellow); }
-  .kx-dot.kx-unk { border-style: dashed; }
-  .kx-gn { min-width: 0; font-size: 14px; font-weight: 800; overflow-wrap: anywhere; }
-  .kx-gv { font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
-  .kx-gv i { font-style: normal; color: var(--kx-rt); }
-  .kx-bars { grid-column: 2 / 4; display: grid; grid-template-columns: auto 1fr; gap: 3px 8px; align-items: center; font-size: 10px; font-weight: 800; color: var(--md-on-surface-variant); }
-  .kx-bar { position: relative; display: block; height: 7px; border: 2px solid var(--sd-border); border-radius: 999px; background: var(--md-surface-container); overflow: hidden; }
-  .kx-bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--sd-lime); }
-  .kx-bar.kx-rtb i { background: var(--kx-rt); }
-  .kx-bar.kx-na i { display: none; }
-  .dex-detail .keyboard-history { margin: 10px 0 0; }
-  .dex-detail .kx-more { margin: 0; }
+  /* Teclado: Ponto de Atuação, Rapid Trigger e ajustes por grupo de teclas */
+  .kt { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .kt-title { margin: 0; font-size: 18px; line-height: 24px; font-weight: 800; }
+  .kt-links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .kt-links a, .kt-off { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 14px; border: 2.5px solid var(--sd-border); border-radius: 12px; background: var(--md-surface-container-low); color: var(--md-on-surface); box-shadow: 0 3px 0 var(--sd-border); font-size: 13px; font-weight: 700; text-decoration: none; }
+  .kt-links svg { width: 14px; height: 14px; }
+  .kt-off { opacity: .5; box-shadow: none; cursor: default; }
+  .kt-card { display: flex; flex-direction: column; gap: 10px; padding: 16px; border: 2.5px solid var(--sd-border); border-radius: 20px; background: var(--md-surface-container-low); }
+  .kt-card h4 { margin: 0; font-size: 21px; line-height: 26px; font-weight: 800; }
+  .kt-desc { margin: 0; font-size: 14px; line-height: 20px; color: var(--md-on-surface-variant); }
+  .kt-sum { font-size: 13px; }
+  .kt-chip { align-self: flex-start; padding: 4px 12px; border: 2px solid var(--sd-border); border-radius: 999px; background: var(--md-surface-container); font-size: 12px; font-weight: 800; }
+  .kt-lab { font-size: 12px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; }
+  .kt-big { font-size: 38px; line-height: 44px; font-weight: 800; letter-spacing: -.5px; font-variant-numeric: tabular-nums; }
+  .kt-big small { font-size: 16px; font-weight: 700; letter-spacing: 0; }
+  .kt-head, .kt-switchrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .kt-sw { position: relative; flex: none; width: 54px; height: 30px; border: 2.5px solid var(--sd-border); border-radius: 999px; background: var(--md-surface-container-high); }
+  .kt-sw i { position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: var(--sd-border); transition: left .15s; }
+  .kt-sw.on { background: var(--sd-lime); } .kt-sw.on i { left: 27px; background: #1B1B1B; }
+  .kt-rt { display: flex; flex-direction: column; gap: 6px; }
+  .kt-sl { display: flex; align-items: center; gap: 14px; }
+  .kt-track { position: relative; flex: 1; min-width: 0; height: 14px; margin: 0 10px; border: 2px solid var(--sd-border); border-radius: 999px; background: var(--md-surface-container-high); }
+  .kt-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; background: var(--sd-lime); }
+  .kt-thumb, .kt-dot { position: absolute; top: 50%; width: 22px; height: 22px; border: 2px solid var(--sd-border); border-radius: 50%; transform: translate(-50%, -50%); }
+  .kt-thumb { background: #FFE14D; }
+  .kt-dot { opacity: .95; }
+  .kt-dot.kt-main { z-index: 1; width: 26px; height: 26px; }
+  .kt-val { flex: none; min-width: 88px; padding: 7px 10px; border: 2px solid var(--sd-border); border-radius: 12px; background: var(--md-surface-container); font-size: 14px; font-weight: 800; text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kt-ends { display: flex; justify-content: space-between; margin-right: calc(88px + 14px); }
+  .kt-ends span { padding: 2px 8px; border-radius: 6px; background: var(--md-on-surface); color: var(--md-surface); font-size: 10.5px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; }
+  .kt-grow { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border: 2px solid var(--sd-border); border-radius: 14px; background: var(--md-surface-container); }
+  .kt-gtop { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; }
+  .kt-gtop b { font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .kt-sq { width: 18px; height: 18px; border: 2px solid var(--sd-border); border-radius: 5px; }
+  .kt-gmeta { font-size: 13px; color: var(--md-on-surface-variant); }
+  .kt-keys { display: flex; flex-wrap: wrap; gap: 6px; }
+  .kt-key { padding: 1px 10px 2px; border: 1.5px solid var(--sd-border); border-radius: 999px; background: var(--md-surface-container-low); font-size: 12px; font-weight: 700; }
+  .kt-foot { display: flex; flex-direction: column; gap: 8px; }
+  .kt-status { padding: 8px 14px; border: 2px solid var(--sd-border); border-radius: 18px; background: var(--md-surface-container-high); font-size: 13px; line-height: 18px; font-weight: 700; }
+  .kt-meta { margin: 0; font-size: 13px; line-height: 19px; color: var(--md-on-surface-variant); }
+  .dex-detail .keyboard-history { margin: 0; }
+

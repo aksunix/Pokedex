@@ -5290,6 +5290,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -6835,6 +6836,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [
@@ -7431,6 +7433,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -7568,6 +7571,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [
@@ -7900,6 +7904,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -8084,6 +8089,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.6",
      "actuation_keys": [
@@ -8372,6 +8378,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -9081,6 +9088,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [],
@@ -9275,6 +9283,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -9785,6 +9794,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -9895,6 +9905,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
      "actuation_keys": [
@@ -10038,6 +10049,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -10369,6 +10381,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -10500,6 +10513,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [],
@@ -10600,6 +10614,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -10927,6 +10942,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.5",
      "actuation_keys": [
@@ -11088,6 +11104,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.8",
      "actuation_keys": [
@@ -11659,6 +11676,7 @@
       "support_count": 2
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [],
@@ -11744,6 +11762,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.4",
      "actuation_keys": [],
@@ -11825,6 +11844,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -12030,6 +12050,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.2",
      "actuation_keys": [
@@ -12334,6 +12355,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -12553,6 +12575,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [
@@ -12744,6 +12767,7 @@
       "support_count": 2
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.5",
      "actuation_keys": [],
@@ -12798,6 +12822,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -13043,6 +13068,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.1",
      "actuation_keys": [
@@ -13186,6 +13212,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.1",
      "actuation_keys": [],
@@ -13608,6 +13635,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.2",
      "actuation_keys": [
@@ -14071,6 +14099,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -14324,6 +14353,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
      "actuation_keys": [
@@ -14514,6 +14544,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.5",
      "actuation_keys": [
@@ -15044,6 +15075,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -15138,6 +15170,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [
@@ -15357,6 +15390,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -15755,6 +15789,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -17037,6 +17072,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -17417,6 +17453,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -17600,6 +17637,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -17786,6 +17824,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -18015,6 +18054,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -18187,6 +18227,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [
@@ -18323,6 +18364,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -18452,6 +18494,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -18862,6 +18905,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.4",
      "actuation_keys": [
@@ -18968,6 +19012,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -19012,6 +19057,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -19124,6 +19170,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -19349,6 +19396,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -20139,6 +20187,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -20370,6 +20419,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -20459,6 +20509,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -20725,6 +20776,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -21082,6 +21134,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -21535,6 +21588,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -21572,6 +21626,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -21943,6 +21998,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
      "actuation_keys": [],
@@ -22298,6 +22354,7 @@
       "support_count": 3
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.9",
      "actuation_keys": [],
@@ -22708,6 +22765,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -22929,6 +22987,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -23040,6 +23099,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -23708,6 +23768,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -23795,6 +23856,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
      "actuation_keys": [],
@@ -23868,6 +23930,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -24000,6 +24063,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.6",
      "actuation_keys": [],
@@ -24066,6 +24130,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [],
@@ -24111,6 +24176,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.5",
      "actuation_keys": [
@@ -24267,6 +24333,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -24346,6 +24413,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "7",
      "actuation_keys": [],
@@ -24776,6 +24844,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -25085,6 +25154,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.0",
      "actuation_keys": [],
@@ -25452,6 +25522,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0",
      "actuation_keys": [],
@@ -25489,6 +25560,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -25929,6 +26001,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -25993,6 +26066,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.4",
      "actuation_keys": [],
@@ -26249,6 +26323,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [],
@@ -26490,6 +26565,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -26625,6 +26701,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -27475,6 +27552,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -27555,6 +27633,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.2",
      "actuation_keys": [],
@@ -27704,6 +27783,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -27856,6 +27936,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -28391,6 +28472,7 @@
    "hz": "8000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -28758,6 +28840,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -28884,6 +28967,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.5",
      "actuation_keys": [
@@ -29016,6 +29100,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.7",
      "actuation_keys": [
@@ -29378,6 +29463,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -30053,6 +30139,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -30300,6 +30387,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [],
@@ -30546,6 +30634,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [],
@@ -30771,6 +30860,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "464",
      "actuation_keys": [
@@ -31437,6 +31527,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -31891,6 +31982,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.5",
      "actuation_keys": [],
@@ -32179,6 +32271,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -32237,6 +32330,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -32320,6 +32414,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -32780,6 +32875,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.2",
      "actuation_keys": [],
@@ -33122,6 +33218,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -33241,6 +33338,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.7",
      "actuation_keys": [
@@ -34354,6 +34452,7 @@
       "support_count": 2
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.2",
      "actuation_keys": [
@@ -34724,6 +34823,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -34940,6 +35040,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -35059,6 +35160,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -35546,6 +35648,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.4",
      "actuation_keys": [
@@ -35888,6 +35991,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -36691,6 +36795,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.4",
      "actuation_keys": [
@@ -36843,6 +36948,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "5",
      "actuation_keys": [],
@@ -37061,6 +37167,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "2",
      "actuation_keys": [],
@@ -37226,6 +37333,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.1",
      "actuation_keys": [
@@ -37550,6 +37658,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.7",
      "actuation_keys": [
@@ -37853,6 +37962,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.1",
      "actuation_keys": [
@@ -38433,6 +38543,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -38836,6 +38947,7 @@
       "support_count": 2
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.0",
      "actuation_keys": [],
@@ -39045,6 +39157,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -39976,6 +40089,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.9",
      "actuation_keys": [],
@@ -40501,6 +40615,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -40789,6 +40904,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -40995,6 +41111,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -45331,6 +45448,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.5",
      "actuation_keys": [
@@ -47029,6 +47147,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.5",
      "actuation_keys": [],
@@ -48529,6 +48648,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.1",
      "actuation_keys": [
@@ -49395,6 +49515,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -49641,6 +49762,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.2",
      "actuation_keys": [],
@@ -49986,6 +50108,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [
@@ -50509,6 +50632,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
      "actuation_keys": [],
@@ -50667,6 +50791,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1",
      "actuation_keys": [
@@ -51052,6 +51177,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.2",
      "actuation_keys": [
@@ -51626,6 +51752,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -51955,6 +52082,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -52700,6 +52828,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.6",
      "actuation_keys": [
@@ -53741,6 +53870,7 @@
       "support_count": 1
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
      "actuation_keys": [
@@ -55403,6 +55533,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -55438,6 +55569,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -56096,6 +56228,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -56742,6 +56875,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.5",
      "actuation_keys": [
@@ -56928,6 +57062,7 @@
       "support_count": 2
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [],
@@ -57774,6 +57909,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -58173,6 +58309,7 @@
       "support_count": 2
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.5",
      "actuation_keys": [],
@@ -59346,6 +59483,7 @@
    "hz": "4000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.4",
      "actuation_keys": [],
@@ -59684,6 +59822,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.1",
      "actuation_keys": [
@@ -60071,6 +60210,7 @@
       "support_count": 3
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.9",
      "actuation_keys": [],
@@ -60233,6 +60373,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
      "actuation_keys": [],
@@ -60298,6 +60439,7 @@
       "support_count": 2
      }
     ],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.0",
      "actuation_keys": [],
@@ -60341,6 +60483,7 @@
    "hz": "2000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.6",
      "actuation_keys": [],
@@ -60594,6 +60737,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.1",
      "actuation_keys": [
@@ -61108,6 +61252,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
+    "collected_at": "2026-12-04",
     "current": {
      "actuation": "1.1",
      "actuation_keys": [],

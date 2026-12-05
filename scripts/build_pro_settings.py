@@ -800,6 +800,7 @@ def main():
                         old_entry = {}
                     entry = {**old_entry, "name": name, "url": url, **mouse, **video}
                     if keyboard:
+                        keyboard["collected_at"] = today.isoformat()
                         entry["keyboard"] = keyboard
                     if viewmodel:
                         entry["viewmodel"] = viewmodel
