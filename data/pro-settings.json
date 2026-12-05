@@ -6788,8 +6788,14 @@
      },
      {
       "actuation": "",
-      "actuation_keys": [],
-      "actuation_scope": "Não informado",
+      "actuation_keys": [
+       "W",
+       "A",
+       "S",
+       "D",
+       "Ctrl"
+      ],
+      "actuation_scope": "Teclas específicas",
       "author": "LXLX",
       "confidence": "community",
       "date": "2025-05-09",
@@ -6816,7 +6822,7 @@
      {
       "actuation": "",
       "actuation_keys": [],
-      "actuation_scope": "Não informado",
+      "actuation_scope": "Todas as teclas",
       "author": "Namesta",
       "confidence": "community",
       "date": "2025-03-16",
@@ -15364,8 +15370,13 @@
      },
      {
       "actuation": "",
-      "actuation_keys": [],
-      "actuation_scope": "Não informado",
+      "actuation_keys": [
+       "W",
+       "A",
+       "S",
+       "D"
+      ],
+      "actuation_scope": "Teclas específicas",
       "author": "Namesta",
       "confidence": "community",
       "date": "2025-04-23",
@@ -20161,8 +20172,13 @@
     "alternatives": [
      {
       "actuation": "",
-      "actuation_keys": [],
-      "actuation_scope": "Não informado",
+      "actuation_keys": [
+       "W",
+       "A",
+       "S",
+       "D"
+      ],
+      "actuation_scope": "Teclas específicas",
       "author": "Kaajakfanboy1",
       "confidence": "community",
       "date": "2025-11-26",
@@ -22001,8 +22017,13 @@
     "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
-     "actuation_keys": [],
-     "actuation_scope": "Não informado",
+     "actuation_keys": [
+      "W",
+      "A",
+      "S",
+      "D"
+     ],
+     "actuation_scope": "Teclas específicas",
      "author": "FrayZz",
      "confidence": "clip",
      "date": "1 month ago",
@@ -22015,8 +22036,13 @@
      "rapid_trigger_activate": "",
      "rapid_trigger_deactivate": "",
      "rapid_trigger_disabled": false,
-     "rapid_trigger_keys": [],
-     "rapid_trigger_scope": "Não informado",
+     "rapid_trigger_keys": [
+      "W",
+      "A",
+      "S",
+      "D"
+     ],
+     "rapid_trigger_scope": "Teclas específicas",
      "raw_text": "Logitech G Pro X2 RAPID Settings Actuation: 0.3 Rapid: 0.5 Only WASD https://youtu.be/6jwa9J_8xdM?t=259",
      "score": 9,
      "source_url": "https://prosettings.net/players/kscerato/#comment-358689",
@@ -22328,8 +22354,13 @@
      },
      {
       "actuation": "",
-      "actuation_keys": [],
-      "actuation_scope": "Não informado",
+      "actuation_keys": [
+       "W",
+       "A",
+       "S",
+       "D"
+      ],
+      "actuation_scope": "Teclas específicas",
       "author": "maksim_prime",
       "confidence": "community",
       "date": "1 day ago",
@@ -25563,8 +25594,13 @@
     "collected_at": "2026-12-04",
     "current": {
      "actuation": "",
-     "actuation_keys": [],
-     "actuation_scope": "Não informado",
+     "actuation_keys": [
+      "W",
+      "A",
+      "S",
+      "D"
+     ],
+     "actuation_scope": "Teclas específicas",
      "author": "ejix",
      "confidence": "community",
      "date": "8 months ago",
@@ -27531,8 +27567,14 @@
     "alternatives": [
      {
       "actuation": "",
-      "actuation_keys": [],
-      "actuation_scope": "Não informado",
+      "actuation_keys": [
+       "W",
+       "A",
+       "S",
+       "D",
+       "Ctrl"
+      ],
+      "actuation_scope": "Teclas específicas",
       "author": "C4LLM3TYU",
       "confidence": "community",
       "date": "1 year ago",
@@ -27543,8 +27585,14 @@
       "rapid_trigger_activate": "",
       "rapid_trigger_deactivate": "",
       "rapid_trigger_disabled": false,
-      "rapid_trigger_keys": [],
-      "rapid_trigger_scope": "Não informado",
+      "rapid_trigger_keys": [
+       "W",
+       "A",
+       "S",
+       "D",
+       "Ctrl"
+      ],
+      "rapid_trigger_scope": "Teclas específicas",
       "raw_text": "wasd and ctrl 0.1trigger 0.15rapid trigger",
       "score": 0,
       "source_url": "https://prosettings.net/players/nightz/#comment-338182",
@@ -29432,8 +29480,11 @@
       "rapid_trigger_activate": "",
       "rapid_trigger_deactivate": "",
       "rapid_trigger_disabled": false,
-      "rapid_trigger_keys": [],
-      "rapid_trigger_scope": "Não informado",
+      "rapid_trigger_keys": [
+       "I",
+       "0"
+      ],
+      "rapid_trigger_scope": "Teclas específicas",
       "raw_text": "Hey I know he uses 0.2mm actuation but what rapid trigger does he use i know he has it turned on i just dont know how far like  0.2mm which is default or 0.1mm or anything higher. Thank you",
       "score": 0,
       "source_url": "https://prosettings.net/players/peterbot/#comment-338932",
@@ -40606,8 +40657,13 @@
       "rapid_trigger_activate": "",
       "rapid_trigger_deactivate": "",
       "rapid_trigger_disabled": false,
-      "rapid_trigger_keys": [],
-      "rapid_trigger_scope": "Não informado",
+      "rapid_trigger_keys": [
+       "W",
+       "A",
+       "S",
+       "D"
+      ],
+      "rapid_trigger_scope": "Teclas específicas",
       "raw_text": "Zekken no longer uses the Wooting 60HE+ He uses the Razer Huntsman V3 Pro Mini, and here are some of the settings: 0.3mm actuation on WASD, Shift Control, and no Snap Tap. Source: !keyboard command on Twitch | https://fossabot.com/zekken/commands",
       "score": 0,
       "source_url": "https://prosettings.net/players/zekken/#comment-337388",
@@ -50635,8 +50691,13 @@
     "collected_at": "2026-12-04",
     "current": {
      "actuation": "0.3",
-     "actuation_keys": [],
-     "actuation_scope": "Não informado",
+     "actuation_keys": [
+      "W",
+      "A",
+      "S",
+      "D"
+     ],
+     "actuation_scope": "Teclas específicas",
      "author": "FrayZz",
      "confidence": "clip",
      "date": "1 month ago",
@@ -50649,8 +50710,13 @@
      "rapid_trigger_activate": "",
      "rapid_trigger_deactivate": "",
      "rapid_trigger_disabled": false,
-     "rapid_trigger_keys": [],
-     "rapid_trigger_scope": "Não informado",
+     "rapid_trigger_keys": [
+      "W",
+      "A",
+      "S",
+      "D"
+     ],
+     "rapid_trigger_scope": "Teclas específicas",
      "raw_text": "Logitech G Pro X2 RAPID Settings Actuation: 0.3 Rapid: 0.5 Only WASD https://youtu.be/6jwa9J_8xdM?t=259",
      "score": 9,
      "source_url": "https://prosettings.net/players/kscerato/#comment-358689",
@@ -60184,8 +60250,13 @@
      },
      {
       "actuation": "",
-      "actuation_keys": [],
-      "actuation_scope": "Não informado",
+      "actuation_keys": [
+       "W",
+       "A",
+       "S",
+       "D"
+      ],
+      "actuation_scope": "Teclas específicas",
       "author": "maksim_prime",
       "confidence": "community",
       "date": "1 day ago",

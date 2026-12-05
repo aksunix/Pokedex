@@ -11,7 +11,7 @@ import requests
 from bs4 import BeautifulSoup
 
 BASE = "https://prosettings.net"
-KEYBOARD_PARSER_VERSION = "9"
+KEYBOARD_PARSER_VERSION = "10"
 UA = "cs2-demo-analyzer-prosettings-sync/1.0 (projeto pessoal; 1 req a cada poucos segundos)"
 FIELDS = {"sensitivity": "sensitivity", "dpi": "dpi", "edpi": "edpi",
           "zoom sensitivity": "zoom_sensitivity", "hz": "hz"}
@@ -132,6 +132,21 @@ WOOTING_CODE = re.compile(r"(?<![0-9a-f])([0-9a-f]{36})(?![0-9a-f])", re.I)
 WOOTING_WASD = {(2, 2): "W", (3, 1): "A", (3, 2): "S", (3, 3): "D"}
 
 
+def _wooting_layout():
+    """Mapa (linha, coluna) -> nome da tecla do Wooting 60HE (ANSI). Linha 0 e a fileira F, ausente no 60%."""
+    rows = {
+        1: ["Esc", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "Backspace"],
+        2: ["Tab", "Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "[", "]", "\\"],
+        3: ["Caps", "A", "S", "D", "F", "G", "H", "J", "K", "L", ";", "'", "Enter"],
+        4: ["Shift", "Z", "X", "C", "V", "B", "N", "M", ",", ".", "/", "Shift"],
+        5: ["Ctrl", "Win", "Alt", "Space", "Space", "Space", "Space", "Space", "Space", "Alt", "Fn", "Menu", "Ctrl"],
+    }
+    return {(r, c): name for r, names in rows.items() for c, name in enumerate(names)}
+
+
+WOOTING_LAYOUT = _wooting_layout()
+
+
 def find_wooting_codes(html):
     """Codigos de perfil do Wootility (36 hex) citados na pagina do jogador."""
     found = []
@@ -190,29 +205,48 @@ def fetch_wooting_keyboard(code, profile_url, delay):
     rt_global_on = bool(an.get("rapidTrigger"))
     rt_global = _wooting_mm(an.get("rapidTriggerSensitivity"))
 
-    wasd_act = [per_act.get(k, base) for k in WOOTING_WASD]
-    wasd_rt = [per_rt.get(k, rt_global if rt_global_on else None) for k in WOOTING_WASD]
-    def pick(vals):
-        vals = [v for v in vals if v is not None]
-        return max(set(vals), key=vals.count) if vals else None
-    w_act, w_rt = pick(wasd_act), pick(wasd_rt)
-    if w_act is None and w_rt is None and base is None:
+    # Valor efetivo de cada tecla (atuacao, RT); depois agrupa as teclas com os mesmos valores.
+    default_rt = rt_global if rt_global_on else None
+    all_keys = set(WOOTING_LAYOUT) | set(per_act) | set(per_rt)
+    by_pair = {}
+    for k in all_keys:
+        name = WOOTING_LAYOUT.get(k)
+        if name is None:
+            continue
+        pair = (per_act.get(k, base), per_rt.get(k, default_rt))
+        names = by_pair.setdefault(pair, [])
+        if name not in names:
+            names.append(name)
+    if not by_pair or all(a is None and r is None for a, r in by_pair):
         return None
-    keys = list(WOOTING_WASD.values())
-    groups = [{
-        "label": "WASD", "actuation": _fmt(w_act), "rapid_trigger": _fmt(w_rt),
-        "rapid_trigger_disabled": w_rt is None and not rt_global_on,
-        "actuation_scope": "Teclas específicas", "rapid_trigger_scope": "Teclas específicas",
-        "actuation_keys": keys, "rapid_trigger_keys": keys,
-    }]
-    if base is not None and base != w_act:
+    order = list(WOOTING_LAYOUT.values())
+    rest_pair = max(by_pair, key=lambda p: len(by_pair[p]))
+    multi = len(by_pair) > 1
+    for pair, names in by_pair.items():  # a barra de espaco ocupa varias colunas: fica so no grupo personalizado
+        if pair != rest_pair:
+            by_pair[rest_pair] = [n for n in by_pair[rest_pair] if n not in names]
+    groups = []
+    for pair, names in sorted(by_pair.items(), key=lambda kv: (kv[0] == rest_pair, -len(kv[1]))):
+        act, rt = pair
+        is_rest = multi and pair == rest_pair
+        keys = [] if is_rest else sorted(names, key=order.index)
+        if not multi:
+            label, scope = "Todas as teclas", "Todas as teclas"
+        elif is_rest:
+            label, scope = "Demais teclas", "Demais teclas"
+        else:
+            label, scope = ("WASD" if set(keys) == set("WASD") else "".join(k if len(k) == 1 else f" {k} " for k in keys).strip()), "Teclas específicas"
         groups.append({
-            "label": "Demais teclas", "actuation": _fmt(base),
-            "rapid_trigger": _fmt(rt_global) if rt_global_on else "",
-            "rapid_trigger_disabled": not rt_global_on,
-            "actuation_scope": "Demais teclas", "rapid_trigger_scope": "Demais teclas",
-            "actuation_keys": [], "rapid_trigger_keys": [],
+            "label": label, "actuation": _fmt(act), "rapid_trigger": _fmt(rt),
+            "rapid_trigger_disabled": rt is None,
+            "actuation_scope": scope, "rapid_trigger_scope": scope,
+            "actuation_keys": keys, "rapid_trigger_keys": keys,
         })
+    # Valor principal: o grupo WASD se existir, senao o maior grupo.
+    wasd = next((g for g in groups if g["label"] == "WASD"), None)
+    groups_main = wasd or next((g for g in groups if g["label"] in ("Demais teclas", "Todas as teclas")), groups[0])
+    groups.remove(groups_main)
+    groups.insert(0, groups_main)
     cur = dict(groups[0])
     if len(groups) > 1:
         cur["groups"] = groups
@@ -268,6 +302,23 @@ def _setting_number(text, patterns):
 
 
 def _setting_scope(text, setting):
+    scope = _setting_scope_core(text, setting)
+    if scope[0] != "Não informado":
+        return scope
+    lower = text.lower()
+    # "Actuation: 0.3 Rapid: 0.5 Only WASD" / "0,9 mm rapid 0,4 wasd": o escopo vem depois dos valores
+    # e vale para os dois ajustes.
+    if re.search(r"\bwasd\b", lower) and not re.search(r"\b(?:all|every|other|remaining|rest)\b", lower):
+        extra = []
+        if re.search(r"\bwasd\b\W{0,6}(?:and|\+|&|,)?\W{0,3}(?:ctrl|control)\b", lower):
+            extra.append("Ctrl")
+        if re.search(r"\bwasd\b\W{0,6}(?:and|\+|&|,)?\W{0,3}space(?:bar)?\b", lower):
+            extra.append("Space")
+        return "Teclas específicas", ["W", "A", "S", "D"] + extra
+    return scope
+
+
+def _setting_scope_core(text, setting):
     lower = text.lower()
     own_pattern = (
         r"\b(?:actuation(?:\s+point)?|activation\s+point|action\s+point|act|ap)\b"
@@ -279,7 +330,7 @@ def _setting_scope(text, setting):
         if setting == "actuation" else
         r"\b(?:actuation(?:\s+point)?|activation\s+point|action\s+point|act|ap)\b"
     )
-    chunks = re.split(r"[|;\n]+", lower)
+    chunks = re.split(r"[|;\\\n]+", lower)
     chunk = next((part for part in chunks if re.search(own_pattern, part)), lower)
     match = re.search(own_pattern, chunk)
     if not match:
