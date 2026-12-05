@@ -937,13 +937,9 @@ function ktCards(groups) {
     const main = withAp.slice().sort((a, b) => b.n - a.n || a.ap - b.ap)[0];
     const c = el('section', 'kt-card');
     c.appendChild(el('h4', '', 'Ponto de Atuação'));
-    c.appendChild(el('p', 'kt-desc', 'Distância que a tecla precisa ser pressionada antes de registrar o clique.'));
     const chip = multi ? 'Ajuste por grupos de teclas' : (main.keys.length ? main.keys.join('') : main.scope);
     if (chip) c.appendChild(el('span', 'kt-chip', chip));
     if (multi) c.appendChild(el('div', 'kt-lab', 'Valor mais usado'));
-    const big = el('div', 'kt-big', ktFmt(main.ap));
-    big.appendChild(el('small', '', ' mm'));
-    c.appendChild(big);
     const row = el('div', 'kt-sl');
     const track = el('div', 'kt-track');
     withAp.slice().sort((a, b) => (a === main) - (b === main)).forEach(g => { // o mais usado fica por cima
@@ -963,10 +959,7 @@ function ktCards(groups) {
   if (rtOn.length || rtOff.length) {
     const rg = rtOn.slice().sort((a, b) => b.n - a.n)[0];
     const c = el('section', 'kt-card');
-    const head = el('div', 'kt-head');
-    head.append(el('h4', '', 'Rapid Trigger'), ktToggle(!!rg));
-    c.appendChild(head);
-    c.appendChild(el('p', 'kt-desc', 'Ativa e reinicia a tecla de acordo com a sua intenção de pressionar ou soltar, depois do ponto de atuação.'));
+    c.appendChild(el('h4', '', 'Rapid Trigger'));
     if (!rg) {
       c.appendChild(el('span', 'kt-chip', 'Desativado'));
     } else {
