@@ -969,9 +969,6 @@ function ktCards(groups) {
       const chip = same && (multi || rg.rest) ? 'Todas as teclas com ajuste' : rg.keys.length ? rg.keys.join('') : rg.rest ? rg.label : rg.scope;
       if (chip) c.appendChild(el('span', 'kt-chip', chip));
       const split = rg.act != null && rg.deact != null && rg.act !== rg.deact;
-      const sw = el('div', 'kt-switchrow');
-      sw.append(el('span', 'kt-lab', 'Sensibilidade dividida'), ktToggle(split));
-      c.appendChild(sw);
       if (split) {
         c.append(ktRt('Pressionamento de tecla · ativar', act), ktRt('Largada de tecla · desativar', deact));
         c.appendChild(el('p', 'kt-desc kt-sum', 'Ativação ' + ktMm(act) + ' · Desativação ' + ktMm(deact)));
