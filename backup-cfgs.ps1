@@ -12,7 +12,7 @@ $json = (Invoke-WebRequest -UseBasicParsing $dados).Content | ConvertFrom-Json
 $jogadores = @($json.players.PSObject.Properties | Where-Object { $_.Name -match '^\d{17}$' })
 Write-Host ($jogadores.Count.ToString() + ' jogadores. Isso leva uns 35 minutos; pode deixar rodando.')
 
-$ok = 0; $sem = 0; $erro = 0; $i = 0
+$ok = 0; $sem = 0; $erro = 0; $i = 0; $seguidos = 0
 foreach ($p in $jogadores) {
     $i++
     $sid = $p.Name
@@ -25,12 +25,12 @@ foreach ($p in $jogadores) {
         $cd = [string]$r.Headers['Content-Disposition']
         if ($cd -match 'filename\*?=(?:UTF-8'')?"?[^";]*(\.[A-Za-z0-9]{1,5})"?') { $ext = $Matches[1].ToLower() }
         [IO.File]::WriteAllBytes((Join-Path $pasta ($nome + '_' + $sid + $ext)), $r.RawContentStream.ToArray())
-        $ok++
+        $ok++; $seguidos = 0
     } catch {
         $code = 0
         if ($_.Exception.Response) { $code = [int]$_.Exception.Response.StatusCode }
-        if ($code -eq 403 -or $code -eq 429) { Write-Host "Bloqueado ($code). Parando; o que ja foi baixado fica salvo."; break }
-        if ($code -eq 404) { $sem++ } else { $erro++; Write-Host ("Erro em " + $nome + ": " + $_.Exception.Message) }
+        if ($code -eq 429) { Write-Host 'Muitas requisicoes (429). Parando; o que ja foi baixado fica salvo.'; break }
+        if ($code -eq 403 -or $code -eq 404) { $sem++; $seguidos++; if ($seguidos -ge 25) { Write-Host '25 recusas seguidas: o site parece estar bloqueando. Parando.'; break } } else { $erro++; Write-Host ("Erro em " + $nome + ": " + $_.Exception.Message) }
     }
     if ($i % 50 -eq 0) { Write-Host "$i de $($jogadores.Count)..." }
 }

@@ -61,7 +61,7 @@ def main():
     print(f"{len(players)} jogadores com SteamID; {len(todo)} para baixar agora")
     s = requests.Session()
     s.headers.update({"User-Agent": UA})
-    saved = changed = missing = errors = 0
+    saved = changed = missing = errors = refused = 0
     for sid in todo:
         time.sleep(a.delay)
         try:
@@ -72,15 +72,20 @@ def main():
             if errors >= 10:
                 break
             continue
-        if r.status_code in (403, 429):
-            print(f"Bloqueado ({r.status_code}), parando por hoje")
+        if r.status_code == 429:
+            print("429, parando por hoje")
             break
         entry = index.setdefault(sid, {})
         entry.update({"name": players[sid], "checked": today.isoformat()})
-        if r.status_code == 404 or not r.content:
-            missing += 1  # jogador sem CFG no CyberShoke
+        if r.status_code in (403, 404) or not r.content:
+            missing += 1  # jogador sem CFG publica no CyberShoke (403/404); so para se vierem muitos seguidos
             entry["has_cfg"] = False
+            refused += 1
+            if refused >= 25:
+                print("25 recusas seguidas: o site parece estar bloqueando, parando")
+                break
             continue
+        refused = 0
         if not r.ok:
             print("HTTP", r.status_code, players[sid])
             errors += 1
