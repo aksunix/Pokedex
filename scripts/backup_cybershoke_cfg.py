@@ -36,6 +36,7 @@ def main():
     ap.add_argument("--max", type=int, default=1100)
     ap.add_argument("--delay", type=float, default=2.0)
     ap.add_argument("--refresh-days", type=int, default=3)
+    ap.add_argument("--nocfg-days", type=int, default=15, help="intervalo para jogadores sem CFG publica")
     a = ap.parse_args()
 
     with open(a.pro, encoding="utf-8") as f:
@@ -54,18 +55,29 @@ def main():
     today = dt.date.today()
 
     def stale(sid):
-        d = (index.get(sid) or {}).get("checked")
-        return d is None or (today - dt.date.fromisoformat(d)).days >= a.refresh_days
+        e = index.get(sid) or {}
+        d = e.get("checked")
+        if d is None:
+            return True
+        # quem nao tem CFG publica muda raramente: confere com menos frequencia
+        limite = a.refresh_days if e.get("has_cfg") else a.nocfg_days
+        return (today - dt.date.fromisoformat(d)).days >= limite
 
     todo = sorted((s for s in players if stale(s)), key=lambda s: (index.get(s) or {}).get("checked", ""))[: a.max]
     print(f"{len(players)} jogadores com SteamID; {len(todo)} para baixar agora")
     s = requests.Session()
     s.headers.update({"User-Agent": UA})
-    saved = changed = missing = errors = refused = 0
+    saved = changed = missing = errors = refused = unchanged = 0
     for sid in todo:
         time.sleep(a.delay)
         try:
-            r = s.get(URL + sid, timeout=30)
+            old = index.get(sid) or {}
+            cond = {}
+            if old.get("etag"):
+                cond["If-None-Match"] = old["etag"]
+            if old.get("last_modified"):
+                cond["If-Modified-Since"] = old["last_modified"]
+            r = s.get(URL + sid, headers=cond, timeout=30)
         except requests.RequestException as e:
             print("erro (pulando):", players[sid], e)
             errors += 1
@@ -77,6 +89,10 @@ def main():
             break
         entry = index.setdefault(sid, {})
         entry.update({"name": players[sid], "checked": today.isoformat()})
+        if r.status_code == 304:  # o site confirmou que nao mudou: nada para baixar nem gravar
+            unchanged += 1
+            refused = 0
+            continue
         if r.status_code in (403, 404) or not r.content:
             missing += 1  # jogador sem CFG publica no CyberShoke (403/404); so para se vierem muitos seguidos
             entry["has_cfg"] = False
@@ -100,11 +116,14 @@ def main():
             entry.update({"sha256": digest, "updated": today.isoformat()})
             changed += 1
         entry.update({"file": fname, "size": len(r.content), "has_cfg": True})
+        for hk, ek in (("etag", "etag"), ("last-modified", "last_modified")):
+            if r.headers.get(hk):
+                entry[ek] = r.headers[hk]
         saved += 1
 
     with open(idx_path, "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1, sort_keys=True)
-    print(f"baixadas: {saved} | novas ou alteradas: {changed} | sem CFG: {missing} | erros: {errors}")
+    print(f"baixadas: {saved} | novas ou alteradas: {changed} | sem mudanca (304): {unchanged} | sem CFG: {missing} | erros: {errors}")
     return 0
 
 
