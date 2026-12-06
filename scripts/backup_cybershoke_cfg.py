@@ -36,7 +36,7 @@ def main():
     ap.add_argument("--max", type=int, default=1100)
     ap.add_argument("--delay", type=float, default=2.0)
     ap.add_argument("--refresh-days", type=int, default=3)
-    ap.add_argument("--nocfg-days", type=int, default=15, help="intervalo para jogadores sem CFG publica")
+    ap.add_argument("--nocfg-days", type=int, default=3, help="intervalo para jogadores sem CFG publica")
     a = ap.parse_args()
 
     with open(a.pro, encoding="utf-8") as f:
