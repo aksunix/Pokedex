@@ -5,8 +5,9 @@ concurrency:
   cancel-in-progress: false
 
 on:
-  schedule:
-    - cron: "30 7 */3 * *"
+  # schedule desligado: o CyberShoke bloqueia o GitHub Actions (403). Use backup-cfgs.bat no PC.
+  # schedule:
+  #   - cron: "30 7 */3 * *"
   workflow_dispatch:
     inputs:
       max:
