@@ -1,0 +1,44 @@
+name: Backup das CFGs do CyberShoke
+
+concurrency:
+  group: cybershoke-cfg-backup
+  cancel-in-progress: false
+
+on:
+  schedule:
+    - cron: "30 7 * * 0"
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Maximo de CFGs por execucao"
+        default: "400"
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Baixar CFGs
+        run: python scripts/backup_cybershoke_cfg.py --max "${{ github.event.inputs.max || '400' }}"
+      - name: Salvar no repositorio
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add backup/cybershoke-cfg
+          if git diff --cached --quiet; then echo "Sem mudancas"; exit 0; fi
+          git commit -m "Backup das CFGs do CyberShoke"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "Nao foi possivel enviar o commit"; exit 1
