@@ -33,9 +33,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pro", default="data/pro-settings.json")
     ap.add_argument("--out", default="backup/cybershoke-cfg")
-    ap.add_argument("--max", type=int, default=400)
+    ap.add_argument("--max", type=int, default=1100)
     ap.add_argument("--delay", type=float, default=2.0)
-    ap.add_argument("--refresh-days", type=int, default=14)
+    ap.add_argument("--refresh-days", type=int, default=3)
     a = ap.parse_args()
 
     with open(a.pro, encoding="utf-8") as f:
