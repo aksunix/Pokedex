@@ -1481,6 +1481,7 @@
   "nagzet": "2026-11-11",
   "naitte": "2026-11-11",
   "nami": "2026-11-11",
+  "nami-2": "2026-12-07",
   "natank": "2026-11-11",
   "natehill": "2026-11-11",
   "natosaphix": "2026-11-11",
@@ -2487,6 +2488,7 @@
   "zont1x": "2026-11-11",
   "zoree": "2026-11-12",
   "zorte": "2026-11-12",
+  "zox": "2026-12-07",
   "ztr": "2026-11-12",
   "zweih": "2026-11-12",
   "zynx": "2026-11-12",
@@ -18670,6 +18672,15 @@
     "url": "https://www.hltv.org/stats/players/15662/zorte"
    },
    "name": "zorte"
+  },
+  "zox": {
+   "faceit": {
+    "elo": 1214,
+    "name": "BezhlivbIu",
+    "skill_level": 6,
+    "url": "https://www.faceit.com/ru/players/BezhlivbIu"
+   },
+   "name": "ZoX"
   },
   "ztr": {
    "faceit": {
