@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "top": [
   {
    "nick": "TenZ",
@@ -3987,6 +3987,11 @@
    "nick": "fury5k",
    "slug": "fury5k",
    "team": "Chinggis Warriors"
+  },
+  {
+   "nick": "tired73",
+   "slug": "tired73",
+   "team": "WhiteBIT Team Academy"
   }
  ]
 }

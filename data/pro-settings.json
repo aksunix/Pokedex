@@ -778,6 +778,7 @@
   "https://prosettings.net/players/gizmy/": "2026-12-05",
   "https://prosettings.net/players/gla1ve/": "2026-12-05",
   "https://prosettings.net/players/glance/": "2026-12-05",
+  "https://prosettings.net/players/globex/": "2026-12-09",
   "https://prosettings.net/players/glovee/": "2026-12-05",
   "https://prosettings.net/players/glowiing/": "2026-12-05",
   "https://prosettings.net/players/gmd/": "2026-12-05",
@@ -2205,6 +2206,7 @@
   "https://prosettings.net/players/timthetatman/": "2026-12-05",
   "https://prosettings.net/players/tinchoff/": "2026-12-05",
   "https://prosettings.net/players/tinka/": "2026-12-05",
+  "https://prosettings.net/players/tired73/": "2026-12-09",
   "https://prosettings.net/players/tisora/": "2026-12-05",
   "https://prosettings.net/players/tixx/": "2026-12-05",
   "https://prosettings.net/players/tizian/": "2026-12-05",
@@ -3275,6 +3277,7 @@
   "https://prosettings.net/players/gizmy/": "10",
   "https://prosettings.net/players/gla1ve/": "10",
   "https://prosettings.net/players/glance/": "10",
+  "https://prosettings.net/players/globex/": "10",
   "https://prosettings.net/players/glovee/": "10",
   "https://prosettings.net/players/glowiing/": "10",
   "https://prosettings.net/players/gmd/": "10",
@@ -4702,6 +4705,7 @@
   "https://prosettings.net/players/timthetatman/": "10",
   "https://prosettings.net/players/tinchoff/": "10",
   "https://prosettings.net/players/tinka/": "10",
+  "https://prosettings.net/players/tired73/": "10",
   "https://prosettings.net/players/tisora/": "10",
   "https://prosettings.net/players/tixx/": "10",
   "https://prosettings.net/players/tizian/": "10",
@@ -16960,6 +16964,15 @@
    "resolution": "1920x1080",
    "sensitivity": "0.08",
    "url": "https://prosettings.net/players/glance/"
+  },
+  "globex": {
+   "dpi": "1600",
+   "edpi": "280",
+   "hz": "2000",
+   "name": "globeX",
+   "resolution": "1280x960",
+   "sensitivity": "0.175",
+   "url": "https://prosettings.net/players/globex/"
   },
   "glovee": {
    "dpi": "400",
@@ -38702,6 +38715,16 @@
    "resolution": "1920x1080",
    "url": "https://prosettings.net/players/tinka/"
   },
+  "tired73": {
+   "dpi": "Unknown",
+   "edpi": "Unknown",
+   "hz": "Unknown",
+   "name": "tired73",
+   "resolution": "Unknown",
+   "sensitivity": "Unknown",
+   "url": "https://prosettings.net/players/tired73/",
+   "zoom_sensitivity": "Unknown"
+  },
   "tisora": {
    "dpi": "800",
    "edpi": "184",
@@ -45741,6 +45764,10 @@
   "https://prosettings.net/players/timo/": {
    "name": "timo",
    "steam": "https://steamcommunity.com/id/uytimo/"
+  },
+  "https://prosettings.net/players/tired73/": {
+   "name": "tired73",
+   "steam": "https://steamcommunity.com/id/tired73/"
   },
   "https://prosettings.net/players/tizian/": {
    "name": "tizian",
@@ -63257,6 +63284,7 @@
   "https://prosettings.net/players/gizmy/": "2026-12-05",
   "https://prosettings.net/players/gla1ve/": "2026-12-05",
   "https://prosettings.net/players/glance/": "2026-12-05",
+  "https://prosettings.net/players/globex/": "2026-12-09",
   "https://prosettings.net/players/glovee/": "2026-12-05",
   "https://prosettings.net/players/glowiing/": "2026-12-05",
   "https://prosettings.net/players/gmd/": "2026-12-05",
@@ -64684,6 +64712,7 @@
   "https://prosettings.net/players/timthetatman/": "2026-12-05",
   "https://prosettings.net/players/tinchoff/": "2026-12-05",
   "https://prosettings.net/players/tinka/": "2026-12-05",
+  "https://prosettings.net/players/tired73/": "2026-12-09",
   "https://prosettings.net/players/tisora/": "2026-12-05",
   "https://prosettings.net/players/tixx/": "2026-12-05",
   "https://prosettings.net/players/tizian/": "2026-12-05",
@@ -65754,6 +65783,7 @@
   "https://prosettings.net/players/gizmy/": "2026-12-05",
   "https://prosettings.net/players/gla1ve/": "2026-12-05",
   "https://prosettings.net/players/glance/": "2026-12-05",
+  "https://prosettings.net/players/globex/": "2026-12-09",
   "https://prosettings.net/players/glovee/": "2026-12-05",
   "https://prosettings.net/players/glowiing/": "2026-12-05",
   "https://prosettings.net/players/gmd/": "2026-12-05",
@@ -67181,6 +67211,7 @@
   "https://prosettings.net/players/timthetatman/": "2026-12-05",
   "https://prosettings.net/players/tinchoff/": "2026-12-05",
   "https://prosettings.net/players/tinka/": "2026-12-05",
+  "https://prosettings.net/players/tired73/": "2026-12-09",
   "https://prosettings.net/players/tisora/": "2026-12-05",
   "https://prosettings.net/players/tixx/": "2026-12-05",
   "https://prosettings.net/players/tizian/": "2026-12-05",
@@ -68251,6 +68282,7 @@
   "https://prosettings.net/players/gizmy/": "2026-12-05",
   "https://prosettings.net/players/gla1ve/": "2026-12-05",
   "https://prosettings.net/players/glance/": "2026-12-05",
+  "https://prosettings.net/players/globex/": "2026-12-09",
   "https://prosettings.net/players/glovee/": "2026-12-05",
   "https://prosettings.net/players/glowiing/": "2026-12-05",
   "https://prosettings.net/players/gmd/": "2026-12-05",
@@ -69678,6 +69710,7 @@
   "https://prosettings.net/players/timthetatman/": "2026-12-05",
   "https://prosettings.net/players/tinchoff/": "2026-12-05",
   "https://prosettings.net/players/tinka/": "2026-12-05",
+  "https://prosettings.net/players/tired73/": "2026-12-09",
   "https://prosettings.net/players/tisora/": "2026-12-05",
   "https://prosettings.net/players/tixx/": "2026-12-05",
   "https://prosettings.net/players/tizian/": "2026-12-05",
