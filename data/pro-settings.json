@@ -2175,6 +2175,7 @@
   "https://prosettings.net/players/teddy/": "2026-12-05",
   "https://prosettings.net/players/teeq/": "2026-12-05",
   "https://prosettings.net/players/teeqzy/": "2026-12-05",
+  "https://prosettings.net/players/tein/": "2026-12-10",
   "https://prosettings.net/players/tele/": "2026-12-05",
   "https://prosettings.net/players/tempz/": "2026-12-05",
   "https://prosettings.net/players/tennn/": "2026-12-05",
@@ -4674,6 +4675,7 @@
   "https://prosettings.net/players/teddy/": "10",
   "https://prosettings.net/players/teeq/": "10",
   "https://prosettings.net/players/teeqzy/": "10",
+  "https://prosettings.net/players/tein/": "10",
   "https://prosettings.net/players/tele/": "10",
   "https://prosettings.net/players/tempz/": "10",
   "https://prosettings.net/players/tennn/": "10",
@@ -38192,6 +38194,22 @@
    "resolution": "1920x1080",
    "url": "https://prosettings.net/players/teeqzy/"
   },
+  "tein": {
+   "dpi": "800",
+   "edpi": "800",
+   "hz": "2000",
+   "name": "tein",
+   "resolution": "1920x1080",
+   "sensitivity": "1",
+   "url": "https://prosettings.net/players/tein/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
+   "zoom_sensitivity": "1"
+  },
   "tele": {
    "dpi": "800",
    "edpi": "1000",
@@ -45712,6 +45730,10 @@
   "https://prosettings.net/players/techno4k/": {
    "name": "techno4k",
    "steam": "https://steamcommunity.com/id/technontc/"
+  },
+  "https://prosettings.net/players/tein/": {
+   "name": "tein",
+   "steam": "https://steamcommunity.com/id/tein_cs/"
   },
   "https://prosettings.net/players/tele/": {
    "name": "tele",
@@ -64681,6 +64703,7 @@
   "https://prosettings.net/players/teddy/": "2026-12-05",
   "https://prosettings.net/players/teeq/": "2026-12-05",
   "https://prosettings.net/players/teeqzy/": "2026-12-05",
+  "https://prosettings.net/players/tein/": "2026-12-10",
   "https://prosettings.net/players/tele/": "2026-12-05",
   "https://prosettings.net/players/tempz/": "2026-12-05",
   "https://prosettings.net/players/tennn/": "2026-12-05",
@@ -67180,6 +67203,7 @@
   "https://prosettings.net/players/teddy/": "2026-12-05",
   "https://prosettings.net/players/teeq/": "2026-12-05",
   "https://prosettings.net/players/teeqzy/": "2026-12-05",
+  "https://prosettings.net/players/tein/": "2026-12-10",
   "https://prosettings.net/players/tele/": "2026-12-05",
   "https://prosettings.net/players/tempz/": "2026-12-05",
   "https://prosettings.net/players/tennn/": "2026-12-05",
@@ -69679,6 +69703,7 @@
   "https://prosettings.net/players/teddy/": "2026-12-05",
   "https://prosettings.net/players/teeq/": "2026-12-05",
   "https://prosettings.net/players/teeqzy/": "2026-12-05",
+  "https://prosettings.net/players/tein/": "2026-12-10",
   "https://prosettings.net/players/tele/": "2026-12-05",
   "https://prosettings.net/players/tempz/": "2026-12-05",
   "https://prosettings.net/players/tennn/": "2026-12-05",

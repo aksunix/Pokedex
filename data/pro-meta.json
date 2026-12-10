@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "top": [
   {
    "nick": "TenZ",
@@ -284,11 +284,6 @@
    "team": "BetBoom Team"
   },
   {
-   "nick": "juanflatroo",
-   "slug": "juanflatroo",
-   "team": "Bad News Eagles"
-  },
-  {
    "nick": "olofmeister",
    "slug": "olofmeister",
    "team": "FaZe Clan"
@@ -321,7 +316,7 @@
   {
    "nick": "arrozdoce",
    "slug": "arrozdoce",
-   "team": "OG Esports"
+   "team": "Rebels Gaming"
   },
   {
    "nick": "mezii",
@@ -1274,6 +1269,11 @@
    "team": "BetBoom Team"
   },
   {
+   "nick": "Sobol",
+   "slug": "sobol",
+   "team": "Toobisie"
+  },
+  {
    "nick": "Marix",
    "slug": "marix",
    "team": "Nordic Partners Gaming"
@@ -1294,11 +1294,6 @@
    "team": "ENCE"
   },
   {
-   "nick": "Nivera",
-   "slug": "nivera",
-   "team": "Clutchain"
-  },
-  {
    "nick": "slaxz-",
    "slug": "slaxz",
    "team": "M80"
@@ -1311,7 +1306,7 @@
   {
    "nick": "Norwi",
    "slug": "norwi",
-   "team": "Sangal"
+   "team": "BAKS ESPORTS"
   },
   {
    "nick": "MahaR",
@@ -1356,12 +1351,7 @@
   {
    "nick": "snapy",
    "slug": "snapy",
-   "team": "Rebels Gaming"
-  },
-  {
-   "nick": "TMKj",
-   "slug": "tmkj",
-   "team": "Rebels Gaming"
+   "team": "FC Famalicão"
   },
   {
    "nick": "xureba",
@@ -1371,7 +1361,7 @@
   {
    "nick": "NOPEEJ",
    "slug": "nopeej",
-   "team": "Rebels Gaming"
+   "team": "SAW"
   },
   {
    "nick": "Mol011",
@@ -1406,12 +1396,7 @@
   {
    "nick": "sinnopsyy",
    "slug": "sinnopsyy",
-   "team": "Bad News Eagles"
-  },
-  {
-   "nick": "mhL",
-   "slug": "mhl",
-   "team": "Wildcard Gaming"
+   "team": "JiJieHao"
   },
   {
    "nick": "szejn",
@@ -1421,12 +1406,12 @@
   {
    "nick": "JOTA",
    "slug": "jota",
-   "team": "Gaimin Gladiators"
+   "team": "MEIA NOITE"
   },
   {
    "nick": "Tuurtle",
    "slug": "tuurtle",
-   "team": "Fake do Biru"
+   "team": "Turma do Pagode"
   },
   {
    "nick": "shalfey",
@@ -1434,19 +1419,9 @@
    "team": "GamerLegion"
   },
   {
-   "nick": "birdfromsky",
-   "slug": "birdfromsky",
-   "team": "Hashiras"
-  },
-  {
-   "nick": "BnTeT",
-   "slug": "bntet",
-   "team": "Alter Ego"
-  },
-  {
    "nick": "WOOD7",
    "slug": "wood7",
-   "team": "ODDIK"
+   "team": "Turma do Pagode"
   },
   {
    "nick": "kraghen",
@@ -1604,11 +1579,6 @@
    "team": "Hashiras"
   },
   {
-   "nick": "Skadoodle",
-   "slug": "skadoodle",
-   "team": "Without a Roof"
-  },
-  {
    "nick": "Ethan",
    "slug": "ethan",
    "team": "NRG"
@@ -1636,7 +1606,7 @@
   {
    "nick": "steel",
    "slug": "steel",
-   "team": "undefined"
+   "team": "Without a Roof"
   },
   {
    "nick": "s0m",
@@ -1842,6 +1812,11 @@
    "nick": "Keoz",
    "slug": "keoz",
    "team": "GenOne"
+  },
+  {
+   "nick": "nawwk",
+   "slug": "nawwk",
+   "team": "Johnny Speeds"
   },
   {
    "nick": "v1w",
@@ -2116,7 +2091,7 @@
   {
    "nick": "abr",
    "slug": "abr",
-   "team": "Game Hunters"
+   "team": "MEIA NOITE"
   },
   {
    "nick": "AZR",
@@ -2146,7 +2121,7 @@
   {
    "nick": "SHiPZ",
    "slug": "shipz",
-   "team": "500"
+   "team": "Acend"
   },
   {
    "nick": "Bymas",
@@ -2556,7 +2531,7 @@
   {
    "nick": "danistzz",
    "slug": "danistzz",
-   "team": "Sangal"
+   "team": "BAKS ESPORTS"
   },
   {
    "nick": "Chay",
@@ -2641,7 +2616,7 @@
   {
    "nick": "cej0t",
    "slug": "cej0t",
-   "team": "Phantom Esports"
+   "team": "ASTRAL ESPORTS"
   },
   {
    "nick": "uli",
@@ -3036,7 +3011,7 @@
   {
    "nick": "L1haNg",
    "slug": "l1hang",
-   "team": "Rare Atom"
+   "team": "TyLoo"
   },
   {
    "nick": "zweih",
@@ -3296,7 +3271,7 @@
   {
    "nick": "bsd",
    "slug": "bsd",
-   "team": "Game Hunters"
+   "team": "MEIA NOITE"
   },
   {
    "nick": "laser",
@@ -3481,7 +3456,7 @@
   {
    "nick": "xerolte",
    "slug": "xerolte",
-   "team": "The Huns Esports"
+   "team": "NEXVOID"
   },
   {
    "nick": "Veccil",
@@ -3546,7 +3521,7 @@
   {
    "nick": "fREQ",
    "slug": "freq",
-   "team": "Bounty Hunters"
+   "team": "MEIA NOITE"
   },
   {
    "nick": "moonwalk",
@@ -3881,7 +3856,7 @@
   {
    "nick": "rim3",
    "slug": "rim3",
-   "team": "9INE"
+   "team": "PCIFIC Esports"
   },
   {
    "nick": "cerolzin",
@@ -3992,6 +3967,11 @@
    "nick": "tired73",
    "slug": "tired73",
    "team": "WhiteBIT Team Academy"
+  },
+  {
+   "nick": "tein",
+   "slug": "tein",
+   "team": "PURE"
   }
  ]
 }

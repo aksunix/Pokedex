@@ -361,7 +361,7 @@
   "chawzyyy": "2026-11-11",
   "chay": "2026-11-11",
   "chelo": "2026-11-11",
-  "cher1on": "2026-11-10",
+  "cher1on": "2026-12-10",
   "chiawei": "2026-11-11",
   "chichoo": "2026-11-11",
   "chico": "2026-11-11",
@@ -1031,7 +1031,7 @@
   "jyo": "2026-11-11",
   "jzz": "2026-11-11",
   "k0nfig": "2026-11-11",
-  "k0rdy": "2026-11-10",
+  "k0rdy": "2026-12-10",
   "k1-fida": "2026-11-11",
   "k1ng": "2026-11-11",
   "k1ng-korea": "2026-11-20",
@@ -1770,7 +1770,7 @@
   "rdnzao": "2026-11-12",
   "realzin": "2026-11-12",
   "reazy": "2026-11-12",
-  "rec1se": "2026-11-10",
+  "rec1se": "2026-12-10",
   "reck": "2026-11-12",
   "recrent": "2026-11-12",
   "red": "2026-11-12",
@@ -2176,6 +2176,7 @@
   "teddy-2": "2026-11-20",
   "teeq": "2026-11-16",
   "teeqzy": "2026-11-12",
+  "tein": "2026-12-10",
   "tele": "2026-11-12",
   "tempz": "2026-11-12",
   "tennn": "2026-11-12",
@@ -4775,7 +4776,7 @@
   },
   "cher1on": {
    "faceit": {
-    "elo": 3608,
+    "elo": 3609,
     "name": "Cher1on",
     "skill_level": 10,
     "url": "https://www.faceit.com/ru/players/Cher1on"
@@ -9094,7 +9095,7 @@
   },
   "k0rdy": {
    "faceit": {
-    "elo": 4053,
+    "elo": 4183,
     "name": "k99y",
     "skill_level": 10,
     "url": "https://www.faceit.com/ru/players/k99y"
@@ -13981,7 +13982,7 @@
   },
   "rec1se": {
    "faceit": {
-    "elo": 3885,
+    "elo": 3682,
     "name": "rec1se",
     "skill_level": 10,
     "url": "https://www.faceit.com/ru/players/rec1se"
