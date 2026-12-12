@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "top": [
   {
    "nick": "TenZ",
@@ -294,11 +294,6 @@
    "team": "FaZe Clan"
   },
   {
-   "nick": "rigoN",
-   "slug": "rigon",
-   "team": "Eternal Fire"
-  },
-  {
    "nick": "cadiaN",
    "slug": "cadian",
    "team": "OG Esports"
@@ -474,11 +469,6 @@
    "team": "100 Thieves"
   },
   {
-   "nick": "felps",
-   "slug": "felps",
-   "team": "Gaimin Gladiators"
-  },
-  {
    "nick": "Rip",
    "slug": "rip",
    "team": "Fire Flux Esports"
@@ -629,11 +619,6 @@
    "team": "Aurora"
   },
   {
-   "nick": "emi",
-   "slug": "emi",
-   "team": "Partizan Esports"
-  },
-  {
    "nick": "Draken",
    "slug": "draken",
    "team": "Johnny Speeds"
@@ -661,7 +646,7 @@
   {
    "nick": "DemQQ",
    "slug": "demqq",
-   "team": "Eternal Fire"
+   "team": "WhiteBIT Team"
   },
   {
    "nick": "SIXER",
@@ -896,7 +881,7 @@
   {
    "nick": "iDISBALANCE",
    "slug": "idisbalance",
-   "team": "AMKAL"
+   "team": "Bebop"
   },
   {
    "nick": "b1elany",
@@ -927,11 +912,6 @@
    "nick": "DeStiNy",
    "slug": "destiny",
    "team": "Galorys"
-  },
-  {
-   "nick": "zevy",
-   "slug": "zevy",
-   "team": "Fluxo"
   },
   {
    "nick": "Queenix",
@@ -976,7 +956,7 @@
   {
    "nick": "MarkE",
    "slug": "marke",
-   "team": "Skinrave Esports"
+   "team": "Voca"
   },
   {
    "nick": "ScrunK",
@@ -986,7 +966,7 @@
   {
    "nick": "EMSTAR",
    "slug": "emstar",
-   "team": "Eternal Fire"
+   "team": "Misa Esports"
   },
   {
    "nick": "mir",
@@ -1047,11 +1027,6 @@
    "nick": "REZ",
    "slug": "rez",
    "team": "GamerLegion"
-  },
-  {
-   "nick": "miksozzz",
-   "slug": "miksozzz",
-   "team": "Wave Esports"
   },
   {
    "nick": "fakerealityy",
@@ -1154,11 +1129,6 @@
    "team": "Ninjas in Pyjamas"
   },
   {
-   "nick": "KENSI",
-   "slug": "kensi",
-   "team": "AMKAL"
-  },
-  {
    "nick": "zorte",
    "slug": "zorte",
    "team": "BetBoom Team"
@@ -1226,7 +1196,7 @@
   {
    "nick": "XELLOW",
    "slug": "xellow",
-   "team": "Nexus Gaming"
+   "team": "aimclub"
   },
   {
    "nick": "brzer",
@@ -1477,11 +1447,6 @@
    "nick": "Masi",
    "slug": "masi",
    "team": "QMISTRY"
-  },
-  {
-   "nick": "syncD",
-   "slug": "syncd",
-   "team": "Wave Esports"
   },
   {
    "nick": "ninjaZ",
@@ -1749,19 +1714,9 @@
    "team": "Finest"
   },
   {
-   "nick": "kreaz",
-   "slug": "kreaz",
-   "team": "INFINITE ESPORTS"
-  },
-  {
-   "nick": "PlesseN",
-   "slug": "plessen",
-   "team": "Alliance"
-  },
-  {
    "nick": "bodyy",
    "slug": "bodyy",
-   "team": "3DMAX"
+   "team": "OG Esports"
   },
   {
    "nick": "JW",
@@ -1929,11 +1884,6 @@
    "team": "HEROIC"
   },
   {
-   "nick": "Luken",
-   "slug": "luken",
-   "team": "Gaimin Gladiators"
-  },
-  {
    "nick": "sk0R",
    "slug": "sk0r",
    "team": "Chinggis Warriors"
@@ -2081,7 +2031,7 @@
   {
    "nick": "Ex3rcice",
    "slug": "ex3rcice",
-   "team": "3DMAX"
+   "team": "OG Esports"
   },
   {
    "nick": "Djoko",
@@ -2097,11 +2047,6 @@
    "nick": "SHiPZ",
    "slug": "shipz",
    "team": "Acend"
-  },
-  {
-   "nick": "Bymas",
-   "slug": "bymas",
-   "team": "Luminosity"
   },
   {
    "nick": "dexter",
@@ -2204,11 +2149,6 @@
    "team": "Team Envy"
   },
   {
-   "nick": "history",
-   "slug": "history",
-   "team": "9z Team"
-  },
-  {
    "nick": "ANa",
    "slug": "ana",
    "team": "Imperial fe"
@@ -2242,11 +2182,6 @@
    "nick": "lattykk",
    "slug": "lattykk",
    "team": "magic"
-  },
-  {
-   "nick": "TRAVIS",
-   "slug": "travis",
-   "team": "AMKAL"
   },
   {
    "nick": "Razzmo",
@@ -2411,7 +2346,7 @@
   {
    "nick": "sstiNiX",
    "slug": "sstinix",
-   "team": "AMKAL"
+   "team": "XMETA"
   },
   {
    "nick": "salazar",
@@ -2471,12 +2406,7 @@
   {
    "nick": "DEPRESHN",
    "slug": "depreshn",
-   "team": "Atreides"
-  },
-  {
-   "nick": "Dementor",
-   "slug": "dementor",
-   "team": "M1X KS"
+   "team": "Drama Esports"
   },
   {
    "nick": "HUASOPEEK",
@@ -2487,6 +2417,11 @@
    "nick": "danistzz",
    "slug": "danistzz",
    "team": "BAKS ESPORTS"
+  },
+  {
+   "nick": "Dragon",
+   "slug": "dragon",
+   "team": "Hype Tech"
   },
   {
    "nick": "Chay",
@@ -2542,11 +2477,6 @@
    "nick": "matios",
    "slug": "matios",
    "team": "Turma do Pagode"
-  },
-  {
-   "nick": "ponter",
-   "slug": "ponter",
-   "team": "Bounty Hunters"
   },
   {
    "nick": "naitte",
@@ -2626,7 +2556,7 @@
   {
    "nick": "VLDN",
    "slug": "vldn",
-   "team": "Partizan Esports"
+   "team": "Hype Tech"
   },
   {
    "nick": "t9rnay",
@@ -2646,7 +2576,7 @@
   {
    "nick": "Kind0",
    "slug": "kind0",
-   "team": "Partizan Esports"
+   "team": "Hype Tech"
   },
   {
    "nick": "AZUWU",
@@ -2657,11 +2587,6 @@
    "nick": "swicher",
    "slug": "swicher",
    "team": "Viperio"
-  },
-  {
-   "nick": "Infinite",
-   "slug": "infinite",
-   "team": "Voca"
   },
   {
    "nick": "SLIGHT",
@@ -2737,11 +2662,6 @@
    "nick": "aNdu",
    "slug": "andu",
    "team": "PURE"
-  },
-  {
-   "nick": "kye",
-   "slug": "kye",
-   "team": "Fluxo"
   },
   {
    "nick": "alpha",
@@ -2821,7 +2741,7 @@
   {
    "nick": "DARE",
    "slug": "dare",
-   "team": "Elevate"
+   "team": "Voca"
   },
   {
    "nick": "ohnepixel",
@@ -3114,19 +3034,14 @@
    "team": "MIBR"
   },
   {
-   "nick": "simke",
-   "slug": "simke",
-   "team": "Zero Tenacity"
-  },
-  {
    "nick": "brutmonster",
    "slug": "brutmonster",
-   "team": "Zero Tenacity"
+   "team": "Hype Tech"
   },
   {
    "nick": "Cjoffo",
    "slug": "cjoffo",
-   "team": "Zero Tenacity"
+   "team": "Hype Tech"
   },
   {
    "nick": "nEMANHA",
@@ -3136,7 +3051,7 @@
   {
    "nick": "aVN",
    "slug": "avn",
-   "team": "Zero Tenacity"
+   "team": "Hype Tech"
   },
   {
    "nick": "nbqq",
@@ -3364,29 +3279,9 @@
    "team": "Vasco Esports"
   },
   {
-   "nick": "lov1kus",
-   "slug": "lov1kus",
-   "team": "CYBERSHOKE"
-  },
-  {
-   "nick": "notineki",
-   "slug": "notineki",
-   "team": "CYBERSHOKE"
-  },
-  {
    "nick": "bl1x1",
    "slug": "bl1x1",
    "team": "CYBERSHOKE"
-  },
-  {
-   "nick": "FenomeN",
-   "slug": "fenomen",
-   "team": "CYBERSHOKE"
-  },
-  {
-   "nick": "mlhzin",
-   "slug": "mlhzin",
-   "team": "Fluxo"
   },
   {
    "nick": "xerolte",
@@ -3416,7 +3311,7 @@
   {
    "nick": "fr3nd",
    "slug": "fr3nd",
-   "team": "Wildcard Gaming"
+   "team": "PURE"
   },
   {
    "nick": "AW",
@@ -3496,7 +3391,7 @@
   {
    "nick": "miwo",
    "slug": "miwo",
-   "team": "Drama Esports"
+   "team": "SemperFi"
   },
   {
    "nick": "AyeZ",
