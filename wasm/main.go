@@ -16,20 +16,23 @@ import (
 	"strconv"
 	"syscall/js"
 
+	"cs2-parser/fps"
+
 	demoinfocs "github.com/markus-wa/demoinfocs-golang/v6/pkg/demoinfocs"
 	events "github.com/markus-wa/demoinfocs-golang/v6/pkg/demoinfocs/events"
 	"github.com/markus-wa/demoinfocs-golang/v6/pkg/demoinfocs/option"
 )
 
 type PlayerInfo struct {
-	Name          string  `json:"name"`
-	SteamID       uint64  `json:"steamid,string"`
-	CrosshairCode string  `json:"crosshair_code"`
-	ViewmodelFOV  float32 `json:"viewmodel_fov"`
-	ViewmodelX    float64 `json:"viewmodel_offset_x"`
-	ViewmodelY    float64 `json:"viewmodel_offset_y"`
-	ViewmodelZ    float64 `json:"viewmodel_offset_z"`
-	ViewmodelCmd  string  `json:"viewmodel_cmd"`
+	Name          string        `json:"name"`
+	SteamID       uint64        `json:"steamid,string"`
+	CrosshairCode string        `json:"crosshair_code"`
+	ViewmodelFOV  float32       `json:"viewmodel_fov"`
+	ViewmodelX    float64       `json:"viewmodel_offset_x"`
+	ViewmodelY    float64       `json:"viewmodel_offset_y"`
+	ViewmodelZ    float64       `json:"viewmodel_offset_z"`
+	ViewmodelCmd  string        `json:"viewmodel_cmd"`
+	FPS           *fps.Estimate `json:"fps,omitempty"`
 }
 
 // fileReader le um File do navegador usando FileReaderSync (so existe dentro de Workers).
@@ -95,11 +98,28 @@ func parse(file js.Value) {
 	p := demoinfocs.NewParser(
 		bufio.NewReaderSize(fr, 8<<20),
 		option.IgnorePacketEntitiesPanic(true),
+		// o input history (usado no FPS estimado) so vem com o usercmd completo
+		option.UserCmdParsing(option.UserCmdParsingFull),
 	)
 	defer p.Close()
 
 	players := map[uint64]*PlayerInfo{}
 	lastPct := -1
+	meters := map[uint64]*fps.Meter{}
+
+	p.RegisterEventHandler(func(e events.UserCmd) {
+		if e.Player == nil || e.Player.SteamID64 == 0 {
+			return
+		}
+		m := meters[e.Player.SteamID64]
+		if m == nil {
+			m = &fps.Meter{}
+			meters[e.Player.SteamID64] = m
+		}
+		for _, h := range e.Command.GetInputHistory() {
+			m.Add(h.GetFrameNumber(), h.GetPlayerTickCount(), h.GetPlayerTickFraction())
+		}
+	})
 
 	p.RegisterEventHandler(func(e events.FrameDone) {
 		if pct := int(fr.off * 100 / fr.size); pct != lastPct {
@@ -144,7 +164,10 @@ func parse(file js.Value) {
 	// alguns demos terminam com erro no ultimo tick; se ja temos jogadores, seguimos
 
 	result := make([]*PlayerInfo, 0, len(players))
-	for _, v := range players {
+	for id, v := range players {
+		if m := meters[id]; m != nil {
+			v.FPS = m.Result()
+		}
 		result = append(result, v)
 	}
 	sort.Slice(result, func(i, j int) bool { return result[i].Name < result[j].Name })

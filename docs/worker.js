@@ -7,10 +7,10 @@ const go = new Go();
 async function load() {
   let result;
   try {
-    result = await WebAssembly.instantiateStreaming(fetch('parser.wasm?v=20261117-rc2'), go.importObject);
+    result = await WebAssembly.instantiateStreaming(fetch('parser.wasm?v=20261214-fps'), go.importObject);
   } catch (e) {
     // servidores que nao enviam o tipo application/wasm
-    const resp = await fetch('parser.wasm?v=20261117-rc2');
+    const resp = await fetch('parser.wasm?v=20261214-fps');
     result = await WebAssembly.instantiate(await resp.arrayBuffer(), go.importObject);
   }
   go.run(result.instance); // o Go avisa "ready" quando estiver pronto

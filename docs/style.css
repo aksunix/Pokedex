@@ -872,3 +872,11 @@
   .kt-meta { margin: 0; font-size: 13px; line-height: 19px; color: var(--md-on-surface-variant); }
   .dex-detail .keyboard-history { margin: 0; }
 
+
+/* aba FPS do card */
+.fps-box { text-align: center; padding: 18px 12px; }
+.fps-box p { margin: 6px 0 0; }
+.fps-box small { display: block; margin-top: 10px; opacity: .7; }
+.fps-num { display: block; font-size: 52px; line-height: 1.1; }
+.fps-cap { font-weight: 700; }
+.fps-label { display: block; font-size: 13px; opacity: .7; margin-bottom: 4px; }

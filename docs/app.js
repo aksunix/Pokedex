@@ -207,7 +207,7 @@ function setLoading(on) {
 function startWorker() {
   setLoading(true);
   try {
-    worker = new Worker('worker.js?v=20261117-rc2');
+    worker = new Worker('worker.js?v=20261214-fps');
   } catch (e) {
     failLoading('Seu navegador não conseguiu iniciar o analisador. Tente o Chrome, Edge ou Firefox atualizados.');
     return;
@@ -494,6 +494,36 @@ function renderPlayer(p) {
     return b;
   });
   function select(k) { btns.forEach((b, i) => { b.setAttribute('aria-selected', String(i === k)); b.tabIndex = i === k ? 0 : -1; panes[i].hidden = i !== k; }); }
+  // Aba FPS: estimativa calculada a partir dos inputs gravados na demo
+  const fpsPane = el('div', 'pane');
+  fpsPane.setAttribute('role', 'tabpanel');
+  fpsPane.id = 'pane-' + uid + '-2';
+  fpsPane.setAttribute('aria-labelledby', 'tab-' + uid + '-2');
+  if (p.fps) {
+    const box = el('div', 'fps-box');
+    box.append(
+      el('span', 'fps-label', 'FPS estimado (mediana)'),
+      el('strong', 'fps-num', String(p.fps.median)),
+      el('p', '', '80% do tempo entre ' + p.fps.p10 + ' e ' + p.fps.p90),
+      el('p', 'fps-cap', p.fps.cap ? 'Limite provável: ' + p.fps.cap + ' FPS' : 'Nenhum limite aparente'),
+      el('small', '', 'Estimativa pelos inputs da demo, não é o fps_max do jogador.'));
+    fpsPane.appendChild(box);
+  } else {
+    fpsPane.appendChild(el('p', 'empty', 'Esta demo não tem dados suficientes para estimar o FPS.'));
+  }
+  panes.push(fpsPane);
+  const fpsBtn = el('button', '', 'FPS');
+  fpsBtn.type = 'button'; fpsBtn.setAttribute('role', 'tab');
+  fpsBtn.id = 'tab-' + uid + '-2';
+  fpsBtn.setAttribute('aria-controls', fpsPane.id);
+  fpsBtn.onclick = () => select(2);
+  tabs.appendChild(fpsBtn);
+  btns.push(fpsBtn);
+  fpsBtn.onkeydown = e => {
+    const k = { ArrowRight: 0, ArrowLeft: 1, Home: 0, End: 2 }[e.key];
+    if (k === undefined) return;
+    e.preventDefault(); select(k); btns[k].focus();
+  };
   select(p.crosshair_code ? 0 : 1);
   front.append(tabs, ...panes);
 
