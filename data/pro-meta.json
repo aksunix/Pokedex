@@ -664,11 +664,6 @@
    "team": "PARIVISION"
   },
   {
-   "nick": "honda",
-   "slug": "honda",
-   "team": "Vikings KR"
-  },
-  {
    "nick": "sirah",
    "slug": "sirah",
    "team": "100 Thieves"
@@ -807,11 +802,6 @@
    "nick": "MartinezSa",
    "slug": "martinezsa",
    "team": "HEROIC"
-  },
-  {
-   "nick": "Lobanjica",
-   "slug": "lobanjica",
-   "team": "Unluko5"
   },
   {
    "nick": "FL1T",
@@ -1114,11 +1104,6 @@
    "team": "GamerLegion"
   },
   {
-   "nick": "EspiranTo",
-   "slug": "espiranto",
-   "team": "9INE Academy"
-  },
-  {
    "nick": "cool4st",
    "slug": "cool4st",
    "team": "Chinggis Warriors"
@@ -1264,11 +1249,6 @@
    "team": "BIG"
   },
   {
-   "nick": "1mpala",
-   "slug": "1mpala",
-   "team": "V1dar Gaming"
-  },
-  {
    "nick": "qw1nk1",
    "slug": "qw1nk1",
    "team": "K27"
@@ -1392,11 +1372,6 @@
    "nick": "levi",
    "slug": "levi-brazilian",
    "team": "Imperial Esports"
-  },
-  {
-   "nick": "Markeloff",
-   "slug": "markeloff",
-   "team": "ESC Gaming"
   },
   {
    "nick": "kashl1d",
@@ -1959,11 +1934,6 @@
    "team": "Inner Circle"
   },
   {
-   "nick": "Olaie",
-   "slug": "olaie",
-   "team": "Falcons Force"
-  },
-  {
    "nick": "rim3",
    "slug": "rim3",
    "team": "PCIFIC Esports"
@@ -1987,11 +1957,6 @@
    "nick": "ANGE1",
    "slug": "ange1",
    "team": "Natus Vincere"
-  },
-  {
-   "nick": "CoJoMo",
-   "slug": "cojomo",
-   "team": "Perseverance Gaming"
   },
   {
    "nick": "Rainwaker",
@@ -2224,11 +2189,6 @@
    "team": "Nordic Partners Gaming"
   },
   {
-   "nick": "bnc",
-   "slug": "bnc",
-   "team": "ALKA"
-  },
-  {
    "nick": "maxster",
    "slug": "maxster",
    "team": "EYEBALLERS"
@@ -2272,11 +2232,6 @@
    "nick": "mixer",
    "slug": "mixer",
    "team": "MOUZ NXT"
-  },
-  {
-   "nick": "brzer",
-   "slug": "brzer",
-   "team": "CEPTER"
   },
   {
    "nick": "szejn",
@@ -2342,11 +2297,6 @@
    "nick": "S0TF1k",
    "slug": "s0tf1k",
    "team": "Team Spirit Academy"
-  },
-  {
-   "nick": "Ltz",
-   "slug": "ltz",
-   "team": "Fluxo"
   },
   {
    "nick": "jared",
@@ -2457,11 +2407,6 @@
    "nick": "s0und",
    "slug": "s0und",
    "team": "Nexus Gaming"
-  },
-  {
-   "nick": "adeX",
-   "slug": "adex",
-   "team": "Revenant Esports"
   },
   {
    "nick": "Viggo",
@@ -3046,7 +2991,7 @@
   {
    "nick": "t9rnay",
    "slug": "t9rnay",
-   "team": "w7m esports"
+   "team": "Low Cortisol"
   },
   {
    "nick": "xenn",
@@ -3114,11 +3059,6 @@
    "team": "Off Chops"
   },
   {
-   "nick": "d4rty",
-   "slug": "d4rty",
-   "team": "Party Astronauts"
-  },
-  {
    "nick": "OWNER",
    "slug": "owner",
    "team": "Basement Boys"
@@ -3147,16 +3087,6 @@
    "nick": "reiko",
    "slug": "reiko",
    "team": "Walczaki"
-  },
-  {
-   "nick": "flying",
-   "slug": "flying",
-   "team": "Wings Up"
-  },
-  {
-   "nick": "easy",
-   "slug": "easy",
-   "team": "GUN5"
   },
   {
    "nick": "Wolffe",
@@ -3197,11 +3127,6 @@
    "nick": "daps",
    "slug": "daps",
    "team": "NRG"
-  },
-  {
-   "nick": "hardzao",
-   "slug": "hardzao",
-   "team": "Fake do Biru"
   },
   {
    "nick": "Altekz",
@@ -3349,11 +3274,6 @@
    "team": "AM Gaming"
   },
   {
-   "nick": "swicher",
-   "slug": "swicher",
-   "team": "Viperio"
-  },
-  {
    "nick": "andr1x",
    "slug": "andr1x",
    "team": "Drama Esports"
@@ -3381,7 +3301,7 @@
   {
    "nick": "hfah",
    "slug": "hfah",
-   "team": "Venom"
+   "team": "HYPERSPIRIT"
   },
   {
    "nick": "Dani",
@@ -3444,11 +3364,6 @@
    "team": "STATE Esport"
   },
   {
-   "nick": "virtuoso",
-   "slug": "virtuoso",
-   "team": "brazylijski luz"
-  },
-  {
    "nick": "aVN",
    "slug": "avn",
    "team": "Hype Tech"
@@ -3467,11 +3382,6 @@
    "nick": "Ayteel",
    "slug": "ayteel",
    "team": "Phantom Academy"
-  },
-  {
-   "nick": "puni",
-   "slug": "puni",
-   "team": "ALKA"
   },
   {
    "nick": "sNx",
@@ -3524,11 +3434,6 @@
    "team": "PURE"
   },
   {
-   "nick": "nestee",
-   "slug": "nestee",
-   "team": "500 Rush"
-  },
-  {
    "nick": "Skodo",
    "slug": "skodo",
    "team": "WOPA"
@@ -3551,7 +3456,7 @@
   {
    "nick": "Brain47",
    "slug": "brain47",
-   "team": "Phantom Academy"
+   "team": "Betclic Apogee"
   },
   {
    "nick": "kalyambys",
