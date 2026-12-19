@@ -576,6 +576,7 @@
   "dukez": "2026-12-11",
   "dumau": "2026-12-11",
   "dupreeh": "2026-12-11",
+  "dwushka": "2026-12-19",
   "dycha": "2026-12-11",
   "dytor": "2026-12-11",
   "dzii": "2026-12-11",
@@ -748,6 +749,7 @@
   "fresnel": "2026-12-11",
   "fresskowy": "2026-12-11",
   "friberg": "2026-12-11",
+  "frontales": "2026-12-19",
   "frosty": "2026-12-11",
   "frozen": "2026-12-11",
   "frttt": "2026-12-11",
@@ -1048,6 +1050,7 @@
   "kaajak": "2026-12-11",
   "kabal": "2026-12-11",
   "kadavra": "2026-12-11",
+  "kade0": "2026-12-19",
   "kadziu": "2026-12-11",
   "kai": "2026-12-11",
   "kair0n-": "2026-12-11",
@@ -1231,7 +1234,7 @@
   "letshe": "2026-12-13",
   "letw1k3": "2026-12-11",
   "levi": "2026-12-11",
-  "levi-brazilian": "2026-11-19",
+  "levi-brazilian": "2026-12-19",
   "levius": "2026-12-11",
   "levy": "2026-12-11",
   "lewis": "2026-12-11",
@@ -1273,9 +1276,9 @@
   "luckerrr": "2026-12-11",
   "lucks": "2026-12-11",
   "lucky": "2026-12-11",
-  "lucky-danish": "2026-11-19",
+  "lucky-danish": "2026-12-19",
   "lugia": "2026-12-11",
-  "lugsen": "2026-11-19",
+  "lugsen": "2026-12-19",
   "luke12": "2026-12-11",
   "luken": "2026-12-11",
   "lukxo": "2026-12-11",
@@ -1543,7 +1546,7 @@
   "nightz": "2026-12-11",
   "nikitea": "2026-12-18",
   "niko": "2026-12-11",
-  "niko-danish": "2026-11-19",
+  "niko-danish": "2026-12-19",
   "nikodeon": "2026-12-11",
   "nikof": "2026-12-11",
   "nilo": "2026-12-11",
@@ -2481,7 +2484,7 @@
   "zemie": "2026-12-12",
   "zer0": "2026-12-12",
   "zero": "2026-12-12",
-  "zero-chinese": "2026-11-19",
+  "zero-chinese": "2026-12-19",
   "zerona": "2026-12-12",
   "zerrofix": "2026-12-12",
   "zesbeew": "2026-12-12",
@@ -6184,6 +6187,19 @@
    },
    "name": "dupreeh"
   },
+  "dwushka": {
+   "faceit": {
+    "elo": 4153,
+    "name": "dwushka",
+    "skill_level": 10,
+    "url": "https://www.faceit.com/ru/players/dwushka"
+   },
+   "hltv": {
+    "name": "dwushka",
+    "url": "https://www.hltv.org/stats/players/22535/dwushka"
+   },
+   "name": "dwushka"
+  },
   "dycha": {
    "faceit": {
     "elo": 3416,
@@ -7302,6 +7318,19 @@
     "url": "https://www.hltv.org/stats/players/7148/friberg"
    },
    "name": "friberg"
+  },
+  "frontales": {
+   "faceit": {
+    "elo": 4527,
+    "name": "frontales",
+    "skill_level": 10,
+    "url": "https://www.faceit.com/ru/players/frontales"
+   },
+   "hltv": {
+    "name": "frontales",
+    "url": "https://www.hltv.org/stats/players/24806/frontales"
+   },
+   "name": "frontales"
   },
   "frosty": {
    "faceit": {
@@ -9291,6 +9320,19 @@
    },
    "name": "kabal"
   },
+  "kade0": {
+   "faceit": {
+    "elo": 3862,
+    "name": "kade0",
+    "skill_level": 10,
+    "url": "https://www.faceit.com/ru/players/kade0"
+   },
+   "hltv": {
+    "name": "kade0",
+    "url": "https://www.hltv.org/stats/players/18752/kade0"
+   },
+   "name": "kade0"
+  },
   "kadziu": {
    "faceit": {
     "elo": 3545,
@@ -10470,7 +10512,7 @@
   },
   "levi-brazilian": {
    "faceit": {
-    "elo": 3319,
+    "elo": 3096,
     "name": "levi-x-",
     "skill_level": 10,
     "url": "https://www.faceit.com/ru/players/levi-x-"
@@ -12624,7 +12666,7 @@
   },
   "niko-danish": {
    "faceit": {
-    "elo": 2979,
+    "elo": 2887,
     "name": "niko-",
     "skill_level": 10,
     "url": "https://www.faceit.com/ru/players/niko-"

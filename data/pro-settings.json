@@ -576,6 +576,7 @@
   "https://prosettings.net/players/dukez/": "2026-12-05",
   "https://prosettings.net/players/dumau/": "2026-12-05",
   "https://prosettings.net/players/dupreeh/": "2026-12-05",
+  "https://prosettings.net/players/dwushka/": "2026-12-19",
   "https://prosettings.net/players/dycha/": "2026-12-05",
   "https://prosettings.net/players/dytor/": "2026-12-05",
   "https://prosettings.net/players/dzii/": "2026-12-05",
@@ -747,6 +748,7 @@
   "https://prosettings.net/players/freshie/": "2026-12-05",
   "https://prosettings.net/players/fresskowy/": "2026-12-05",
   "https://prosettings.net/players/friberg/": "2026-12-05",
+  "https://prosettings.net/players/frontales/": "2026-12-19",
   "https://prosettings.net/players/frosty/": "2026-12-05",
   "https://prosettings.net/players/frozen/": "2026-12-05",
   "https://prosettings.net/players/frttt/": "2026-12-05",
@@ -1045,6 +1047,7 @@
   "https://prosettings.net/players/kaajak/": "2026-12-05",
   "https://prosettings.net/players/kabal/": "2026-12-05",
   "https://prosettings.net/players/kadavra/": "2026-12-05",
+  "https://prosettings.net/players/kade0/": "2026-12-19",
   "https://prosettings.net/players/kadziu/": "2026-12-05",
   "https://prosettings.net/players/kai/": "2026-12-05",
   "https://prosettings.net/players/kair0n/": "2026-12-05",
@@ -3088,6 +3091,7 @@
   "https://prosettings.net/players/dukez/": "10",
   "https://prosettings.net/players/dumau/": "10",
   "https://prosettings.net/players/dupreeh/": "10",
+  "https://prosettings.net/players/dwushka/": "10",
   "https://prosettings.net/players/dycha/": "10",
   "https://prosettings.net/players/dytor/": "10",
   "https://prosettings.net/players/dzii/": "10",
@@ -3259,6 +3263,7 @@
   "https://prosettings.net/players/freshie/": "10",
   "https://prosettings.net/players/fresskowy/": "10",
   "https://prosettings.net/players/friberg/": "10",
+  "https://prosettings.net/players/frontales/": "10",
   "https://prosettings.net/players/frosty/": "10",
   "https://prosettings.net/players/frozen/": "10",
   "https://prosettings.net/players/frttt/": "10",
@@ -3557,6 +3562,7 @@
   "https://prosettings.net/players/kaajak/": "10",
   "https://prosettings.net/players/kabal/": "10",
   "https://prosettings.net/players/kadavra/": "10",
+  "https://prosettings.net/players/kade0/": "10",
   "https://prosettings.net/players/kadziu/": "10",
   "https://prosettings.net/players/kai/": "10",
   "https://prosettings.net/players/kair0n/": "10",
@@ -13778,6 +13784,22 @@
    },
    "zoom_sensitivity": "1"
   },
+  "dwushka": {
+   "dpi": "800",
+   "edpi": "800.00",
+   "hz": "1000",
+   "name": "dwushka",
+   "resolution": "1280x960",
+   "sensitivity": "1",
+   "url": "https://prosettings.net/players/dwushka/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "-1.2",
+    "offset_z": "-2"
+   },
+   "zoom_sensitivity": "1"
+  },
   "dycha": {
    "dpi": "400",
    "edpi": "600.00",
@@ -16622,6 +16644,22 @@
     "offset_z": "-2"
    },
    "zoom_sensitivity": "1.00"
+  },
+  "frontales": {
+   "dpi": "400",
+   "edpi": "800.00",
+   "hz": "1000",
+   "name": "frontales",
+   "resolution": "1280x960",
+   "sensitivity": "2",
+   "url": "https://prosettings.net/players/frontales/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.3"
+   },
+   "zoom_sensitivity": "1"
   },
   "frosty": {
    "dpi": "2100",
@@ -21098,6 +21136,22 @@
    "resolution": "1280x1024",
    "sensitivity": "0.415",
    "url": "https://prosettings.net/players/kadavra/"
+  },
+  "kade0": {
+   "dpi": "800",
+   "edpi": "800.00",
+   "hz": "1000",
+   "name": "kade0",
+   "resolution": "1024x768",
+   "sensitivity": "1",
+   "url": "https://prosettings.net/players/kade0/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "1",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
+   "zoom_sensitivity": "0.95"
   },
   "kadziu": {
    "dpi": "400",
@@ -43238,606 +43292,6 @@
   }
  },
  "pending": {
-  "https://prosettings.net/players/brk/": {
-   "name": "brk",
-   "steam": "https://steamcommunity.com/id/BRKcs2/"
-  },
-  "https://prosettings.net/players/ciocardau/": {
-   "name": "ciocardau",
-   "steam": "https://steamcommunity.com/id/ciocardau/"
-  },
-  "https://prosettings.net/players/gtw/": {
-   "name": "gtw",
-   "steam": "https://steamcommunity.com/id/withinsomnianothingisreal/"
-  },
-  "https://prosettings.net/players/nikitea/": {
-   "name": "nikitea",
-   "steam": "https://steamcommunity.com/profiles/76561198240113250"
-  },
-  "https://prosettings.net/players/oyesil/": {
-   "name": "oyesil",
-   "steam": "https://steamcommunity.com/profiles/76561198856830947/"
-  },
-  "https://prosettings.net/players/poizon/": {
-   "name": "poizon",
-   "steam": "https://steamcommunity.com/id/poiz0n"
-  },
-  "https://prosettings.net/players/poka/": {
-   "name": "poka",
-   "steam": "https://steamcommunity.com/id/offpoka"
-  },
-  "https://prosettings.net/players/pokamolodoy/": {
-   "name": "pokamolodoy",
-   "steam": "https://steamcommunity.com/id/pokamolodoyPUBG/"
-  },
-  "https://prosettings.net/players/polbandana/": {
-   "name": "polbandana",
-   "steam": "https://steamcommunity.com/id/polbandana/"
-  },
-  "https://prosettings.net/players/polo/": {
-   "name": "polo",
-   "steam": "https://steamcommunity.com/id/polocs2/"
-  },
-  "https://prosettings.net/players/ponter/": {
-   "name": "ponter",
-   "steam": "https://steamcommunity.com/id/ponterzin"
-  },
-  "https://prosettings.net/players/poppins/": {
-   "name": "poppins",
-   "steam": "https://steamcommunity.com/profiles/76561198846819011"
-  },
-  "https://prosettings.net/players/porya/": {
-   "name": "porya",
-   "steam": "https://steamcommunity.com/id/porya/"
-  },
-  "https://prosettings.net/players/pr-czech/": {
-   "name": "pr-czech",
-   "steam": "https://steamcommunity.com/id/PRcsgoo/"
-  },
-  "https://prosettings.net/players/pr1me/": {
-   "name": "pr1me",
-   "steam": "https://steamcommunity.com/id/ggwpses/"
-  },
-  "https://prosettings.net/players/pr1metapz/": {
-   "name": "pr1metapz",
-   "steam": "https://steamcommunity.com/id/pr1metapz/"
-  },
-  "https://prosettings.net/players/proshow/": {
-   "name": "proshow",
-   "steam": "https://steamcommunity.com/id/proshowfps/"
-  },
-  "https://prosettings.net/players/prosus/": {
-   "name": "prosus",
-   "steam": "https://steamcommunity.com/profiles/76561198178801031"
-  },
-  "https://prosettings.net/players/prt/": {
-   "name": "prt",
-   "steam": "https://steamcommunity.com/id/prtcs/"
-  },
-  "https://prosettings.net/players/puni/": {
-   "name": "puni",
-   "steam": "https://steamcommunity.com/id/punics/"
-  },
-  "https://prosettings.net/players/python/": {
-   "name": "python",
-   "steam": "https://steamcommunity.com/id/PythonRoyal/"
-  },
-  "https://prosettings.net/players/q-q/": {
-   "name": "q-q",
-   "steam": "https://steamcommunity.com/id/qqzaN/"
-  },
-  "https://prosettings.net/players/qikert/": {
-   "name": "qikert",
-   "steam": "https://steamcommunity.com/id/Qikert/"
-  },
-  "https://prosettings.net/players/qiyarah/": {
-   "name": "qiyarah",
-   "steam": "https://steamcommunity.com/id/Qiyarah/"
-  },
-  "https://prosettings.net/players/qlocuu/": {
-   "name": "qlocuu",
-   "steam": "https://steamcommunity.com/id/Qlocuu/"
-  },
-  "https://prosettings.net/players/queenix/": {
-   "name": "queenix",
-   "steam": "https://steamcommunity.com/id/Queenix/"
-  },
-  "https://prosettings.net/players/qw1nk1/": {
-   "name": "qw1nk1",
-   "steam": "https://steamcommunity.com/id/meowxdsxdsxd/"
-  },
-  "https://prosettings.net/players/r0kk/": {
-   "name": "r0kk",
-   "steam": "https://steamcommunity.com/profiles/76561199186002918/"
-  },
-  "https://prosettings.net/players/r1nkle/": {
-   "name": "r1nkle",
-   "steam": "https://steamcommunity.com/id/r1nkle1"
-  },
-  "https://prosettings.net/players/r3kt/": {
-   "name": "r3kt",
-   "steam": "https://steamcommunity.com/profiles/76561198728588606/"
-  },
-  "https://prosettings.net/players/r3salt/": {
-   "name": "r3salt",
-   "steam": "https://steamcommunity.com/id/r3salt/"
-  },
-  "https://prosettings.net/players/r3zloo/": {
-   "name": "r3zloo",
-   "steam": "https://steamcommunity.com/id/-r3zlooGG/"
-  },
-  "https://prosettings.net/players/raalz/": {
-   "name": "raalz",
-   "steam": "https://steamcommunity.com/id/raalzzzz/"
-  },
-  "https://prosettings.net/players/radifaction/": {
-   "name": "radifaction",
-   "steam": "https://steamcommunity.com/profiles/76561198027330379"
-  },
-  "https://prosettings.net/players/rage/": {
-   "name": "rage",
-   "steam": "https://steamcommunity.com/id/dmitryrAge/"
-  },
-  "https://prosettings.net/players/raijin/": {
-   "name": "raijin",
-   "steam": "https://steamcommunity.com/id/-Raijin/"
-  },
-  "https://prosettings.net/players/rain/": {
-   "name": "rain",
-   "steam": "https://steamcommunity.com/profiles/76561197997351207"
-  },
-  "https://prosettings.net/players/rainwaker/": {
-   "name": "rainwaker",
-   "steam": "https://steamcommunity.com/profiles/76561198138113790"
-  },
-  "https://prosettings.net/players/rallen/": {
-   "name": "rallen",
-   "steam": "https://steamcommunity.com/id/rallen1337/"
-  },
-  "https://prosettings.net/players/ramz1k/": {
-   "name": "ramz1k",
-   "steam": "https://steamcommunity.com/profiles/76561198107761846"
-  },
-  "https://prosettings.net/players/razzmo/": {
-   "name": "razzmo",
-   "steam": "https://steamcommunity.com/id/razzmoadopted/"
-  },
-  "https://prosettings.net/players/rdnzao/": {
-   "name": "rdnzao",
-   "steam": "https://steamcommunity.com/id/rdnzao/"
-  },
-  "https://prosettings.net/players/realzin/": {
-   "name": "realzin",
-   "steam": "https://steamcommunity.com/id/realzincsgo/"
-  },
-  "https://prosettings.net/players/rec1se/": {
-   "name": "rec1se",
-   "steam": "https://steamcommunity.com/id/rec1se/"
-  },
-  "https://prosettings.net/players/reck/": {
-   "name": "reck",
-   "steam": "https://steamcommunity.com/id/reckftp/"
-  },
-  "https://prosettings.net/players/recrent/": {
-   "name": "recrent",
-   "steam": "https://steamcommunity.com/id/recrent/"
-  },
-  "https://prosettings.net/players/red/": {
-   "name": "red",
-   "steam": "https://steamcommunity.com/profiles/76561198164926020"
-  },
-  "https://prosettings.net/players/redstar/": {
-   "name": "redstar",
-   "steam": "https://steamcommunity.com/id/REDS7AR/"
-  },
-  "https://prosettings.net/players/refrezh/": {
-   "name": "refrezh",
-   "steam": "https://steamcommunity.com/profiles/76561198064864198"
-  },
-  "https://prosettings.net/players/regali/": {
-   "name": "regali",
-   "steam": "https://steamcommunity.com/id/regalixm/"
-  },
-  "https://prosettings.net/players/reiko/": {
-   "name": "reiko",
-   "steam": "https://steamcommunity.com/id/reikocs/"
-  },
-  "https://prosettings.net/players/relyks/": {
-   "name": "relyks",
-   "steam": "https://steamcommunity.com/id/Relyks/"
-  },
-  "https://prosettings.net/players/ren/": {
-   "name": "ren",
-   "steam": "https://steamcommunity.com/profiles/76561199716358563"
-  },
-  "https://prosettings.net/players/rentu/": {
-   "name": "rentu",
-   "steam": "https://steamcommunity.com/profiles/76561198874308218/"
-  },
-  "https://prosettings.net/players/reqqen/": {
-   "name": "reqqen",
-   "steam": "https://steamcommunity.com/id/NotAxell/"
-  },
-  "https://prosettings.net/players/reversive/": {
-   "name": "reversive",
-   "steam": "https://steamcommunity.com/id/reversive10/"
-  },
-  "https://prosettings.net/players/rez/": {
-   "name": "rez",
-   "steam": "https://steamcommunity.com/id/rezofficial/"
-  },
-  "https://prosettings.net/players/ricioli/": {
-   "name": "ricioli",
-   "steam": "https://steamcommunity.com/id/RICIOLI/"
-  },
-  "https://prosettings.net/players/rickeh/": {
-   "name": "rickeh",
-   "steam": "https://steamcommunity.com/id/Rickehyo/"
-  },
-  "https://prosettings.net/players/righi/": {
-   "name": "righi",
-   "steam": "https://steamcommunity.com/profiles/76561198273670913"
-  },
-  "https://prosettings.net/players/rigon/": {
-   "name": "rigon",
-   "steam": "https://steamcommunity.com/id/rigoNcs"
-  },
-  "https://prosettings.net/players/rim3/": {
-   "name": "rim3",
-   "steam": "https://steamcommunity.com/id/oldvalplayer/"
-  },
-  "https://prosettings.net/players/riskyb0b/": {
-   "name": "riskyb0b",
-   "steam": "https://steamcommunity.com/id/riskyb0y10/"
-  },
-  "https://prosettings.net/players/ritchie/": {
-   "name": "ritchie",
-   "steam": "https://steamcommunity.com/id/ritchiEEcsgo/"
-  },
-  "https://prosettings.net/players/rkzinho/": {
-   "name": "rkzinho",
-   "steam": "https://steamcommunity.com/id/rkzinho-/"
-  },
-  "https://prosettings.net/players/rmn/": {
-   "name": "rmn",
-   "steam": "https://steamcommunity.com/id/undertheknife/"
-  },
-  "https://prosettings.net/players/ro1f/": {
-   "name": "ro1f",
-   "steam": "https://steamcommunity.com/id/kallelalle/"
-  },
-  "https://prosettings.net/players/robiin/": {
-   "name": "robiin",
-   "steam": "https://steamcommunity.com/id/robiinxd/"
-  },
-  "https://prosettings.net/players/robo/": {
-   "name": "robo",
-   "steam": "https://steamcommunity.com/profiles/76561199120712009"
-  },
-  "https://prosettings.net/players/rock1ng/": {
-   "name": "rock1ng",
-   "steam": "https://steamcommunity.com/id/rockyshefabatence/"
-  },
-  "https://prosettings.net/players/roej/": {
-   "name": "roej",
-   "steam": "https://steamcommunity.com/id/roej/"
-  },
-  "https://prosettings.net/players/roieee/": {
-   "name": "roieee",
-   "steam": "https://steamcommunity.com/id/MarisaOQ"
-  },
-  "https://prosettings.net/players/ropz/": {
-   "name": "ropz",
-   "steam": "https://steamcommunity.com/id/ropzkah/"
-  },
-  "https://prosettings.net/players/roux/": {
-   "name": "roux",
-   "steam": "https://steamcommunity.com/id/dasdmqkoemkqowlmkldsz/"
-  },
-  "https://prosettings.net/players/rox/": {
-   "name": "rox",
-   "steam": "https://steamcommunity.com/profiles/76561198857331174"
-  },
-  "https://prosettings.net/players/rpk/": {
-   "name": "rpk",
-   "steam": "https://steamcommunity.com/id/RpKKKK/"
-  },
-  "https://prosettings.net/players/rubino/": {
-   "name": "rubino",
-   "steam": "https://steamcommunity.com/id/rubino2k/"
-  },
-  "https://prosettings.net/players/runnin/": {
-   "name": "runnin",
-   "steam": "https://steamcommunity.com/id/runnnnnnin/"
-  },
-  "https://prosettings.net/players/rush/": {
-   "name": "rush",
-   "steam": "https://steamcommunity.com/profiles/76561198023592320"
-  },
-  "https://prosettings.net/players/rusty/": {
-   "name": "rusty",
-   "steam": "https://steamcommunity.com/id/RuStYmoFOKa/"
-  },
-  "https://prosettings.net/players/rutk0/": {
-   "name": "rutk0",
-   "steam": "https://steamcommunity.com/id/theoneandonlygbcghoul/"
-  },
-  "https://prosettings.net/players/ryu/": {
-   "name": "ryu",
-   "steam": "https://steamcommunity.com/id/ryug0d/"
-  },
-  "https://prosettings.net/players/s-chilla/": {
-   "name": "s-chilla",
-   "steam": "https://steamcommunity.com/profiles/76561198964042711"
-  },
-  "https://prosettings.net/players/s0m/": {
-   "name": "s0m",
-   "steam": "https://steamcommunity.com/id/s0m/"
-  },
-  "https://prosettings.net/players/s0tf1k/": {
-   "name": "s0tf1k",
-   "steam": "https://steamcommunity.com/id/dimasotf/"
-  },
-  "https://prosettings.net/players/s0und/": {
-   "name": "s0und",
-   "steam": "https://steamcommunity.com/id/s0und-/"
-  },
-  "https://prosettings.net/players/s1mple/": {
-   "name": "s1mple",
-   "steam": "https://steamcommunity.com/id/officials1mple/"
-  },
-  "https://prosettings.net/players/s1n/": {
-   "name": "s1n",
-   "steam": "https://steamcommunity.com/id/s1nolduzz/"
-  },
-  "https://prosettings.net/players/s1ren/": {
-   "name": "s1ren",
-   "steam": "https://steamcommunity.com/id/aimnotracist"
-  },
-  "https://prosettings.net/players/s1zzi/": {
-   "name": "s1zzi",
-   "steam": "https://steamcommunity.com/id/s1zzi/"
-  },
-  "https://prosettings.net/players/s3nsey/": {
-   "name": "s3nsey",
-   "steam": "https://steamcommunity.com/id/S3NSEYCS/"
-  },
-  "https://prosettings.net/players/saadzin/": {
-   "name": "saadzin",
-   "steam": "https://steamcommunity.com/profiles/76561198100494962"
-  },
-  "https://prosettings.net/players/saffee/": {
-   "name": "saffee",
-   "steam": "https://steamcommunity.com/id/livingfortheKingofkings/"
-  },
-  "https://prosettings.net/players/salazar/": {
-   "name": "salazar",
-   "steam": "https://steamcommunity.com/id/Jasones/"
-  },
-  "https://prosettings.net/players/salo_mux/": {
-   "name": "salo_mux",
-   "steam": "https://steamcommunity.com/id/SALO_MUX/"
-  },
-  "https://prosettings.net/players/samey/": {
-   "name": "samey",
-   "steam": "https://steamcommunity.com/id/SaMeyoo/"
-  },
-  "https://prosettings.net/players/sanji/": {
-   "name": "sanji",
-   "steam": "https://steamcommunity.com/profiles/76561198317627284"
-  },
-  "https://prosettings.net/players/sapec/": {
-   "name": "sapec",
-   "steam": "https://steamcommunity.com/profiles/76561198067523525"
-  },
-  "https://prosettings.net/players/satsu/": {
-   "name": "satsu",
-   "steam": "https://steamcommunity.com/id/hewwohewwo111/"
-  },
-  "https://prosettings.net/players/sausol/": {
-   "name": "sausol",
-   "steam": "https://steamcommunity.com/id/sausol/"
-  },
-  "https://prosettings.net/players/sbt/": {
-   "name": "sbt",
-   "steam": "https://steamcommunity.com/id/sebooos/"
-  },
-  "https://prosettings.net/players/scream/": {
-   "name": "scream",
-   "steam": "https://steamcommunity.com/profiles/76561197988768248"
-  },
-  "https://prosettings.net/players/scrunk/": {
-   "name": "scrunk",
-   "steam": "https://steamcommunity.com/id/ScrunK/"
-  },
-  "https://prosettings.net/players/sdaim/": {
-   "name": "sdaim",
-   "steam": "https://steamcommunity.com/profiles/76561198829202374"
-  },
-  "https://prosettings.net/players/sdy/": {
-   "name": "sdy",
-   "steam": "https://steamcommunity.com/id/4044444444444404/"
-  },
-  "https://prosettings.net/players/seangares/": {
-   "name": "seangares",
-   "steam": "https://steamcommunity.com/id/lineline/"
-  },
-  "https://prosettings.net/players/seb/": {
-   "name": "seb",
-   "steam": "https://steamcommunity.com/id/official_seb/"
-  },
-  "https://prosettings.net/players/seized/": {
-   "name": "seized",
-   "steam": "https://steamcommunity.com/id/seizedwf/"
-  },
-  "https://prosettings.net/players/sellter/": {
-   "name": "sellter",
-   "steam": "https://steamcommunity.com/id/SELLTERRRRRR/"
-  },
-  "https://prosettings.net/players/sener1/": {
-   "name": "sener1",
-   "steam": "https://steamcommunity.com/id/SENER1/"
-  },
-  "https://prosettings.net/players/sense/": {
-   "name": "sense",
-   "steam": "https://steamcommunity.com/id/sense03/"
-  },
-  "https://prosettings.net/players/senzu/": {
-   "name": "senzu",
-   "steam": "https://steamcommunity.com/id/senzucs0/"
-  },
-  "https://prosettings.net/players/sergej/": {
-   "name": "sergej",
-   "steam": "https://steamcommunity.com/id/Sergejjz/"
-  },
-  "https://prosettings.net/players/sh1ro/": {
-   "name": "sh1ro",
-   "steam": "https://steamcommunity.com/id/shhhh1769/"
-  },
-  "https://prosettings.net/players/sh3nanigan/": {
-   "name": "sh3nanigan",
-   "steam": "https://steamcommunity.com/profiles/76561199002772152/"
-  },
-  "https://prosettings.net/players/shahzam/": {
-   "name": "shahzam",
-   "steam": "https://steamcommunity.com/id/shahzamofficial"
-  },
-  "https://prosettings.net/players/shaik/": {
-   "name": "shaik",
-   "steam": "https://www.steamcommunity.com/id/shaiKy"
-  },
-  "https://prosettings.net/players/shalfey/": {
-   "name": "shalfey",
-   "steam": "https://steamcommunity.com/id/shalfey11/"
-  },
-  "https://prosettings.net/players/shane/": {
-   "name": "shane",
-   "steam": "https://steamcommunity.com/profiles/76561198370264168"
-  },
-  "https://prosettings.net/players/shield/": {
-   "name": "shield",
-   "steam": "https://steamcommunity.com/id/shieldxjesus/"
-  },
-  "https://prosettings.net/players/shine/": {
-   "name": "shine",
-   "steam": "https://steamcommunity.com/profiles/76561198157089888"
-  },
-  "https://prosettings.net/players/shipz/": {
-   "name": "shipz",
-   "steam": "https://steamcommunity.com/id/SHiPZ1017/"
-  },
-  "https://prosettings.net/players/shock/": {
-   "name": "shock",
-   "steam": "https://steamcommunity.com/id/shockasi/"
-  },
-  "https://prosettings.net/players/shokz/": {
-   "name": "shokz",
-   "steam": "https://steamcommunity.com/profiles/76561197999855911"
-  },
-  "https://prosettings.net/players/shoowtime/": {
-   "name": "shoowtime",
-   "steam": "https://steamcommunity.com/id/shoowtime/"
-  },
-  "https://prosettings.net/players/shox/": {
-   "name": "shox",
-   "steam": "https://steamcommunity.com/profiles/76561198006920295"
-  },
-  "https://prosettings.net/players/shr/": {
-   "name": "shr",
-   "steam": "https://steamcommunity.com/profiles/76561198026724513"
-  },
-  "https://prosettings.net/players/shrimzy/": {
-   "name": "shrimzy",
-   "steam": "https://steamcommunity.com/id/shrimzy"
-  },
-  "https://prosettings.net/players/shroud/": {
-   "name": "shroud",
-   "steam": "https://steamcommunity.com/id/C9shroud/"
-  },
-  "https://prosettings.net/players/shushan/": {
-   "name": "shushan",
-   "steam": "https://steamcommunity.com/id/shushan_csgo/"
-  },
-  "https://prosettings.net/players/shz/": {
-   "name": "shz",
-   "steam": "https://steamcommunity.com/id/shz4tw/"
-  },
-  "https://prosettings.net/players/sick/": {
-   "name": "sick",
-   "steam": "https://steamcommunity.com/profiles/76561197983822687"
-  },
-  "https://prosettings.net/players/sico/": {
-   "name": "sico",
-   "steam": "https://steamcommunity.com/profiles/76561197999532274"
-  },
-  "https://prosettings.net/players/simke/": {
-   "name": "simke",
-   "steam": "https://steamcommunity.com/id/simke04csgo/"
-  },
-  "https://prosettings.net/players/sink/": {
-   "name": "sink",
-   "steam": "https://steamcommunity.com/id/ElThemis"
-  },
-  "https://prosettings.net/players/sinnopsyy/": {
-   "name": "sinnopsyy",
-   "steam": "https://steamcommunity.com/id/whatsgood0d/"
-  },
-  "https://prosettings.net/players/sirah/": {
-   "name": "sirah",
-   "steam": "https://steamcommunity.com/id/sirahgod/inventory/"
-  },
-  "https://prosettings.net/players/siuhy/": {
-   "name": "siuhy",
-   "steam": "https://steamcommunity.com/id/siuhy/"
-  },
-  "https://prosettings.net/players/sixer/": {
-   "name": "sixer",
-   "steam": "https://steamcommunity.com/id/SIXERcs/"
-  },
-  "https://prosettings.net/players/sjuush/": {
-   "name": "sjuush",
-   "steam": "https://steamcommunity.com/id/sjuush/"
-  },
-  "https://prosettings.net/players/sk0r/": {
-   "name": "sk0r",
-   "steam": "https://steamcommunity.com/id/sk0rcs/"
-  },
-  "https://prosettings.net/players/sk1tt/": {
-   "name": "sk1tt",
-   "steam": "https://steamcommunity.com/id/sk1tt/"
-  },
-  "https://prosettings.net/players/skadoodle/": {
-   "name": "skadoodle",
-   "steam": "https://steamcommunity.com/id/skadoodlecs/"
-  },
-  "https://prosettings.net/players/skejs/": {
-   "name": "skejs",
-   "steam": "https://steamcommunity.com/id/skejsbrorz/"
-  },
-  "https://prosettings.net/players/skizzyee/": {
-   "name": "skizzyee",
-   "steam": "https://steamcommunity.com/id/skizzyee/"
-  },
-  "https://prosettings.net/players/skrimo/": {
-   "name": "skrimo",
-   "steam": "https://steamcommunity.com/id/Skrimow0w/"
-  },
-  "https://prosettings.net/players/skuijke/": {
-   "name": "skuijke",
-   "steam": "https://steamcommunity.com/id/SKUIJKE"
-  },
-  "https://prosettings.net/players/skullz/": {
-   "name": "skullz",
-   "steam": "https://steamcommunity.com/id/skullzcsgo/"
-  },
-  "https://prosettings.net/players/skywhywalker/": {
-   "name": "skywhywalker",
-   "steam": "https://steamcommunity.com/id/skywhywalker/"
-  },
-  "https://prosettings.net/players/sl3nd/": {
-   "name": "sl3nd",
-   "steam": "https://steamcommunity.com/id/-Sl3nD/"
-  },
   "https://prosettings.net/players/slaxejezzz/": {
    "name": "slaxejezzz",
    "steam": "https://steamcommunity.com/profiles/76561198356252021"
@@ -44782,7 +44236,14 @@
    "name": "seangares",
    "resolution": "1920x1080",
    "sensitivity": "0.315",
-   "url": "https://prosettings.net/players/seangares/"
+   "url": "https://prosettings.net/players/seangares/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   }
   },
   "76561197960499780": {
    "dpi": "400",
@@ -45168,6 +44629,12 @@
    "resolution": "1680x1050",
    "sensitivity": "1.00",
    "url": "https://prosettings.net/players/rickeh/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561197963504595": {
@@ -45221,6 +44688,13 @@
    "resolution": "1920x1080",
    "sensitivity": "2",
    "url": "https://prosettings.net/players/seized/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "65",
+    "offset_x": "2",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "0.9"
   },
   "76561197964179892": {
@@ -45278,7 +44752,14 @@
    "hz": "1000",
    "name": "shroud",
    "resolution": "2560x1440",
-   "url": "https://prosettings.net/players/shroud/"
+   "url": "https://prosettings.net/players/shroud/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "1",
+    "offset_z": "-1.5"
+   }
   },
   "76561197965046352": {
    "dpi": "400",
@@ -45389,6 +44870,13 @@
    "resolution": "1024x768",
    "sensitivity": "0.75",
    "url": "https://prosettings.net/players/ritchie/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "0.8"
   },
   "76561197969490124": {
@@ -45439,7 +44927,14 @@
    "name": "Relyks",
    "resolution": "1920x1080",
    "sensitivity": "0.79",
-   "url": "https://prosettings.net/players/relyks/"
+   "url": "https://prosettings.net/players/relyks/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "1",
+    "offset_z": "-1.5"
+   }
   },
   "76561197970863873": {
    "dpi": "800",
@@ -45596,6 +45091,12 @@
    "resolution": "1280x1024",
    "sensitivity": "0.85",
    "url": "https://prosettings.net/players/scrunk/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561197974587647": {
@@ -45957,6 +45458,13 @@
    "resolution": "1024x768",
    "sensitivity": "0.42",
    "url": "https://prosettings.net/players/skadoodle/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561197981621332": {
@@ -46076,7 +45584,14 @@
    "name": "SicK",
    "resolution": "1920x1080",
    "sensitivity": "0.35",
-   "url": "https://prosettings.net/players/sick/"
+   "url": "https://prosettings.net/players/sick/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   }
   },
   "76561197983956651": {
    "dpi": "800",
@@ -46188,6 +45703,13 @@
    "resolution": "1280x960",
    "sensitivity": "1",
    "url": "https://prosettings.net/players/saffee/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561197986490720": {
@@ -46225,6 +45747,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.3",
    "url": "https://prosettings.net/players/pr1me/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561197987212623": {
@@ -46303,6 +45831,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.8",
    "url": "https://prosettings.net/players/sixer/",
+   "viewmodel": {
+    "fov": "65",
+    "offset_x": "2",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561197988627193": {
@@ -46324,12 +45858,46 @@
   },
   "76561197988768248": {
    "dpi": "400",
-   "edpi": "1000",
+   "edpi": "940",
    "hz": "4000",
+   "keyboard": {
+    "alternatives": [],
+    "collected_at": "2026-12-05",
+    "current": {
+     "actuation": "1.2",
+     "actuation_keys": [],
+     "actuation_scope": "Não informado",
+     "author": "stormBOX",
+     "confidence": "community",
+     "date": "4 months ago",
+     "date_iso": "2026-08-07",
+     "evidence_url": "",
+     "evidence_urls": [],
+     "rapid_trigger": "0.3",
+     "rapid_trigger_activate": "",
+     "rapid_trigger_deactivate": "",
+     "rapid_trigger_disabled": false,
+     "rapid_trigger_keys": [],
+     "rapid_trigger_scope": "Não informado",
+     "raw_text": "On Razer Hunstman v3 Pro he uses default rapid trigger profile (1.2 act \\ 0.3 rapid) Wooting – no info..",
+     "score": 2,
+     "source_url": "https://prosettings.net/players/scream/#comment-354946",
+     "status": "Relato da comunidade, sem prova anexada",
+     "support_count": 1
+    },
+    "scanned_at": "2026-12-05"
+   },
    "name": "ScreaM",
    "resolution": "1024x768",
-   "sensitivity": "2.5",
+   "sensitivity": "2.35",
    "url": "https://prosettings.net/players/scream/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561197989140494": {
@@ -46469,6 +46037,13 @@
    "resolution": "1600x900",
    "sensitivity": "1.85",
    "url": "https://prosettings.net/players/roej/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1.2"
   },
   "76561197991272318": {
@@ -46484,7 +46059,7 @@
       "author": "lllllllllllllllll1l1ll",
       "confidence": "clip",
       "date": "7 months ago",
-      "date_iso": "2026-05-08",
+      "date_iso": "2026-05-09",
       "evidence_url": "https://x.com/ropz/status/2050343708374040802?s=46&t=ldcE2zTv-xQq3hHzbTp6yA",
       "evidence_urls": [
        "https://x.com/ropz/status/2050343708374040802?s=46&t=ldcE2zTv-xQq3hHzbTp6yA"
@@ -46508,7 +46083,7 @@
       "author": "CAN",
       "confidence": "clip",
       "date": "11 months ago",
-      "date_iso": "2026-01-08",
+      "date_iso": "2026-01-09",
       "evidence_url": "https://www.twitch.tv/ropz/clip/EntertainingThirstyPancakeHassaanChop-HB02UvSp4jsKRNl6",
       "evidence_urls": [
        "https://www.twitch.tv/ropz/clip/EntertainingThirstyPancakeHassaanChop-HB02UvSp4jsKRNl6"
@@ -46548,7 +46123,7 @@
       "support_count": 1
      }
     ],
-    "collected_at": "2026-12-04",
+    "collected_at": "2026-12-05",
     "current": {
      "actuation": "1.5",
      "actuation_keys": [],
@@ -46556,7 +46131,7 @@
      "author": "roox",
      "confidence": "clip",
      "date": "4 months ago",
-     "date_iso": "2026-08-06",
+     "date_iso": "2026-08-07",
      "evidence_url": "https://www.twitch.tv/ropz/clip/TallHotDragonBloodTrail-sQXEHsyCAO1RXtEj",
      "evidence_urls": [
       "https://www.twitch.tv/ropz/clip/TallHotDragonBloodTrail-sQXEHsyCAO1RXtEj"
@@ -46573,7 +46148,7 @@
      "status": "Clipe compartilhado na discussão; conteúdo ainda não verificado",
      "support_count": 1
     },
-    "scanned_at": "2026-12-04"
+    "scanned_at": "2026-12-05"
    },
    "name": "ropz",
    "resolution": "1920x1080",
@@ -46613,6 +46188,13 @@
    "resolution": "1440x1080",
    "sensitivity": "1.2",
    "url": "https://prosettings.net/players/rallen/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561197991451104": {
@@ -46640,6 +46222,13 @@
    "resolution": "1280x960",
    "sensitivity": "1.2",
    "url": "https://prosettings.net/players/sausol/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561197992220633": {
@@ -46667,6 +46256,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.5",
    "url": "https://prosettings.net/players/proshow/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561197993474578": {
@@ -46713,12 +46308,19 @@
   },
   "76561197994395491": {
    "dpi": "400",
-   "edpi": "512",
+   "edpi": "640.00",
    "hz": "2000",
    "name": "rmn",
    "resolution": "1280x960",
-   "sensitivity": "1.28",
+   "sensitivity": "1.6",
    "url": "https://prosettings.net/players/rmn/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561197994587863": {
@@ -46797,7 +46399,13 @@
    "name": "RUBINO",
    "resolution": "1920x1080",
    "sensitivity": "0.62",
-   "url": "https://prosettings.net/players/rubino/"
+   "url": "https://prosettings.net/players/rubino/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "0",
+    "offset_y": "2",
+    "offset_z": "-1.5"
+   }
   },
   "76561197995817501": {
    "dpi": "800",
@@ -46861,6 +46469,13 @@
    "resolution": "1024x768",
    "sensitivity": "1.6",
    "url": "https://prosettings.net/players/raalz/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561197996321741": {
@@ -46923,6 +46538,13 @@
    "resolution": "1600x900",
    "sensitivity": "0.92",
    "url": "https://prosettings.net/players/rain/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "60",
+    "offset_x": "2",
+    "offset_y": "-2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "0.9"
   },
   "76561197997480650": {
@@ -47073,6 +46695,12 @@
    "resolution": "1024x768",
    "sensitivity": "1.8",
    "url": "https://prosettings.net/players/sico/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561197999584343": {
@@ -47116,6 +46744,13 @@
    "resolution": "1280x960",
    "sensitivity": "0.43",
    "url": "https://prosettings.net/players/shokz/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "0.9"
   },
   "76561198000664245": {
@@ -47238,6 +46873,12 @@
    "resolution": "1152x864",
    "sensitivity": "2.1",
    "url": "https://prosettings.net/players/robiin/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198001596252": {
@@ -47367,6 +47008,13 @@
    "resolution": "1280x960",
    "sensitivity": "0.9",
    "url": "https://prosettings.net/players/q-q/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "0.800032"
   },
   "76561198003521527": {
@@ -47597,6 +47245,13 @@
    "resolution": "1024x768",
    "sensitivity": "2",
    "url": "https://prosettings.net/players/shox/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198007184371": {
@@ -47933,6 +47588,13 @@
    "resolution": "1280x960",
    "sensitivity": "1.35",
    "url": "https://prosettings.net/players/rpk/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198014259134": {
@@ -48535,6 +48197,13 @@
    "resolution": "1280x800",
    "sensitivity": "1.3",
    "url": "https://prosettings.net/players/rush/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198024248129": {
@@ -48594,6 +48263,12 @@
    "resolution": "1280x960",
    "sensitivity": "2.5",
    "url": "https://prosettings.net/players/shushan/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198024905796": {
@@ -48706,6 +48381,12 @@
    "resolution": "1280x960",
    "sensitivity": "2",
    "url": "https://prosettings.net/players/shr/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "1",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198027330379": {
@@ -48716,6 +48397,13 @@
    "resolution": "1280x960",
    "sensitivity": "0.925",
    "url": "https://prosettings.net/players/radifaction/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.10"
   },
   "76561198027648194": {
@@ -48885,6 +48573,13 @@
    "resolution": "1280x960",
    "sensitivity": "2.25",
    "url": "https://prosettings.net/players/queenix/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198030911129": {
@@ -49022,6 +48717,12 @@
    "resolution": "Unknown",
    "sensitivity": "Unknown",
    "url": "https://prosettings.net/players/porya/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "Unknown"
   },
   "76561198034155234": {
@@ -49039,6 +48740,13 @@
    "resolution": "1280x960",
    "sensitivity": "0.95",
    "url": "https://prosettings.net/players/rez/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "0.8"
   },
   "76561198034202275": {
@@ -49047,7 +48755,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
-    "collected_at": "2026-12-04",
+    "collected_at": "2026-12-05",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -49055,7 +48763,7 @@
      "author": "klmkl",
      "confidence": "community",
      "date": "7 months ago",
-     "date_iso": "2026-05-08",
+     "date_iso": "2026-05-09",
      "evidence_url": "",
      "evidence_urls": [],
      "rapid_trigger": "",
@@ -49070,7 +48778,7 @@
      "status": "Relato da comunidade, sem prova anexada",
      "support_count": 1
     },
-    "scanned_at": "2026-12-04"
+    "scanned_at": "2026-12-05"
    },
    "name": "s1mple",
    "resolution": "1280x960",
@@ -49276,6 +48984,13 @@
    "resolution": "1920x1080",
    "sensitivity": "1",
    "url": "https://prosettings.net/players/sdy/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198041416993": {
@@ -49588,7 +49303,14 @@
    "name": "ShahZaM",
    "resolution": "1920x1080",
    "sensitivity": "0.265",
-   "url": "https://prosettings.net/players/shahzam/"
+   "url": "https://prosettings.net/players/shahzam/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1.5"
+   }
   },
   "76561198046344906": {
    "dpi": "400",
@@ -49774,6 +49496,12 @@
    "resolution": "1280x960",
    "sensitivity": "2.00",
    "url": "https://prosettings.net/players/redstar/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198049794434": {
@@ -49962,6 +49690,12 @@
    "resolution": "1280x960",
    "sensitivity": "2.00",
    "url": "https://prosettings.net/players/prt/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198052888143": {
@@ -50081,6 +49815,12 @@
    "resolution": "1024x768",
    "sensitivity": "2.5",
    "url": "https://prosettings.net/players/sbt/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198055109028": {
@@ -50182,6 +49922,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.90",
    "url": "https://prosettings.net/players/shoowtime/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198058500492": {
@@ -50557,6 +50303,12 @@
    "resolution": "1280x960",
    "sensitivity": "2",
    "url": "https://prosettings.net/players/ricioli/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198061801241": {
@@ -50641,6 +50393,13 @@
    "resolution": "1280x960",
    "sensitivity": "2",
    "url": "https://prosettings.net/players/s3nsey/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "-2",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198064058958": {
@@ -50694,6 +50453,13 @@
    "resolution": "1920x1080",
    "sensitivity": "1.8",
    "url": "https://prosettings.net/players/refrezh/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198065294895": {
@@ -51042,6 +50808,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.13",
    "url": "https://prosettings.net/players/sapec/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198067722198": {
@@ -51250,6 +51022,12 @@
    "resolution": "1280x1024",
    "sensitivity": "1",
    "url": "https://prosettings.net/players/ro1f/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "0.818933027098955175"
   },
   "76561198071291375": {
@@ -51417,6 +51195,12 @@
    "resolution": "2560x1440",
    "sensitivity": "1.15",
    "url": "https://prosettings.net/players/recrent/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "1.5",
+    "offset_y": "1",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "0.82"
   },
   "76561198074310843": {
@@ -51622,6 +51406,13 @@
    "resolution": "1024x768",
    "sensitivity": "3.80",
    "url": "https://prosettings.net/players/rage/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198076388653": {
@@ -51714,6 +51505,13 @@
    "resolution": "1024x768",
    "sensitivity": "1.9",
    "url": "https://prosettings.net/players/poizon/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198077857805": {
@@ -51894,7 +51692,7 @@
    "hz": "1000",
    "keyboard": {
     "alternatives": [],
-    "collected_at": "2026-12-04",
+    "collected_at": "2026-12-05",
     "current": {
      "actuation": "",
      "actuation_keys": [],
@@ -51902,7 +51700,7 @@
      "author": "tador1437",
      "confidence": "community",
      "date": "1 month ago",
-     "date_iso": "2026-11-04",
+     "date_iso": "2026-11-05",
      "evidence_url": "",
      "evidence_urls": [],
      "rapid_trigger": "2",
@@ -51917,7 +51715,7 @@
      "status": "Relato da comunidade, sem prova anexada",
      "support_count": 1
     },
-    "scanned_at": "2026-12-04"
+    "scanned_at": "2026-12-05"
    },
    "name": "sh1ro",
    "resolution": "1280x960",
@@ -51925,9 +51723,9 @@
    "url": "https://prosettings.net/players/sh1ro/",
    "viewmodel": {
     "bob": "False",
-    "fov": "68",
+    "fov": "65",
     "offset_x": "2.5",
-    "offset_y": "0.5",
+    "offset_y": "0",
     "offset_z": "-2"
    },
    "zoom_sensitivity": "1"
@@ -52335,6 +52133,13 @@
    "resolution": "1280x1024",
    "sensitivity": "0.9",
    "url": "https://prosettings.net/players/sl3nd/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "63",
+    "offset_x": "1.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198098344244": {
@@ -52422,6 +52227,13 @@
    "resolution": "1280x960",
    "sensitivity": "1.25",
    "url": "https://prosettings.net/players/regali/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198098536184": {
@@ -52458,6 +52270,12 @@
    "resolution": "1280x1024",
    "sensitivity": "3.09",
    "url": "https://prosettings.net/players/saadzin/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198102263776": {
@@ -52468,6 +52286,13 @@
    "resolution": "1280x960",
    "sensitivity": "2.35",
    "url": "https://prosettings.net/players/salazar/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198103921828": {
@@ -52572,6 +52397,12 @@
    "resolution": "Unknown",
    "sensitivity": "2.90",
    "url": "https://prosettings.net/players/ramz1k/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198107964929": {
@@ -52864,6 +52695,13 @@
    "resolution": "1440x1080",
    "sensitivity": "2",
    "url": "https://prosettings.net/players/skullz/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198119098292": {
@@ -53157,6 +52995,13 @@
    "resolution": "1280x960",
    "sensitivity": "1.25",
    "url": "https://prosettings.net/players/qikert/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198127439015": {
@@ -53470,6 +53315,13 @@
    "resolution": "1280x960",
    "sensitivity": "0.95",
    "url": "https://prosettings.net/players/s0tf1k/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "1.5",
+    "offset_y": "1.5",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198135228658": {
@@ -53581,6 +53433,12 @@
    "resolution": "1280x960",
    "sensitivity": "1",
    "url": "https://prosettings.net/players/puni/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198138034396": {
@@ -53607,6 +53465,13 @@
    "resolution": "1280x960",
    "sensitivity": "1.25",
    "url": "https://prosettings.net/players/rainwaker/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198138460341": {
@@ -53617,6 +53482,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.25",
    "url": "https://prosettings.net/players/shz/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198138828475": {
@@ -53661,6 +53532,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.75",
    "url": "https://prosettings.net/players/salo_mux/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198139312718": {
@@ -54098,6 +53975,13 @@
    "resolution": "1920x1080",
    "sensitivity": "2.65",
    "url": "https://prosettings.net/players/siuhy/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198150702257": {
@@ -54108,6 +53992,12 @@
    "resolution": "Unknown",
    "sensitivity": "Unknown",
    "url": "https://prosettings.net/players/reiko/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1"
+   },
    "zoom_sensitivity": "Unknown"
   },
   "76561198151914303": {
@@ -54150,6 +54040,12 @@
    "resolution": "1280x960",
    "sensitivity": "3",
    "url": "https://prosettings.net/players/sener1/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198153097618": {
@@ -54288,6 +54184,12 @@
    "resolution": "1280x1024",
    "sensitivity": "1",
    "url": "https://prosettings.net/players/s0und/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198156353883": {
@@ -54368,6 +54270,12 @@
    "resolution": "1152x864",
    "sensitivity": "0.79",
    "url": "https://prosettings.net/players/shine/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "-1",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198157388473": {
@@ -54405,6 +54313,12 @@
    "resolution": "1152x864",
    "sensitivity": "2.4",
    "url": "https://prosettings.net/players/pr1metapz/",
+   "viewmodel": {
+    "fov": "65",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1.1"
   },
   "76561198158734121": {
@@ -54415,6 +54329,22 @@
    "resolution": "1280x960",
    "sensitivity": "0.75",
    "url": "https://prosettings.net/players/mediocrity/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
+   "zoom_sensitivity": "1"
+  },
+  "76561198158877295": {
+   "dpi": "800",
+   "edpi": "960.00",
+   "hz": "1000",
+   "name": "BRK",
+   "resolution": "1152x864",
+   "sensitivity": "1.2",
+   "url": "https://prosettings.net/players/brk/",
    "viewmodel": {
     "fov": "68",
     "offset_x": "2.5",
@@ -54457,6 +54387,12 @@
    "resolution": "1440x1080",
    "sensitivity": "1.11",
    "url": "https://prosettings.net/players/sjuush/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198160794709": {
@@ -54508,6 +54444,22 @@
    },
    "zoom_sensitivity": "1"
   },
+  "76561198161245944": {
+   "dpi": "800",
+   "edpi": "800.00",
+   "hz": "4000",
+   "name": "Ciocardau",
+   "resolution": "1280x960",
+   "sensitivity": "1",
+   "url": "https://prosettings.net/players/ciocardau/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
+   "zoom_sensitivity": "1"
+  },
   "76561198162408395": {
    "dpi": "800",
    "edpi": "640.00",
@@ -54542,6 +54494,12 @@
    "resolution": "1280x960",
    "sensitivity": "2.35",
    "url": "https://prosettings.net/players/sink/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198164926020": {
@@ -54552,6 +54510,12 @@
    "resolution": "1024x768",
    "sensitivity": "0.8",
    "url": "https://prosettings.net/players/red/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "1.5",
+    "offset_y": "-0.5",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198164970560": {
@@ -54639,6 +54603,13 @@
    "resolution": "1024x768",
    "sensitivity": "1.1",
    "url": "https://prosettings.net/players/s1ren/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "1.5",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198168198200": {
@@ -54666,6 +54637,13 @@
    "resolution": "1280x960",
    "sensitivity": "2",
    "url": "https://prosettings.net/players/ryu/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198168621443": {
@@ -54708,6 +54686,12 @@
    "resolution": "1920x1080",
    "sensitivity": "1.55",
    "url": "https://prosettings.net/players/shock/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "0.80"
   },
   "76561198169630290": {
@@ -54734,6 +54718,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.9",
    "url": "https://prosettings.net/players/qiyarah/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.49"
   },
   "76561198170578957": {
@@ -54821,6 +54811,13 @@
    "resolution": "1440x1080",
    "sensitivity": "2",
    "url": "https://prosettings.net/players/rigon/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1.8"
   },
   "76561198173063479": {
@@ -54929,6 +54926,12 @@
    "resolution": "1920x1080",
    "sensitivity": "1",
    "url": "https://prosettings.net/players/raijin/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198176878303": {
@@ -55044,6 +55047,13 @@
    "resolution": "1280x960",
    "sensitivity": "2.15",
    "url": "https://prosettings.net/players/prosus/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198179538505": {
@@ -55171,6 +55181,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.5",
    "url": "https://prosettings.net/players/shaik/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "1.5",
+    "offset_y": "2",
+    "offset_z": "-1.3"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198184153575": {
@@ -55244,9 +55260,16 @@
    "edpi": "720.00",
    "hz": "1000",
    "name": "s1n",
-   "resolution": "1440x1080",
+   "resolution": "1280x960",
    "sensitivity": "0.9",
    "url": "https://prosettings.net/players/s1n/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198190685310": {
@@ -55327,6 +55350,13 @@
    "resolution": "1440x1080",
    "sensitivity": "1.15",
    "url": "https://prosettings.net/players/python/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "-1",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198192191289": {
@@ -55363,6 +55393,13 @@
    "resolution": "1280x960",
    "sensitivity": "1",
    "url": "https://prosettings.net/players/sense/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.3",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198193174134": {
@@ -55687,6 +55724,13 @@
    "resolution": "1280x960",
    "sensitivity": "1.8",
    "url": "https://prosettings.net/players/rock1ng/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198207848336": {
@@ -55840,6 +55884,12 @@
    "resolution": "1024x768",
    "sensitivity": "2.40",
    "url": "https://prosettings.net/players/shipz/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "1.5",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198215434685": {
@@ -56078,6 +56128,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.85",
    "url": "https://prosettings.net/players/sk1tt/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198238366860": {
@@ -56104,6 +56160,22 @@
    "resolution": "1280x960",
    "sensitivity": "1.5",
    "url": "https://prosettings.net/players/snav/",
+   "zoom_sensitivity": "1"
+  },
+  "76561198240113250": {
+   "dpi": "800",
+   "edpi": "704",
+   "hz": "2000",
+   "name": "nikitea",
+   "resolution": "1280x1024",
+   "sensitivity": "0.88",
+   "url": "https://prosettings.net/players/nikitea/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198242415302": {
@@ -56213,6 +56285,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.8",
    "url": "https://prosettings.net/players/qlocuu/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198246607476": {
@@ -56268,7 +56346,14 @@
    "name": "s0m",
    "resolution": "1920x1080",
    "sensitivity": "0.8",
-   "url": "https://prosettings.net/players/s0m/"
+   "url": "https://prosettings.net/players/s0m/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   }
   },
   "76561198248953762": {
    "dpi": "800",
@@ -56431,6 +56516,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.04",
    "url": "https://prosettings.net/players/shield/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "1",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198254686734": {
@@ -56699,6 +56790,12 @@
    "resolution": "1024x768",
    "sensitivity": "2.2",
    "url": "https://prosettings.net/players/skrimo/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "2.5",
+    "offset_y": "-2",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198271683669": {
@@ -56759,6 +56856,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.7",
    "url": "https://prosettings.net/players/righi/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198274417433": {
@@ -57254,6 +57357,13 @@
    "resolution": "1280x960",
    "sensitivity": "2.77",
    "url": "https://prosettings.net/players/r1nkle/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "0.9"
   },
   "76561198296417934": {
@@ -57303,6 +57413,22 @@
     "offset_z": "-2"
    },
    "zoom_sensitivity": "1"
+  },
+  "76561198303381179": {
+   "dpi": "800",
+   "edpi": "800.00",
+   "hz": "1000",
+   "name": "kade0",
+   "resolution": "1024x768",
+   "sensitivity": "1",
+   "url": "https://prosettings.net/players/kade0/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "1",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
+   "zoom_sensitivity": "0.95"
   },
   "76561198303724772": {
    "dpi": "800",
@@ -57427,6 +57553,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.35",
    "url": "https://prosettings.net/players/rdnzao/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "0",
+    "offset_y": "0",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1.1"
   },
   "76561198308155775": {
@@ -57469,6 +57601,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.1",
    "url": "https://prosettings.net/players/sirah/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198309839541": {
@@ -57485,10 +57623,16 @@
    "dpi": "400",
    "edpi": "580.00",
    "hz": "1000",
-   "name": "PR",
+   "name": "PR (czech)",
    "resolution": "1280x1024",
    "sensitivity": "1.45",
    "url": "https://prosettings.net/players/pr-czech/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "0.9"
   },
   "76561198311857376": {
@@ -57574,6 +57718,13 @@
    "resolution": "1280x768",
    "sensitivity": "1.22",
    "url": "https://prosettings.net/players/sanji/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561198319723208": {
@@ -57688,6 +57839,13 @@
    "resolution": "1920x1080",
    "sensitivity": "3.5",
    "url": "https://prosettings.net/players/reck/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198335534043": {
@@ -57698,6 +57856,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.9",
    "url": "https://prosettings.net/players/simke/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.05"
   },
   "76561198336561021": {
@@ -57708,6 +57872,13 @@
    "resolution": "1440x1080",
    "sensitivity": "1.25",
    "url": "https://prosettings.net/players/skywhywalker/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198336814871": {
@@ -57868,6 +58039,13 @@
    "resolution": "1280x960",
    "sensitivity": "0.8",
    "url": "https://prosettings.net/players/r3salt/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "60",
+    "offset_x": "2.5",
+    "offset_y": "-2",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.2"
   },
   "76561198350606449": {
@@ -58210,6 +58388,13 @@
    "resolution": "1280x960",
    "sensitivity": "2.01",
    "url": "https://prosettings.net/players/shalfey/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198366635943": {
@@ -58220,6 +58405,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.25",
    "url": "https://prosettings.net/players/polbandana/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198370086461": {
@@ -58262,6 +58453,12 @@
    "resolution": "1440x1080",
    "sensitivity": "1.7",
    "url": "https://prosettings.net/players/shane/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "1",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198372023214": {
@@ -58583,6 +58780,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.8",
    "url": "https://prosettings.net/players/poka/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198396338183": {
@@ -59089,6 +59292,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.78",
    "url": "https://prosettings.net/players/r3kt/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.1"
   },
   "76561198765450376": {
@@ -59192,6 +59401,22 @@
    },
    "zoom_sensitivity": "1"
   },
+  "76561198802031225": {
+   "dpi": "400",
+   "edpi": "800.00",
+   "hz": "1000",
+   "name": "frontales",
+   "resolution": "1280x960",
+   "sensitivity": "2",
+   "url": "https://prosettings.net/players/frontales/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.3"
+   },
+   "zoom_sensitivity": "1"
+  },
   "76561198803032451": {
    "dpi": "800",
    "edpi": "920",
@@ -59205,6 +59430,22 @@
     "offset_x": "2.5",
     "offset_y": "0",
     "offset_z": "-1.5"
+   },
+   "zoom_sensitivity": "1"
+  },
+  "76561198803479269": {
+   "dpi": "800",
+   "edpi": "800.00",
+   "hz": "1000",
+   "name": "dwushka",
+   "resolution": "1280x960",
+   "sensitivity": "1",
+   "url": "https://prosettings.net/players/dwushka/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "-1.2",
+    "offset_z": "-2"
    },
    "zoom_sensitivity": "1"
   },
@@ -59248,6 +59489,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.8",
    "url": "https://prosettings.net/players/polo/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198809462276": {
@@ -59328,6 +59575,22 @@
    },
    "zoom_sensitivity": "1"
   },
+  "76561198821632310": {
+   "dpi": "800",
+   "edpi": "560",
+   "hz": "4000",
+   "name": "gtw",
+   "resolution": "1280x960",
+   "sensitivity": "0.7",
+   "url": "https://prosettings.net/players/gtw/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "-1",
+    "offset_z": "-1.5"
+   },
+   "zoom_sensitivity": "1.1"
+  },
   "76561198823425843": {
    "dpi": "800",
    "edpi": "1040",
@@ -59336,6 +59599,12 @@
    "resolution": "1280x1024",
    "sensitivity": "1.3",
    "url": "https://prosettings.net/players/sk0r/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "1",
+    "offset_y": "0",
+    "offset_z": "-1"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198827157023": {
@@ -59362,6 +59631,12 @@
    "resolution": "1280x1024",
    "sensitivity": "0.8",
    "url": "https://prosettings.net/players/sdaim/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198833268012": {
@@ -59504,6 +59779,12 @@
    "resolution": "Unknown",
    "sensitivity": "Unknown",
    "url": "https://prosettings.net/players/rim3/",
+   "viewmodel": {
+    "fov": "60",
+    "offset_x": "1",
+    "offset_y": "1",
+    "offset_z": "-1"
+   },
    "zoom_sensitivity": "Unknown"
   },
   "76561198845426189": {
@@ -59547,6 +59828,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.1",
    "url": "https://prosettings.net/players/poppins/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198846994023": {
@@ -59557,6 +59844,12 @@
    "resolution": "1280x960",
    "sensitivity": "2.2",
    "url": "https://prosettings.net/players/skizzyee/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198850020186": {
@@ -59643,6 +59936,22 @@
    },
    "zoom_sensitivity": "1"
   },
+  "76561198856830947": {
+   "dpi": "800",
+   "edpi": "1120.00",
+   "hz": "1000",
+   "name": "oyesil",
+   "resolution": "1280x960",
+   "sensitivity": "1.4",
+   "url": "https://prosettings.net/players/oyesil/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
+   "zoom_sensitivity": "1"
+  },
   "76561198857331174": {
    "dpi": "800",
    "edpi": "1360.00",
@@ -59651,6 +59960,13 @@
    "resolution": "1024x768",
    "sensitivity": "1.7",
    "url": "https://prosettings.net/players/rox/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.1"
   },
   "76561198858681422": {
@@ -59723,6 +60039,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.8",
    "url": "https://prosettings.net/players/rentu/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198874529807": {
@@ -59850,6 +60172,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.05",
    "url": "https://prosettings.net/players/riskyb0b/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198890491804": {
@@ -59982,10 +60310,43 @@
    "dpi": "1600",
    "edpi": "880.00",
    "hz": "1000",
+   "keyboard": {
+    "alternatives": [],
+    "collected_at": "2026-12-05",
+    "current": {
+     "actuation": "",
+     "actuation_keys": [],
+     "actuation_scope": "Não informado",
+     "author": "welartx",
+     "confidence": "community",
+     "date": "3 months ago",
+     "date_iso": "2026-09-06",
+     "evidence_url": "",
+     "evidence_urls": [],
+     "rapid_trigger": "0.15",
+     "rapid_trigger_activate": "0.15",
+     "rapid_trigger_deactivate": "",
+     "rapid_trigger_disabled": false,
+     "rapid_trigger_keys": [],
+     "rapid_trigger_scope": "Não informado",
+     "raw_text": "rapid 0.15 activation 0.30 or vice versa",
+     "score": 0,
+     "source_url": "https://prosettings.net/players/s-chilla/#comment-357135",
+     "status": "Relato da comunidade, sem prova anexada",
+     "support_count": 2
+    },
+    "scanned_at": "2026-12-05"
+   },
    "name": "s-chilla",
    "resolution": "1280x960",
    "sensitivity": "0.55",
    "url": "https://prosettings.net/players/s-chilla/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198964621199": {
@@ -60260,6 +60621,12 @@
    "resolution": "1280x960",
    "sensitivity": "0.8",
    "url": "https://prosettings.net/players/satsu/",
+   "viewmodel": {
+    "fov": "54",
+    "offset_x": "2.5",
+    "offset_y": "-2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561198997281453": {
@@ -60306,12 +60673,18 @@
   },
   "76561199001538362": {
    "dpi": "800",
-   "edpi": "960",
+   "edpi": "984",
    "hz": "1000",
    "name": "s1zzi",
    "resolution": "1280x960",
-   "sensitivity": "1.2",
+   "sensitivity": "1.23",
    "url": "https://prosettings.net/players/s1zzi/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561199002772152": {
@@ -60322,6 +60695,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.7",
    "url": "https://prosettings.net/players/sh3nanigan/",
+   "viewmodel": {
+    "fov": "64",
+    "offset_x": "1",
+    "offset_y": "2",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.02"
   },
   "76561199006855597": {
@@ -60332,6 +60711,12 @@
    "resolution": "Unknown",
    "sensitivity": "0.7",
    "url": "https://prosettings.net/players/reqqen/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561199009468655": {
@@ -60352,6 +60737,12 @@
    "resolution": "Unknown",
    "sensitivity": "Unknown",
    "url": "https://prosettings.net/players/rkzinho/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "2",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "Unknown"
   },
   "76561199011712245": {
@@ -60639,6 +61030,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.25",
    "url": "https://prosettings.net/players/r3zloo/",
+   "viewmodel": {
+    "fov": "63",
+    "offset_x": "2.5",
+    "offset_y": "1",
+    "offset_z": "-2"
+   },
    "zoom_sensitivity": "1"
   },
   "76561199046478501": {
@@ -61127,6 +61524,12 @@
    "resolution": "1024x768",
    "sensitivity": "1.35",
    "url": "https://prosettings.net/players/robo/",
+   "viewmodel": {
+    "fov": "65",
+    "offset_x": "2.5",
+    "offset_y": "-2",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561199121088563": {
@@ -61279,6 +61682,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.8",
    "url": "https://prosettings.net/players/rec1se/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561199152003116": {
@@ -61380,6 +61789,12 @@
    "resolution": "1280x960",
    "sensitivity": "1.25",
    "url": "https://prosettings.net/players/r0kk/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "0.9"
   },
   "76561199203563345": {
@@ -61502,6 +61917,13 @@
    "resolution": "1680x1050",
    "sensitivity": "2.20",
    "url": "https://prosettings.net/players/sergej/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "65",
+    "offset_x": "1",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1.00"
   },
   "76561199385683733": {
@@ -61555,12 +61977,45 @@
   },
   "76561199439990007": {
    "dpi": "750",
-   "edpi": "1043",
+   "edpi": "1042.5",
    "hz": "2000",
+   "keyboard": {
+    "alternatives": [],
+    "collected_at": "2026-12-05",
+    "current": {
+     "actuation": "1",
+     "actuation_keys": [],
+     "actuation_scope": "Não informado",
+     "author": "nef1_1",
+     "confidence": "community",
+     "date": "23 days ago",
+     "date_iso": "2026-11-12",
+     "evidence_url": "",
+     "evidence_urls": [],
+     "rapid_trigger": "1",
+     "rapid_trigger_activate": "",
+     "rapid_trigger_deactivate": "",
+     "rapid_trigger_disabled": false,
+     "rapid_trigger_keys": [],
+     "rapid_trigger_scope": "Não informado",
+     "raw_text": "1.2 act 1 rt",
+     "score": 2,
+     "source_url": "https://prosettings.net/players/qw1nk1/#comment-359264",
+     "status": "Relato da comunidade, sem prova anexada",
+     "support_count": 1
+    },
+    "scanned_at": "2026-12-05"
+   },
    "name": "qw1nk1",
    "resolution": "1280x960",
-   "sensitivity": "1.390667",
+   "sensitivity": "1.39",
    "url": "https://prosettings.net/players/qw1nk1/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561199447136068": {
@@ -61616,12 +62071,18 @@
   },
   "76561199545295488": {
    "dpi": "400",
-   "edpi": "540",
+   "edpi": "640",
    "hz": "1000",
    "name": "ponter",
    "resolution": "1920x1080",
-   "sensitivity": "1.35",
+   "sensitivity": "1.6",
    "url": "https://prosettings.net/players/ponter/",
+   "viewmodel": {
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "1"
   },
   "76561199591180118": {
@@ -61658,6 +62119,13 @@
    "resolution": "1280x960",
    "sensitivity": "0.7",
    "url": "https://prosettings.net/players/ren/",
+   "viewmodel": {
+    "bob": "False",
+    "fov": "68",
+    "offset_x": "2.5",
+    "offset_y": "0",
+    "offset_z": "-1.5"
+   },
    "zoom_sensitivity": "0.8"
   },
   "76561199752502732": {
@@ -62321,6 +62789,7 @@
   "https://prosettings.net/players/dukez/": "2026-12-05",
   "https://prosettings.net/players/dumau/": "2026-12-05",
   "https://prosettings.net/players/dupreeh/": "2026-12-05",
+  "https://prosettings.net/players/dwushka/": "2026-12-19",
   "https://prosettings.net/players/dycha/": "2026-12-05",
   "https://prosettings.net/players/dytor/": "2026-12-05",
   "https://prosettings.net/players/dzii/": "2026-12-05",
@@ -62492,6 +62961,7 @@
   "https://prosettings.net/players/freshie/": "2026-12-05",
   "https://prosettings.net/players/fresskowy/": "2026-12-05",
   "https://prosettings.net/players/friberg/": "2026-12-05",
+  "https://prosettings.net/players/frontales/": "2026-12-19",
   "https://prosettings.net/players/frosty/": "2026-12-05",
   "https://prosettings.net/players/frozen/": "2026-12-05",
   "https://prosettings.net/players/frttt/": "2026-12-05",
@@ -62790,6 +63260,7 @@
   "https://prosettings.net/players/kaajak/": "2026-12-05",
   "https://prosettings.net/players/kabal/": "2026-12-05",
   "https://prosettings.net/players/kadavra/": "2026-12-05",
+  "https://prosettings.net/players/kade0/": "2026-12-19",
   "https://prosettings.net/players/kadziu/": "2026-12-05",
   "https://prosettings.net/players/kai/": "2026-12-05",
   "https://prosettings.net/players/kair0n/": "2026-12-05",
@@ -64833,6 +65304,7 @@
   "https://prosettings.net/players/dukez/": "2026-12-05",
   "https://prosettings.net/players/dumau/": "2026-12-05",
   "https://prosettings.net/players/dupreeh/": "2026-12-05",
+  "https://prosettings.net/players/dwushka/": "2026-12-19",
   "https://prosettings.net/players/dycha/": "2026-12-05",
   "https://prosettings.net/players/dytor/": "2026-12-05",
   "https://prosettings.net/players/dzii/": "2026-12-05",
@@ -65004,6 +65476,7 @@
   "https://prosettings.net/players/freshie/": "2026-12-05",
   "https://prosettings.net/players/fresskowy/": "2026-12-05",
   "https://prosettings.net/players/friberg/": "2026-12-05",
+  "https://prosettings.net/players/frontales/": "2026-12-19",
   "https://prosettings.net/players/frosty/": "2026-12-05",
   "https://prosettings.net/players/frozen/": "2026-12-05",
   "https://prosettings.net/players/frttt/": "2026-12-05",
@@ -65302,6 +65775,7 @@
   "https://prosettings.net/players/kaajak/": "2026-12-05",
   "https://prosettings.net/players/kabal/": "2026-12-05",
   "https://prosettings.net/players/kadavra/": "2026-12-05",
+  "https://prosettings.net/players/kade0/": "2026-12-19",
   "https://prosettings.net/players/kadziu/": "2026-12-05",
   "https://prosettings.net/players/kai/": "2026-12-05",
   "https://prosettings.net/players/kair0n/": "2026-12-05",
@@ -67345,6 +67819,7 @@
   "https://prosettings.net/players/dukez/": "2026-12-05",
   "https://prosettings.net/players/dumau/": "2026-12-05",
   "https://prosettings.net/players/dupreeh/": "2026-12-05",
+  "https://prosettings.net/players/dwushka/": "2026-12-19",
   "https://prosettings.net/players/dycha/": "2026-12-05",
   "https://prosettings.net/players/dytor/": "2026-12-05",
   "https://prosettings.net/players/dzii/": "2026-12-05",
@@ -67516,6 +67991,7 @@
   "https://prosettings.net/players/freshie/": "2026-12-05",
   "https://prosettings.net/players/fresskowy/": "2026-12-05",
   "https://prosettings.net/players/friberg/": "2026-12-05",
+  "https://prosettings.net/players/frontales/": "2026-12-19",
   "https://prosettings.net/players/frosty/": "2026-12-05",
   "https://prosettings.net/players/frozen/": "2026-12-05",
   "https://prosettings.net/players/frttt/": "2026-12-05",
@@ -67814,6 +68290,7 @@
   "https://prosettings.net/players/kaajak/": "2026-12-05",
   "https://prosettings.net/players/kabal/": "2026-12-05",
   "https://prosettings.net/players/kadavra/": "2026-12-05",
+  "https://prosettings.net/players/kade0/": "2026-12-19",
   "https://prosettings.net/players/kadziu/": "2026-12-05",
   "https://prosettings.net/players/kai/": "2026-12-05",
   "https://prosettings.net/players/kair0n/": "2026-12-05",
