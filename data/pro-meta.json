@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "top": [
   {
    "nick": "donk",
@@ -249,11 +249,6 @@
    "team": "Team Spirit"
   },
   {
-   "nick": "yay",
-   "slug": "yay",
-   "team": "Masterclass"
-  },
-  {
    "nick": "Wicadia",
    "slug": "wicadia",
    "team": "Aurora"
@@ -264,19 +259,24 @@
    "team": "Team Vitality"
   },
   {
+   "nick": "yay",
+   "slug": "yay",
+   "team": "Masterclass"
+  },
+  {
    "nick": "Ax1Le",
    "slug": "ax1le",
    "team": "1WIN"
   },
   {
-   "nick": "TeSeS",
-   "slug": "teses",
-   "team": "Falcons Esports"
-  },
-  {
    "nick": "HeavyGod",
    "slug": "heavygod",
    "team": "G2 Esports"
+  },
+  {
+   "nick": "TeSeS",
+   "slug": "teses",
+   "team": "Falcons Esports"
   },
   {
    "nick": "Spinx",
@@ -334,19 +334,19 @@
    "team": "NRG"
   },
   {
-   "nick": "Jimpphat",
-   "slug": "jimpphat",
-   "team": "Aurora"
-  },
-  {
    "nick": "910",
    "slug": "910",
    "team": "The Mongolz"
   },
   {
-   "nick": "jcobbb",
-   "slug": "jcobbb",
-   "team": "FaZe Clan"
+   "nick": "Jimpphat",
+   "slug": "jimpphat",
+   "team": "Aurora"
+  },
+  {
+   "nick": "SunPayus",
+   "slug": "sunpayus",
+   "team": "FUT Esports"
   },
   {
    "nick": "electronic",
@@ -354,9 +354,9 @@
    "team": "BC.Game"
   },
   {
-   "nick": "SunPayus",
-   "slug": "sunpayus",
-   "team": "FUT Esports"
+   "nick": "jcobbb",
+   "slug": "jcobbb",
+   "team": "FaZe Clan"
   },
   {
    "nick": "xfl0ud",
@@ -369,14 +369,14 @@
    "team": "MOUZ"
   },
   {
-   "nick": "MAJ3R",
-   "slug": "maj3r",
-   "team": "Aurora"
-  },
-  {
    "nick": "bLitz",
    "slug": "blitz",
    "team": "The Mongolz"
+  },
+  {
+   "nick": "MAJ3R",
+   "slug": "maj3r",
+   "team": "Aurora"
   },
   {
    "nick": "jks",
@@ -384,24 +384,24 @@
    "team": "FlyQuest"
   },
   {
-   "nick": "dziugss",
-   "slug": "dziugss",
-   "team": "FUT Esports"
-  },
-  {
    "nick": "insani",
    "slug": "insani",
    "team": "MIBR"
   },
   {
-   "nick": "xelex",
-   "slug": "xelex",
-   "team": "MOUZ"
+   "nick": "dziugss",
+   "slug": "dziugss",
+   "team": "FUT Esports"
   },
   {
    "nick": "hades",
    "slug": "hades",
    "team": "Toobisie"
+  },
+  {
+   "nick": "xelex",
+   "slug": "xelex",
+   "team": "MOUZ"
   },
   {
    "nick": "torzsi",
@@ -424,14 +424,14 @@
    "team": "1WIN"
   },
   {
-   "nick": "Magnojez",
-   "slug": "magnojez",
-   "team": "BetBoom Team"
-  },
-  {
    "nick": "fame",
    "slug": "fame",
    "team": "1WIN"
+  },
+  {
+   "nick": "Magnojez",
+   "slug": "magnojez",
+   "team": "BetBoom Team"
   },
   {
    "nick": "Stewie2k",
@@ -454,14 +454,14 @@
    "team": "HEROIC"
   },
   {
-   "nick": "Nertz",
-   "slug": "nertz",
-   "team": "G2 Esports"
-  },
-  {
    "nick": "Boombl4",
    "slug": "boombl4",
    "team": "BetBoom Team"
+  },
+  {
+   "nick": "Nertz",
+   "slug": "nertz",
+   "team": "G2 Esports"
   },
   {
    "nick": "Magisk",
@@ -494,14 +494,14 @@
    "team": "The Mongolz"
   },
   {
-   "nick": "biguzera",
-   "slug": "biguzera",
-   "team": "paiN Gaming"
-  },
-  {
    "nick": "Krimbo",
    "slug": "krimbo",
    "team": "Ninjas in Pyjamas"
+  },
+  {
+   "nick": "biguzera",
+   "slug": "biguzera",
+   "team": "paiN Gaming"
   },
   {
    "nick": "Rip",
@@ -509,14 +509,14 @@
    "team": "Fire Flux Esports"
   },
   {
-   "nick": "Starry",
-   "slug": "starry",
-   "team": "Lynn Vision"
-  },
-  {
    "nick": "nafany",
    "slug": "nafany",
    "team": "1WIN"
+  },
+  {
+   "nick": "Starry",
+   "slug": "starry",
+   "team": "Lynn Vision"
   },
   {
    "nick": "Jamppi",
@@ -529,14 +529,14 @@
    "team": "Aurora"
   },
   {
-   "nick": "cadiaN",
-   "slug": "cadian",
-   "team": "OG Esports"
-  },
-  {
    "nick": "BELCHONOKK",
    "slug": "belchonokk",
    "team": "1WIN"
+  },
+  {
+   "nick": "cadiaN",
+   "slug": "cadian",
+   "team": "OG Esports"
   },
   {
    "nick": "lauNX",
@@ -549,14 +549,19 @@
    "team": "WW"
   },
   {
+   "nick": "imoRR",
+   "slug": "imorr",
+   "team": "Eternal Fire"
+  },
+  {
    "nick": "arrozdoce",
    "slug": "arrozdoce",
    "team": "Rebels Gaming"
   },
   {
-   "nick": "imoRR",
-   "slug": "imorr",
-   "team": "Eternal Fire"
+   "nick": "SYPH0",
+   "slug": "syph0",
+   "team": "Nemiga Gaming"
   },
   {
    "nick": "tarik",
@@ -567,11 +572,6 @@
    "nick": "Staehr",
    "slug": "staehr",
    "team": "Astralis"
-  },
-  {
-   "nick": "SYPH0",
-   "slug": "syph0",
-   "team": "Nemiga Gaming"
   },
   {
    "nick": "JBOEN",
@@ -604,14 +604,14 @@
    "team": "Ninjas in Pyjamas"
   },
   {
-   "nick": "Subroza",
-   "slug": "subroza",
-   "team": "Masterclass"
-  },
-  {
    "nick": "Gizmy",
    "slug": "gizmy",
    "team": "100 Thieves"
+  },
+  {
+   "nick": "zweih",
+   "slug": "zweih",
+   "team": "PARIVISION"
   },
   {
    "nick": "z4kr",
@@ -619,19 +619,9 @@
    "team": "Lynn Vision"
   },
   {
-   "nick": "Xeppaa",
-   "slug": "xeppaa",
-   "team": "Team Envy"
-  },
-  {
-   "nick": "siuhy",
-   "slug": "siuhy",
-   "team": "Astralis"
-  },
-  {
-   "nick": "cmtry",
-   "slug": "cmtry",
-   "team": "FUT Esports"
+   "nick": "Subroza",
+   "slug": "subroza",
+   "team": "Masterclass"
   },
   {
    "nick": "Kylar",
@@ -639,9 +629,19 @@
    "team": "Phantom Esports"
   },
   {
-   "nick": "zweih",
-   "slug": "zweih",
-   "team": "PARIVISION"
+   "nick": "siuhy",
+   "slug": "siuhy",
+   "team": "Astralis"
+  },
+  {
+   "nick": "Xeppaa",
+   "slug": "xeppaa",
+   "team": "Team Envy"
+  },
+  {
+   "nick": "cmtry",
+   "slug": "cmtry",
+   "team": "FUT Esports"
   },
   {
    "nick": "noway",
@@ -654,19 +654,14 @@
    "team": "Astralis"
   },
   {
-   "nick": "latto",
-   "slug": "latto",
-   "team": "Legacy"
-  },
-  {
-   "nick": "sirah",
-   "slug": "sirah",
-   "team": "100 Thieves"
-  },
-  {
    "nick": "DANK1NG",
    "slug": "dank1ng",
    "team": "TyLoo"
+  },
+  {
+   "nick": "latto",
+   "slug": "latto",
+   "team": "Legacy"
   },
   {
    "nick": "HUASOPEEK",
@@ -674,14 +669,19 @@
    "team": "9z Team"
   },
   {
-   "nick": "hallzerk",
-   "slug": "hallzerk",
-   "team": "NRG"
+   "nick": "sirah",
+   "slug": "sirah",
+   "team": "100 Thieves"
   },
   {
    "nick": "NAF",
    "slug": "naf",
    "team": "Team Liquid"
+  },
+  {
+   "nick": "hallzerk",
+   "slug": "hallzerk",
+   "team": "NRG"
   },
   {
    "nick": "sjuush",
@@ -704,24 +704,24 @@
    "team": "Lynn Vision"
   },
   {
-   "nick": "Neityu",
-   "slug": "neityu",
-   "team": "FaZe Clan"
-  },
-  {
    "nick": "Vexite",
    "slug": "vexite",
    "team": "FlyQuest"
   },
   {
-   "nick": "nilo",
-   "slug": "nilo",
-   "team": "HEROIC"
-  },
-  {
    "nick": "try",
    "slug": "try",
    "team": "Legacy"
+  },
+  {
+   "nick": "Neityu",
+   "slug": "neityu",
+   "team": "FaZe Clan"
+  },
+  {
+   "nick": "nilo",
+   "slug": "nilo",
+   "team": "HEROIC"
   },
   {
    "nick": "xccurate",
@@ -734,19 +734,19 @@
    "team": "Team Liquid"
   },
   {
-   "nick": "blameF",
-   "slug": "blamef",
-   "team": "BIG"
-  },
-  {
    "nick": "dycha",
    "slug": "dycha",
    "team": "Toobisie"
   },
   {
-   "nick": "REZ",
-   "slug": "rez",
-   "team": "GamerLegion"
+   "nick": "MaiL09",
+   "slug": "mail09",
+   "team": "Metizport"
+  },
+  {
+   "nick": "blameF",
+   "slug": "blamef",
+   "team": "BIG"
   },
   {
    "nick": "xiELO",
@@ -759,6 +759,11 @@
    "team": "Nemiga Gaming"
   },
   {
+   "nick": "REZ",
+   "slug": "rez",
+   "team": "GamerLegion"
+  },
+  {
    "nick": "FL1T",
    "slug": "fl1t",
    "team": "PARIVISION"
@@ -769,9 +774,9 @@
    "team": "HEROIC"
   },
   {
-   "nick": "MaiL09",
-   "slug": "mail09",
-   "team": "Metizport"
+   "nick": "npl",
+   "slug": "npl",
+   "team": "B8 Esports"
   },
   {
    "nick": "robo",
@@ -779,9 +784,9 @@
    "team": "Nemiga Gaming"
   },
   {
-   "nick": "npl",
-   "slug": "npl",
-   "team": "B8 Esports"
+   "nick": "KRIMZ",
+   "slug": "krimz",
+   "team": "EYEBALLERS"
   },
   {
    "nick": "VINI",
@@ -789,24 +794,14 @@
    "team": "Imperial Esports"
   },
   {
-   "nick": "DemQQ",
-   "slug": "demqq",
-   "team": "WhiteBIT Team"
-  },
-  {
    "nick": "bondik",
    "slug": "bondik",
    "team": "FAVBET"
   },
   {
-   "nick": "togs",
-   "slug": "togs",
-   "team": "ODDIK"
-  },
-  {
-   "nick": "KRIMZ",
-   "slug": "krimz",
-   "team": "EYEBALLERS"
+   "nick": "DemQQ",
+   "slug": "demqq",
+   "team": "WhiteBIT Team"
   },
   {
    "nick": "JT",
@@ -814,29 +809,14 @@
    "team": "Team Liquid"
   },
   {
+   "nick": "togs",
+   "slug": "togs",
+   "team": "ODDIK"
+  },
+  {
    "nick": "fear",
    "slug": "fear",
    "team": "Fnatic"
-  },
-  {
-   "nick": "Soulfly",
-   "slug": "soulfly",
-   "team": "Eternal Fire"
-  },
-  {
-   "nick": "zorte",
-   "slug": "zorte",
-   "team": "BetBoom Team"
-  },
-  {
-   "nick": "phzy",
-   "slug": "phzy",
-   "team": "Astralis"
-  },
-  {
-   "nick": "ryu",
-   "slug": "ryu",
-   "team": "Astralis"
   },
   {
    "nick": "C4LLM3SU3",
@@ -844,14 +824,39 @@
    "team": "Lynn Vision"
   },
   {
-   "nick": "hypex",
-   "slug": "hypex",
-   "team": "GamerLegion"
+   "nick": "zorte",
+   "slug": "zorte",
+   "team": "BetBoom Team"
+  },
+  {
+   "nick": "Soulfly",
+   "slug": "soulfly",
+   "team": "Eternal Fire"
+  },
+  {
+   "nick": "ryu",
+   "slug": "ryu",
+   "team": "Astralis"
+  },
+  {
+   "nick": "phzy",
+   "slug": "phzy",
+   "team": "Astralis"
   },
   {
    "nick": "khaN",
    "slug": "khan",
    "team": "Nemiga Gaming"
+  },
+  {
+   "nick": "hypex",
+   "slug": "hypex",
+   "team": "GamerLegion"
+  },
+  {
+   "nick": "Jee",
+   "slug": "jee",
+   "team": "TyLoo"
   },
   {
    "nick": "asap",
@@ -864,29 +869,24 @@
    "team": "Eternal Fire"
   },
   {
-   "nick": "Jee",
-   "slug": "jee",
+   "nick": "Zero",
+   "slug": "zero-chinese",
    "team": "TyLoo"
   },
   {
-   "nick": "ROUX",
-   "slug": "roux",
-   "team": "Chinggis Warriors"
-  },
-  {
-   "nick": "jottAAA",
-   "slug": "jottaaa",
-   "team": "Eternal Fire"
-  },
-  {
-   "nick": "TMB",
-   "slug": "tmb",
-   "team": "Phantom Esports"
+   "nick": "Sonic",
+   "slug": "sonic-sa",
+   "team": "NRG"
   },
   {
    "nick": "s1ren",
    "slug": "s1ren",
    "team": "BetBoom Team"
+  },
+  {
+   "nick": "jottAAA",
+   "slug": "jottaaa",
+   "team": "Eternal Fire"
   },
   {
    "nick": "neaLaN",
@@ -899,14 +899,14 @@
    "team": "Acend"
   },
   {
-   "nick": "Sonic",
-   "slug": "sonic-sa",
-   "team": "NRG"
+   "nick": "ROUX",
+   "slug": "roux",
+   "team": "Chinggis Warriors"
   },
   {
-   "nick": "Zero",
-   "slug": "zero-chinese",
-   "team": "TyLoo"
+   "nick": "TMB",
+   "slug": "tmb",
+   "team": "Phantom Esports"
   },
   {
    "nick": "Zellsis",
@@ -914,9 +914,24 @@
    "team": "Sentinels"
   },
   {
+   "nick": "tired73",
+   "slug": "tired73",
+   "team": "WhiteBIT Team Academy"
+  },
+  {
    "nick": "stanislaw",
    "slug": "stanislaw",
    "team": "Metizport"
+  },
+  {
+   "nick": "JDC",
+   "slug": "jdc",
+   "team": "BIG"
+  },
+  {
+   "nick": "dgt",
+   "slug": "dgt",
+   "team": "9z Team"
   },
   {
    "nick": "luchov",
@@ -934,18 +949,8 @@
    "team": "Toobisie"
   },
   {
-   "nick": "JDC",
-   "slug": "jdc",
-   "team": "BIG"
-  },
-  {
    "nick": "meyern",
    "slug": "meyern",
-   "team": "9z Team"
-  },
-  {
-   "nick": "dgt",
-   "slug": "dgt",
    "team": "9z Team"
   },
   {
@@ -954,9 +959,9 @@
    "team": "Imperial Esports"
   },
   {
-   "nick": "ksloks",
-   "slug": "ksloks",
-   "team": "Legacy"
+   "nick": "m1N1",
+   "slug": "m1n1",
+   "team": "JiJieHao"
   },
   {
    "nick": "s1n",
@@ -964,9 +969,9 @@
    "team": "M80"
   },
   {
-   "nick": "FL4MUS",
-   "slug": "fl4mus",
-   "team": "GamerLegion"
+   "nick": "gxx",
+   "slug": "gxx",
+   "team": "ASTRAL ESPORTS"
   },
   {
    "nick": "Walco",
@@ -974,39 +979,9 @@
    "team": "Skinrave Esports"
   },
   {
-   "nick": "m1N1",
-   "slug": "m1n1",
-   "team": "JiJieHao"
-  },
-  {
-   "nick": "gxx",
-   "slug": "gxx",
-   "team": "ASTRAL ESPORTS"
-  },
-  {
-   "nick": "Jeorge",
-   "slug": "jeorge",
-   "team": "NRG"
-  },
-  {
-   "nick": "b1st",
-   "slug": "b1st",
-   "team": "Virtus.pro"
-  },
-  {
-   "nick": "Anlelele",
-   "slug": "anlelele",
-   "team": "Sashi"
-  },
-  {
-   "nick": "n1ssim",
-   "slug": "n1ssim",
-   "team": "Legacy"
-  },
-  {
-   "nick": "tabseN",
-   "slug": "tabsen",
-   "team": "BIG"
+   "nick": "ztr",
+   "slug": "ztr",
+   "team": "GamerLegion"
   },
   {
    "nick": "s1zzi",
@@ -1014,14 +989,39 @@
    "team": "B8 Esports"
   },
   {
+   "nick": "tabseN",
+   "slug": "tabsen",
+   "team": "BIG"
+  },
+  {
+   "nick": "Anlelele",
+   "slug": "anlelele",
+   "team": "Sashi"
+  },
+  {
+   "nick": "b1st",
+   "slug": "b1st",
+   "team": "Virtus.pro"
+  },
+  {
+   "nick": "FL4MUS",
+   "slug": "fl4mus",
+   "team": "GamerLegion"
+  },
+  {
+   "nick": "Jeorge",
+   "slug": "jeorge",
+   "team": "NRG"
+  },
+  {
    "nick": "Chr1zN",
    "slug": "chr1zn",
    "team": "HEROIC"
   },
   {
-   "nick": "ztr",
-   "slug": "ztr",
-   "team": "GamerLegion"
+   "nick": "n1ssim",
+   "slug": "n1ssim",
+   "team": "Legacy"
   },
   {
    "nick": "n0te",
@@ -1034,24 +1034,14 @@
    "team": "Legacy"
   },
   {
-   "nick": "max",
-   "slug": "max",
-   "team": "9z Team"
-  },
-  {
-   "nick": "fostar",
-   "slug": "fostar",
-   "team": "Permitta Esports"
-  },
-  {
-   "nick": "Xant3r",
-   "slug": "xant3r",
-   "team": "Nemiga Gaming"
-  },
-  {
    "nick": "SLOWLY",
    "slug": "slowly",
    "team": "TyLoo"
+  },
+  {
+   "nick": "max",
+   "slug": "max",
+   "team": "9z Team"
   },
   {
    "nick": "aliStair",
@@ -1059,19 +1049,24 @@
    "team": "FlyQuest"
   },
   {
+   "nick": "Xant3r",
+   "slug": "xant3r",
+   "team": "Nemiga Gaming"
+  },
+  {
    "nick": "HexT",
    "slug": "hext",
    "team": "Wildcard Gaming"
   },
   {
+   "nick": "fostar",
+   "slug": "fostar",
+   "team": "Permitta Esports"
+  },
+  {
    "nick": "skullz",
    "slug": "skullz",
    "team": "Imperial Esports"
-  },
-  {
-   "nick": "tired73",
-   "slug": "tired73",
-   "team": "WhiteBIT Team Academy"
   },
   {
    "nick": "Beccie",
@@ -1094,8 +1089,13 @@
    "team": "HEROIC"
   },
   {
-   "nick": "clax",
-   "slug": "clax",
+   "nick": "yxngstxr",
+   "slug": "yxngstxr",
+   "team": "Luminosity"
+  },
+  {
+   "nick": "kashl1d",
+   "slug": "kashl1d",
    "team": "K27"
   },
   {
@@ -1104,19 +1104,9 @@
    "team": "FlyQuest"
   },
   {
-   "nick": "Mercury",
-   "slug": "mercury",
-   "team": "TyLoo"
-  },
-  {
-   "nick": "yxngstxr",
-   "slug": "yxngstxr",
-   "team": "Luminosity"
-  },
-  {
-   "nick": "cool4st",
-   "slug": "cool4st",
-   "team": "Chinggis Warriors"
+   "nick": "clax",
+   "slug": "clax",
+   "team": "K27"
   },
   {
    "nick": "slaxejezzz",
@@ -1124,9 +1114,14 @@
    "team": "PARIVISION"
   },
   {
-   "nick": "kashl1d",
-   "slug": "kashl1d",
-   "team": "K27"
+   "nick": "Mercury",
+   "slug": "mercury",
+   "team": "TyLoo"
+  },
+  {
+   "nick": "cool4st",
+   "slug": "cool4st",
+   "team": "Chinggis Warriors"
   },
   {
    "nick": "Annihilation",
@@ -1134,24 +1129,9 @@
    "team": "The Huns Esports"
   },
   {
-   "nick": "b1elany",
-   "slug": "b1elany",
-   "team": "9INE"
-  },
-  {
    "nick": "ohnepixel",
    "slug": "ohnepixel",
    "team": "DRILLAS"
-  },
-  {
-   "nick": "dav1deuS",
-   "slug": "dav1d",
-   "team": "Fluxo"
-  },
-  {
-   "nick": "tomaszin",
-   "slug": "tomaszin",
-   "team": "MIBR"
   },
   {
    "nick": "slaxz-",
@@ -1159,24 +1139,24 @@
    "team": "M80"
   },
   {
+   "nick": "tomaszin",
+   "slug": "tomaszin",
+   "team": "MIBR"
+  },
+  {
+   "nick": "dav1deuS",
+   "slug": "dav1d",
+   "team": "Fluxo"
+  },
+  {
+   "nick": "b1elany",
+   "slug": "b1elany",
+   "team": "9INE"
+  },
+  {
    "nick": "INS",
    "slug": "ins",
    "team": "FlyQuest"
-  },
-  {
-   "nick": "gla1ve",
-   "slug": "gla1ve",
-   "team": "100 Thieves"
-  },
-  {
-   "nick": "DeStiNy",
-   "slug": "destiny",
-   "team": "Galorys"
-  },
-  {
-   "nick": "shalfey",
-   "slug": "shalfey",
-   "team": "GamerLegion"
   },
   {
    "nick": "JBa",
@@ -1184,9 +1164,14 @@
    "team": "M80"
   },
   {
-   "nick": "alex666",
-   "slug": "alex666",
-   "team": "B8 Esports"
+   "nick": "DeStiNy",
+   "slug": "destiny",
+   "team": "Galorys"
+  },
+  {
+   "nick": "gla1ve",
+   "slug": "gla1ve",
+   "team": "100 Thieves"
   },
   {
    "nick": "venomzera",
@@ -1194,34 +1179,19 @@
    "team": "MIBR"
   },
   {
-   "nick": "mazay",
-   "slug": "mazay",
-   "team": "Fnatic"
-  },
-  {
-   "nick": "lux",
-   "slug": "lux",
-   "team": "Luminosity"
-  },
-  {
    "nick": "d1Ledez",
    "slug": "d1ledez",
    "team": "BetBoom Team"
   },
   {
-   "nick": "vsm",
-   "slug": "vsm",
-   "team": "paiN Gaming"
+   "nick": "alex666",
+   "slug": "alex666",
+   "team": "B8 Esports"
   },
   {
-   "nick": "Tauson",
-   "slug": "tauson",
-   "team": "GamerLegion"
-  },
-  {
-   "nick": "Raijin",
-   "slug": "raijin",
-   "team": "33"
+   "nick": "mazay",
+   "slug": "mazay",
+   "team": "Fnatic"
   },
   {
    "nick": "regali",
@@ -1229,19 +1199,29 @@
    "team": "Eternal Fire"
   },
   {
+   "nick": "shalfey",
+   "slug": "shalfey",
+   "team": "GamerLegion"
+  },
+  {
+   "nick": "Tauson",
+   "slug": "tauson",
+   "team": "GamerLegion"
+  },
+  {
+   "nick": "lux",
+   "slug": "lux",
+   "team": "Luminosity"
+  },
+  {
    "nick": "sk0R",
    "slug": "sk0r",
    "team": "Chinggis Warriors"
   },
   {
-   "nick": "LOGAN",
-   "slug": "logan",
-   "team": "YFP Gaming"
-  },
-  {
-   "nick": "oSee",
-   "slug": "osee",
-   "team": "Without a Roof"
+   "nick": "Raijin",
+   "slug": "raijin",
+   "team": "33"
   },
   {
    "nick": "Moseyuh",
@@ -1249,9 +1229,9 @@
    "team": "TyLoo"
   },
   {
-   "nick": "kensizor",
-   "slug": "kensizor",
-   "team": "B8 Esports"
+   "nick": "vsm",
+   "slug": "vsm",
+   "team": "paiN Gaming"
   },
   {
    "nick": "LNZ",
@@ -1264,8 +1244,58 @@
    "team": "Fnatic"
   },
   {
+   "nick": "kensizor",
+   "slug": "kensizor",
+   "team": "B8 Esports"
+  },
+  {
+   "nick": "LOGAN",
+   "slug": "logan",
+   "team": "YFP Gaming"
+  },
+  {
+   "nick": "kyuubii",
+   "slug": "kyuubii",
+   "team": "AM Gaming"
+  },
+  {
    "nick": "mir",
    "slug": "mir",
+   "team": "Virtus.pro"
+  },
+  {
+   "nick": "jackasmo",
+   "slug": "jackasmo",
+   "team": "Fnatic"
+  },
+  {
+   "nick": "decenty",
+   "slug": "decenty",
+   "team": "Imperial Esports"
+  },
+  {
+   "nick": "oSee",
+   "slug": "osee",
+   "team": "Without a Roof"
+  },
+  {
+   "nick": "MistR",
+   "slug": "mistr",
+   "team": "BBL Esports"
+  },
+  {
+   "nick": "nicoodoz",
+   "slug": "nicoodoz",
+   "team": "Phantom Esports"
+  },
+  {
+   "nick": "afro",
+   "slug": "afro",
+   "team": "Luminosity"
+  },
+  {
+   "nick": "tO0RO",
+   "slug": "to0ro",
    "team": "Virtus.pro"
   },
   {
@@ -1274,29 +1304,34 @@
    "team": "Movistar KOI"
   },
   {
-   "nick": "decenty",
-   "slug": "decenty",
-   "team": "Imperial Esports"
+   "nick": "Shr",
+   "slug": "shr",
+   "team": "Rebels Gaming"
   },
   {
-   "nick": "afro",
-   "slug": "afro",
-   "team": "Luminosity"
+   "nick": "austin",
+   "slug": "austin",
+   "team": "Elusive"
   },
   {
-   "nick": "nicoodoz",
-   "slug": "nicoodoz",
-   "team": "Phantom Esports"
+   "nick": "snow",
+   "slug": "snow",
+   "team": "paiN Gaming"
   },
   {
-   "nick": "tO0RO",
-   "slug": "to0ro",
-   "team": "Virtus.pro"
+   "nick": "aragornN",
+   "slug": "aragornn",
+   "team": "Rebels Gaming"
   },
   {
-   "nick": "MistR",
-   "slug": "mistr",
-   "team": "BBL Esports"
+   "nick": "qw1nk1",
+   "slug": "qw1nk1",
+   "team": "K27"
+  },
+  {
+   "nick": "0SAMAS",
+   "slug": "0samas",
+   "team": "JiJieHao"
   },
   {
    "nick": "NEO",
@@ -1309,44 +1344,9 @@
    "team": "Imperial Esports"
   },
   {
-   "nick": "kyuubii",
-   "slug": "kyuubii",
-   "team": "AM Gaming"
-  },
-  {
-   "nick": "austin",
-   "slug": "austin",
-   "team": "Elusive"
-  },
-  {
-   "nick": "Shr",
-   "slug": "shr",
-   "team": "Rebels Gaming"
-  },
-  {
-   "nick": "qw1nk1",
-   "slug": "qw1nk1",
-   "team": "K27"
-  },
-  {
-   "nick": "gr1ks",
-   "slug": "gr1ks",
-   "team": "BIG"
-  },
-  {
-   "nick": "jackasmo",
-   "slug": "jackasmo",
-   "team": "Fnatic"
-  },
-  {
-   "nick": "aragornN",
-   "slug": "aragornn",
-   "team": "Rebels Gaming"
-  },
-  {
-   "nick": "snow",
-   "slug": "snow",
-   "team": "paiN Gaming"
+   "nick": "eraa",
+   "slug": "eraa",
+   "team": "Alliance"
   },
   {
    "nick": "autimatic",
@@ -1354,14 +1354,14 @@
    "team": "Without a Roof"
   },
   {
-   "nick": "jkaem",
-   "slug": "jkaem",
-   "team": "BC.Game"
+   "nick": "JW",
+   "slug": "jw",
+   "team": "EYEBALLERS"
   },
   {
-   "nick": "0SAMAS",
-   "slug": "0samas",
-   "team": "JiJieHao"
+   "nick": "gr1ks",
+   "slug": "gr1ks",
+   "team": "BIG"
   },
   {
    "nick": "cairne",
@@ -1369,14 +1369,14 @@
    "team": "Fnatic"
   },
   {
+   "nick": "jkaem",
+   "slug": "jkaem",
+   "team": "BC.Game"
+  },
+  {
    "nick": "Moose",
    "slug": "moose",
    "team": "YFP Gaming"
-  },
-  {
-   "nick": "mASKED",
-   "slug": "masked",
-   "team": "Toobisie"
   },
   {
    "nick": "Snappi",
@@ -1394,19 +1394,9 @@
    "team": "MOUZ"
   },
   {
-   "nick": "Fazery",
-   "slug": "fazery",
-   "team": "Natus Vincere Jr."
-  },
-  {
-   "nick": "eraa",
-   "slug": "eraa",
-   "team": "Alliance"
-  },
-  {
-   "nick": "JW",
-   "slug": "jw",
-   "team": "EYEBALLERS"
+   "nick": "mASKED",
+   "slug": "masked",
+   "team": "Toobisie"
   },
   {
    "nick": "bit",
@@ -1417,16 +1407,6 @@
    "nick": "tikuak",
    "slug": "tikuak",
    "team": "Chinggis Warriors"
-  },
-  {
-   "nick": "klyrO",
-   "slug": "klyro",
-   "team": "FaZe Up Next"
-  },
-  {
-   "nick": "twenty3",
-   "slug": "twenty3",
-   "team": "Imperial fe"
   },
   {
    "nick": "kl1m",
@@ -1444,14 +1424,14 @@
    "team": "Sashi"
   },
   {
-   "nick": "n0rb3r7",
-   "slug": "n0rb3r7",
-   "team": "HOTU"
+   "nick": "twenty3",
+   "slug": "twenty3",
+   "team": "Imperial fe"
   },
   {
-   "nick": "MisteM",
-   "slug": "mistem",
-   "team": "Eternal Fire"
+   "nick": "Fazery",
+   "slug": "fazery",
+   "team": "Natus Vincere Jr."
   },
   {
    "nick": "wastzera",
@@ -1459,14 +1439,19 @@
    "team": "Imperial Esports"
   },
   {
+   "nick": "klyrO",
+   "slug": "klyro",
+   "team": "FaZe Up Next"
+  },
+  {
+   "nick": "n0rb3r7",
+   "slug": "n0rb3r7",
+   "team": "HOTU"
+  },
+  {
    "nick": "CacaNito",
    "slug": "cacanito",
    "team": "JiJieHao"
-  },
-  {
-   "nick": "FaNg",
-   "slug": "fang",
-   "team": "Without a Roof"
   },
   {
    "nick": "Kaze",
@@ -1474,29 +1459,9 @@
    "team": "Rare Atom"
   },
   {
-   "nick": "Lake",
-   "slug": "lake",
-   "team": "M80"
-  },
-  {
-   "nick": "zewts",
-   "slug": "zewts",
-   "team": "aimclub"
-  },
-  {
-   "nick": "reck",
-   "slug": "reck",
-   "team": "Wildcard Gaming"
-  },
-  {
-   "nick": "yoom",
-   "slug": "yoom",
-   "team": "FaZe Up Next"
-  },
-  {
-   "nick": "erkaSt",
-   "slug": "erkast",
-   "team": "NEXVOID"
+   "nick": "MisteM",
+   "slug": "mistem",
+   "team": "Eternal Fire"
   },
   {
    "nick": "nitr0",
@@ -1504,9 +1469,29 @@
    "team": "NRG"
   },
   {
+   "nick": "Lake",
+   "slug": "lake",
+   "team": "M80"
+  },
+  {
+   "nick": "L1haNg",
+   "slug": "l1hang",
+   "team": "TyLoo"
+  },
+  {
    "nick": "koala",
    "slug": "koala",
    "team": "DENDELE"
+  },
+  {
+   "nick": "erkaSt",
+   "slug": "erkast",
+   "team": "NEXVOID"
+  },
+  {
+   "nick": "Draken",
+   "slug": "draken",
+   "team": "Johnny Speeds"
   },
   {
    "nick": "SIXER",
@@ -1519,14 +1504,14 @@
    "team": "Bounty Hunters"
   },
   {
-   "nick": "controlez",
-   "slug": "controlez",
-   "team": "The Huns Esports"
+   "nick": "FaNg",
+   "slug": "fang",
+   "team": "Without a Roof"
   },
   {
-   "nick": "Maka",
-   "slug": "maka",
-   "team": "Team Envy"
+   "nick": "reck",
+   "slug": "reck",
+   "team": "Wildcard Gaming"
   },
   {
    "nick": "nota",
@@ -1534,29 +1519,19 @@
    "team": "Rune Eaters"
   },
   {
-   "nick": "Draken",
-   "slug": "draken",
-   "team": "Johnny Speeds"
+   "nick": "yoom",
+   "slug": "yoom",
+   "team": "FaZe Up Next"
   },
   {
-   "nick": "EMSTAR",
-   "slug": "emstar",
-   "team": "Misa Esports"
+   "nick": "Maka",
+   "slug": "maka",
+   "team": "Team Envy"
   },
   {
-   "nick": "gokushima",
-   "slug": "gokushima",
-   "team": "forZe"
-  },
-  {
-   "nick": "nEMANHA",
-   "slug": "nemanha",
-   "team": "Wildcard Gaming"
-  },
-  {
-   "nick": "L1haNg",
-   "slug": "l1hang",
-   "team": "TyLoo"
+   "nick": "zewts",
+   "slug": "zewts",
+   "team": "aimclub"
   },
   {
    "nick": "mizu",
@@ -1569,24 +1544,9 @@
    "team": "Monte"
   },
   {
-   "nick": "Rkzinho",
-   "slug": "rkzinho",
-   "team": "paiN Gaming"
-  },
-  {
-   "nick": "bodyy",
-   "slug": "bodyy",
-   "team": "OG Esports"
-  },
-  {
-   "nick": "stressarN",
-   "slug": "stressarn",
-   "team": "SINNERS Esports"
-  },
-  {
-   "nick": "fury5k",
-   "slug": "fury5k",
-   "team": "Chinggis Warriors"
+   "nick": "nEMANHA",
+   "slug": "nemanha",
+   "team": "Wildcard Gaming"
   },
   {
    "nick": "krazy",
@@ -1594,14 +1554,14 @@
    "team": "SAW"
   },
   {
-   "nick": "Queenix",
-   "slug": "queenix",
-   "team": "STATE Esport"
+   "nick": "gokushima",
+   "slug": "gokushima",
+   "team": "forZe"
   },
   {
-   "nick": "NickyB",
-   "slug": "nickyb",
-   "team": "BBL Esports"
+   "nick": "controlez",
+   "slug": "controlez",
+   "team": "The Huns Esports"
   },
   {
    "nick": "MUTiRiS",
@@ -1609,9 +1569,14 @@
    "team": "SAW"
   },
   {
-   "nick": "faveN",
-   "slug": "faven",
-   "team": "BIG"
+   "nick": "EMSTAR",
+   "slug": "emstar",
+   "team": "Misa Esports"
+  },
+  {
+   "nick": "bodyy",
+   "slug": "bodyy",
+   "team": "OG Esports"
   },
   {
    "nick": "sinnopsyy",
@@ -1619,14 +1584,24 @@
    "team": "JiJieHao"
   },
   {
-   "nick": "nopzy",
-   "slug": "nopzy",
-   "team": "Esport BERG"
+   "nick": "Rkzinho",
+   "slug": "rkzinho",
+   "team": "paiN Gaming"
   },
   {
-   "nick": "JOTA",
-   "slug": "jota",
-   "team": "MEIA NOITE"
+   "nick": "fury5k",
+   "slug": "fury5k",
+   "team": "Chinggis Warriors"
+  },
+  {
+   "nick": "Queenix",
+   "slug": "queenix",
+   "team": "STATE Esport"
+  },
+  {
+   "nick": "stressarN",
+   "slug": "stressarn",
+   "team": "SINNERS Esports"
   },
   {
    "nick": "Nikodeon",
@@ -1634,19 +1609,24 @@
    "team": "MOUZ NXT"
   },
   {
+   "nick": "NickyB",
+   "slug": "nickyb",
+   "team": "BBL Esports"
+  },
+  {
+   "nick": "JOTA",
+   "slug": "jota",
+   "team": "MEIA NOITE"
+  },
+  {
+   "nick": "nopzy",
+   "slug": "nopzy",
+   "team": "Esport BERG"
+  },
+  {
    "nick": "fr3nd",
    "slug": "fr3nd",
    "team": "PURE"
-  },
-  {
-   "nick": "Mokuj1n",
-   "slug": "mokuj1n",
-   "team": "CYBERSHOKE"
-  },
-  {
-   "nick": "doc",
-   "slug": "doc",
-   "team": "DENDELE"
   },
   {
    "nick": "MarkE",
@@ -1654,9 +1634,9 @@
    "team": "Voca"
   },
   {
-   "nick": "Kisserek",
-   "slug": "kisserek",
-   "team": "SINNERS Esports"
+   "nick": "doc",
+   "slug": "doc",
+   "team": "DENDELE"
   },
   {
    "nick": "TaZ",
@@ -1664,13 +1644,38 @@
    "team": "BC.Game"
   },
   {
+   "nick": "saffee",
+   "slug": "saffee",
+   "team": "paiN Gaming"
+  },
+  {
+   "nick": "Kisserek",
+   "slug": "kisserek",
+   "team": "SINNERS Esports"
+  },
+  {
    "nick": "ShahZaM",
    "slug": "shahzam",
    "team": "Team Liquid"
   },
   {
-   "nick": "alkarenn",
-   "slug": "alkarenn",
+   "nick": "skizzyee",
+   "slug": "skizzyee",
+   "team": "Natus Vincere Jr."
+  },
+  {
+   "nick": "mopoz",
+   "slug": "mopoz",
+   "team": "Movistar KOI"
+  },
+  {
+   "nick": "faveN",
+   "slug": "faven",
+   "team": "BIG"
+  },
+  {
+   "nick": "Mokuj1n",
+   "slug": "mokuj1n",
    "team": "CYBERSHOKE"
   },
   {
@@ -1679,9 +1684,9 @@
    "team": "Sangal"
   },
   {
-   "nick": "skizzyee",
-   "slug": "skizzyee",
-   "team": "Natus Vincere Jr."
+   "nick": "alkarenn",
+   "slug": "alkarenn",
+   "team": "CYBERSHOKE"
   },
   {
    "nick": "KalubeR",
@@ -1689,34 +1694,14 @@
    "team": "Acend"
   },
   {
+   "nick": "ewjerkz",
+   "slug": "ewjerkz",
+   "team": "SAW"
+  },
+  {
    "nick": "cxzi",
    "slug": "cxzi",
    "team": "Wildcard Gaming"
-  },
-  {
-   "nick": "saffee",
-   "slug": "saffee",
-   "team": "paiN Gaming"
-  },
-  {
-   "nick": "mopoz",
-   "slug": "mopoz",
-   "team": "Movistar KOI"
-  },
-  {
-   "nick": "lugseN",
-   "slug": "lugsen",
-   "team": "PCIFIC Esports"
-  },
-  {
-   "nick": "raalz",
-   "slug": "raalz",
-   "team": "9INE"
-  },
-  {
-   "nick": "dephh",
-   "slug": "dephh",
-   "team": "M80"
   },
   {
    "nick": "SHOCK",
@@ -1729,9 +1714,9 @@
    "team": "FaZe Up Next"
   },
   {
-   "nick": "captainMo",
-   "slug": "captainmo",
-   "team": "Steel Helmet"
+   "nick": "dephh",
+   "slug": "dephh",
+   "team": "M80"
   },
   {
    "nick": "misutaaa",
@@ -1739,14 +1724,49 @@
    "team": "Team Envy"
   },
   {
+   "nick": "h0kz",
+   "slug": "h0kz",
+   "team": "Misa Esports"
+  },
+  {
+   "nick": "beastik",
+   "slug": "beastik",
+   "team": "SINNERS Esports"
+  },
+  {
+   "nick": "Patsi",
+   "slug": "patsi",
+   "team": "Virtus.pro"
+  },
+  {
+   "nick": "lugseN",
+   "slug": "lugsen",
+   "team": "PCIFIC Esports"
+  },
+  {
+   "nick": "captainMo",
+   "slug": "captainmo",
+   "team": "Steel Helmet"
+  },
+  {
    "nick": "Brehze",
    "slug": "brehze",
    "team": "Without a Roof"
   },
   {
-   "nick": "kodak",
-   "slug": "kodak",
-   "team": "Natus Vincere Jr."
+   "nick": "Gratisfaction",
+   "slug": "gratisfaction",
+   "team": "Off Chops"
+  },
+  {
+   "nick": "Lewis",
+   "slug": "lewis",
+   "team": "ILLYRIANS"
+  },
+  {
+   "nick": "raalz",
+   "slug": "raalz",
+   "team": "9INE"
   },
   {
    "nick": "AZR",
@@ -1759,24 +1779,9 @@
    "team": "NT"
   },
   {
-   "nick": "SHiPZ",
-   "slug": "shipz",
-   "team": "Acend"
-  },
-  {
-   "nick": "CYPHER",
-   "slug": "cypher",
-   "team": "Monte"
-  },
-  {
-   "nick": "Marek",
-   "slug": "marek",
-   "team": "Rare Atom"
-  },
-  {
-   "nick": "MahaR",
-   "slug": "mahar",
-   "team": "Natus Vincere Jr."
+   "nick": "NucleonZ",
+   "slug": "nucleonz",
+   "team": "Falcons Force"
   },
   {
    "nick": "acoR",
@@ -1784,9 +1789,14 @@
    "team": "Sashi"
   },
   {
-   "nick": "Lewis",
-   "slug": "lewis",
-   "team": "ILLYRIANS"
+   "nick": "kodak",
+   "slug": "kodak",
+   "team": "Natus Vincere Jr."
+  },
+  {
+   "nick": "CYPHER",
+   "slug": "cypher",
+   "team": "Monte"
   },
   {
    "nick": "shield",
@@ -1794,9 +1804,14 @@
    "team": "Nexus Gaming"
   },
   {
-   "nick": "beastik",
-   "slug": "beastik",
-   "team": "SINNERS Esports"
+   "nick": "MahaR",
+   "slug": "mahar",
+   "team": "Natus Vincere Jr."
+  },
+  {
+   "nick": "headtr1ck",
+   "slug": "headtr1ck",
+   "team": "Inner Circle"
   },
   {
    "nick": "Keoz",
@@ -1804,14 +1819,9 @@
    "team": "GenOne"
   },
   {
-   "nick": "Gratisfaction",
-   "slug": "gratisfaction",
-   "team": "Off Chops"
-  },
-  {
-   "nick": "ewjerkz",
-   "slug": "ewjerkz",
-   "team": "SAW"
+   "nick": "SHiPZ",
+   "slug": "shipz",
+   "team": "Acend"
   },
   {
    "nick": "r3kt",
@@ -1824,11 +1834,6 @@
    "team": "SAW"
   },
   {
-   "nick": "NucleonZ",
-   "slug": "nucleonz",
-   "team": "Falcons Force"
-  },
-  {
    "nick": "Ex3rcice",
    "slug": "ex3rcice",
    "team": "OG Esports"
@@ -1839,39 +1844,9 @@
    "team": "Gaimin Gladiators"
   },
   {
-   "nick": "headtr1ck",
-   "slug": "headtr1ck",
-   "team": "Inner Circle"
-  },
-  {
-   "nick": "Patsi",
-   "slug": "patsi",
-   "team": "Virtus.pro"
-  },
-  {
-   "nick": "Xizt",
-   "slug": "xizt",
-   "team": "Ninjas in Pyjamas"
-  },
-  {
-   "nick": "h0kz",
-   "slug": "h0kz",
-   "team": "Misa Esports"
-  },
-  {
-   "nick": "lucaZ",
-   "slug": "lucaz",
-   "team": "Team Vitality Academy"
-  },
-  {
-   "nick": "Rainwaker",
-   "slug": "rainwaker",
-   "team": "Luminosity"
-  },
-  {
-   "nick": "Lucky",
-   "slug": "lucky",
-   "team": "Team Envy"
+   "nick": "Marek",
+   "slug": "marek",
+   "team": "Rare Atom"
   },
   {
    "nick": "MoDo",
@@ -1879,14 +1854,44 @@
    "team": "SINNERS Esports"
   },
   {
-   "nick": "Matheos",
-   "slug": "matheos",
-   "team": "Fokus Clan"
+   "nick": "Xizt",
+   "slug": "xizt",
+   "team": "Ninjas in Pyjamas"
   },
   {
    "nick": "Freeman",
    "slug": "freeman",
    "team": "Morningstar"
+  },
+  {
+   "nick": "ANGE1",
+   "slug": "ange1",
+   "team": "Natus Vincere"
+  },
+  {
+   "nick": "Lucky",
+   "slug": "lucky",
+   "team": "Team Envy"
+  },
+  {
+   "nick": "Matheos",
+   "slug": "matheos",
+   "team": "Fokus Clan"
+  },
+  {
+   "nick": "Rainwaker",
+   "slug": "rainwaker",
+   "team": "Luminosity"
+  },
+  {
+   "nick": "dav1g",
+   "slug": "dav1g",
+   "team": "Movistar KOI"
+  },
+  {
+   "nick": "lucaZ",
+   "slug": "lucaz",
+   "team": "Team Vitality Academy"
   },
   {
    "nick": "buda",
@@ -1899,14 +1904,9 @@
    "team": "Toobisie"
   },
   {
-   "nick": "snapy",
-   "slug": "snapy",
-   "team": "FC Famalicão"
-  },
-  {
-   "nick": "ANGE1",
-   "slug": "ange1",
-   "team": "Natus Vincere"
+   "nick": "k1to",
+   "slug": "k1to",
+   "team": "Nordic Partners Gaming"
   },
   {
    "nick": "piriajr",
@@ -1914,14 +1914,9 @@
    "team": "paiN Gaming"
   },
   {
-   "nick": "k1to",
-   "slug": "k1to",
-   "team": "Nordic Partners Gaming"
-  },
-  {
-   "nick": "dav1g",
-   "slug": "dav1g",
-   "team": "Movistar KOI"
+   "nick": "story",
+   "slug": "story",
+   "team": "SAW"
   },
   {
    "nick": "mwlky",
@@ -1929,14 +1924,14 @@
    "team": "PURE"
   },
   {
-   "nick": "mantuu",
-   "slug": "mantuu",
-   "team": "Monte"
-  },
-  {
    "nick": "XELLOW",
    "slug": "xellow",
    "team": "aimclub"
+  },
+  {
+   "nick": "mantuu",
+   "slug": "mantuu",
+   "team": "Monte"
   },
   {
    "nick": "1eer",
@@ -1944,19 +1939,9 @@
    "team": "PRIVATE"
   },
   {
-   "nick": "ariucle",
-   "slug": "ariucle",
-   "team": "5star eSports"
-  },
-  {
-   "nick": "arTisT",
-   "slug": "artist",
-   "team": "The Last Resort"
-  },
-  {
-   "nick": "bL4SEZ",
-   "slug": "bl4sez",
-   "team": "GenOne"
+   "nick": "snapy",
+   "slug": "snapy",
+   "team": "FC Famalicão"
   },
   {
    "nick": "R3ZLOO",
@@ -1969,6 +1954,11 @@
    "team": "Natus Vincere Jr."
   },
   {
+   "nick": "bL4SEZ",
+   "slug": "bl4sez",
+   "team": "GenOne"
+  },
+  {
    "nick": "junior",
    "slug": "junior",
    "team": "Voca"
@@ -1979,24 +1969,9 @@
    "team": "Sangal"
   },
   {
-   "nick": "alpha",
-   "slug": "alpha",
-   "team": "CYBERSHOKE"
-  },
-  {
-   "nick": "X5G7V",
-   "slug": "x5g7v",
-   "team": "K27"
-  },
-  {
-   "nick": "story",
-   "slug": "story",
-   "team": "SAW"
-  },
-  {
-   "nick": "Summer",
-   "slug": "summer",
-   "team": "Rare Atom"
+   "nick": "WOOD7",
+   "slug": "wood7",
+   "team": "Turma do Pagode"
   },
   {
    "nick": "pesadelo",
@@ -2004,34 +1979,19 @@
    "team": "Turma do Pagode"
   },
   {
+   "nick": "ariucle",
+   "slug": "ariucle",
+   "team": "5star eSports"
+  },
+  {
    "nick": "onic",
    "slug": "onic",
    "team": "Inner Circle"
   },
   {
-   "nick": "2high",
-   "slug": "2high",
-   "team": "UNiTY ESPORTS"
-  },
-  {
-   "nick": "ChildKing",
-   "slug": "childking",
-   "team": "Avengers"
-  },
-  {
-   "nick": "brutmonster",
-   "slug": "brutmonster",
-   "team": "Hype Tech"
-  },
-  {
-   "nick": "WOOD7",
-   "slug": "wood7",
-   "team": "Turma do Pagode"
-  },
-  {
-   "nick": "ay0k",
-   "slug": "ay0k",
-   "team": "MOUZ NXT"
+   "nick": "arTisT",
+   "slug": "artist",
+   "team": "The Last Resort"
   },
   {
    "nick": "alex",
@@ -2039,9 +1999,64 @@
    "team": "Movistar KOI"
   },
   {
+   "nick": "alpha",
+   "slug": "alpha",
+   "team": "CYBERSHOKE"
+  },
+  {
+   "nick": "ay0k",
+   "slug": "ay0k",
+   "team": "MOUZ NXT"
+  },
+  {
+   "nick": "AW",
+   "slug": "aw",
+   "team": "magic"
+  },
+  {
+   "nick": "X5G7V",
+   "slug": "x5g7v",
+   "team": "K27"
+  },
+  {
+   "nick": "r3salt",
+   "slug": "r3salt",
+   "team": "Team Nemesis"
+  },
+  {
+   "nick": "rdnzao",
+   "slug": "rdnzao",
+   "team": "DENDELE"
+  },
+  {
+   "nick": "keen",
+   "slug": "keen",
+   "team": "PURE"
+  },
+  {
+   "nick": "grecu",
+   "slug": "grecu",
+   "team": "Balkan Outlaws"
+  },
+  {
+   "nick": "dex",
+   "slug": "dex",
+   "team": "Johnny Speeds"
+  },
+  {
    "nick": "Brooxsy",
    "slug": "brooxsy",
    "team": "GenOne"
+  },
+  {
+   "nick": "2high",
+   "slug": "2high",
+   "team": "UNiTY ESPORTS"
+  },
+  {
+   "nick": "brutmonster",
+   "slug": "brutmonster",
+   "team": "Hype Tech"
   },
   {
    "nick": "gafolo",
@@ -2054,39 +2069,19 @@
    "team": "Prestige"
   },
   {
-   "nick": "keen",
-   "slug": "keen",
-   "team": "PURE"
+   "nick": "bsover",
+   "slug": "bsover",
+   "team": "Johnny Speeds"
   },
   {
-   "nick": "3gl",
-   "slug": "3gl",
+   "nick": "Summer",
+   "slug": "summer",
+   "team": "Rare Atom"
+  },
+  {
+   "nick": "ChildKing",
+   "slug": "childking",
    "team": "Avengers"
-  },
-  {
-   "nick": "Leakz",
-   "slug": "leakz",
-   "team": "BBL Esports"
-  },
-  {
-   "nick": "grecu",
-   "slug": "grecu",
-   "team": "Balkan Outlaws"
-  },
-  {
-   "nick": "rim3",
-   "slug": "rim3",
-   "team": "PCIFIC Esports"
-  },
-  {
-   "nick": "r3salt",
-   "slug": "r3salt",
-   "team": "Team Nemesis"
-  },
-  {
-   "nick": "IceBerg",
-   "slug": "iceberg",
-   "team": "BBL Esports"
   },
   {
    "nick": "Ag1l",
@@ -2094,8 +2089,23 @@
    "team": "Movistar KOI"
   },
   {
-   "nick": "AW",
-   "slug": "aw",
+   "nick": "ex1st",
+   "slug": "ex1st",
+   "team": "Betclic Apogee"
+  },
+  {
+   "nick": "ZEDKO",
+   "slug": "zedko",
+   "team": "BRUTE"
+  },
+  {
+   "nick": "twist",
+   "slug": "twist",
+   "team": "Alliance"
+  },
+  {
+   "nick": "mo0n",
+   "slug": "mo0n",
    "team": "magic"
   },
   {
@@ -2104,69 +2114,9 @@
    "team": "FaZe Up Next"
   },
   {
-   "nick": "allu",
-   "slug": "allu",
-   "team": "ENCE"
-  },
-  {
-   "nick": "dex",
-   "slug": "dex",
-   "team": "Johnny Speeds"
-  },
-  {
-   "nick": "ZEDKO",
-   "slug": "zedko",
-   "team": "BRUTE"
-  },
-  {
-   "nick": "volt",
-   "slug": "volt",
-   "team": "INFINITE ESPORTS"
-  },
-  {
-   "nick": "mo0n",
-   "slug": "mo0n",
-   "team": "magic"
-  },
-  {
-   "nick": "ex1st",
-   "slug": "ex1st",
-   "team": "Betclic Apogee"
-  },
-  {
-   "nick": "opdust",
-   "slug": "opdust",
-   "team": "MOUZ NXT"
-  },
-  {
-   "nick": "Krad",
-   "slug": "krad",
-   "team": "ASTRAL ESPORTS"
-  },
-  {
-   "nick": "maden",
-   "slug": "maden",
-   "team": "BIG Academy"
-  },
-  {
-   "nick": "SPELLAN",
-   "slug": "spellan",
-   "team": "Acend"
-  },
-  {
-   "nick": "rdnzao",
-   "slug": "rdnzao",
-   "team": "DENDELE"
-  },
-  {
-   "nick": "br0",
-   "slug": "br0",
-   "team": "Monte"
-  },
-  {
-   "nick": "Muciek",
-   "slug": "muciek",
-   "team": "Nordic Partners Gaming"
+   "nick": "buster",
+   "slug": "buster",
+   "team": "Morningstar"
   },
   {
    "nick": "ScrunK",
@@ -2174,24 +2124,14 @@
    "team": "INFINITE ESPORTS"
   },
   {
-   "nick": "forsyy",
-   "slug": "forsyy",
-   "team": "Metizport"
+   "nick": "volt",
+   "slug": "volt",
+   "team": "INFINITE ESPORTS"
   },
   {
-   "nick": "sSen",
-   "slug": "ssen",
-   "team": "Spectre"
-  },
-  {
-   "nick": "Tuurtle",
-   "slug": "tuurtle",
-   "team": "Turma do Pagode"
-  },
-  {
-   "nick": "phaze",
-   "slug": "phaze",
-   "team": "Team RA’AD"
+   "nick": "br0",
+   "slug": "br0",
+   "team": "Monte"
   },
   {
    "nick": "kauez",
@@ -2199,19 +2139,59 @@
    "team": "BESTIA"
   },
   {
-   "nick": "Extinct",
-   "slug": "extinct",
-   "team": "The Last Resort"
+   "nick": "IceBerg",
+   "slug": "iceberg",
+   "team": "BBL Esports"
   },
   {
-   "nick": "Woro2k",
-   "slug": "woro2k",
-   "team": "NT"
+   "nick": "Leakz",
+   "slug": "leakz",
+   "team": "BBL Esports"
   },
   {
-   "nick": "buster",
-   "slug": "buster",
-   "team": "Morningstar"
+   "nick": "opdust",
+   "slug": "opdust",
+   "team": "MOUZ NXT"
+  },
+  {
+   "nick": "maden",
+   "slug": "maden",
+   "team": "BIG Academy"
+  },
+  {
+   "nick": "forsyy",
+   "slug": "forsyy",
+   "team": "Metizport"
+  },
+  {
+   "nick": "phaze",
+   "slug": "phaze",
+   "team": "Team RA’AD"
+  },
+  {
+   "nick": "hampus",
+   "slug": "hampus",
+   "team": "Johnny Speeds"
+  },
+  {
+   "nick": "SPELLAN",
+   "slug": "spellan",
+   "team": "Acend"
+  },
+  {
+   "nick": "allu",
+   "slug": "allu",
+   "team": "ENCE"
+  },
+  {
+   "nick": "Krad",
+   "slug": "krad",
+   "team": "ASTRAL ESPORTS"
+  },
+  {
+   "nick": "3gl",
+   "slug": "3gl",
+   "team": "Avengers"
   },
   {
    "nick": "maxster",
@@ -2224,39 +2204,24 @@
    "team": "Alliance"
   },
   {
-   "nick": "pr1metapz",
-   "slug": "pr1metapz",
-   "team": "OG Esports"
-  },
-  {
-   "nick": "HENU",
-   "slug": "henu",
-   "team": "ENCE"
-  },
-  {
-   "nick": "bsover",
-   "slug": "bsover",
-   "team": "Johnny Speeds"
-  },
-  {
-   "nick": "hampus",
-   "slug": "hampus",
-   "team": "Johnny Speeds"
-  },
-  {
    "nick": "reNTU",
    "slug": "rentu",
    "team": "RED Canids"
   },
   {
-   "nick": "tomate",
-   "slug": "tomate",
-   "team": "Galorys"
+   "nick": "Extinct",
+   "slug": "extinct",
+   "team": "The Last Resort"
   },
   {
-   "nick": "HOLY",
-   "slug": "holy",
-   "team": "Nexus Gaming"
+   "nick": "Graviti",
+   "slug": "graviti",
+   "team": "Team Envy"
+  },
+  {
+   "nick": "pr1metapz",
+   "slug": "pr1metapz",
+   "team": "OG Esports"
   },
   {
    "nick": "F1KU",
@@ -2264,9 +2229,44 @@
    "team": "Metizport"
   },
   {
-   "nick": "vinaabEAST",
-   "slug": "vinaabeast",
-   "team": "ALKA"
+   "nick": "szejn",
+   "slug": "szejn",
+   "team": "Glitch"
+  },
+  {
+   "nick": "Tuurtle",
+   "slug": "tuurtle",
+   "team": "Turma do Pagode"
+  },
+  {
+   "nick": "Woro2k",
+   "slug": "woro2k",
+   "team": "NT"
+  },
+  {
+   "nick": "Avid",
+   "slug": "avid",
+   "team": "Alliance"
+  },
+  {
+   "nick": "HENU",
+   "slug": "henu",
+   "team": "ENCE"
+  },
+  {
+   "nick": "rim3",
+   "slug": "rim3",
+   "team": "PCIFIC Esports"
+  },
+  {
+   "nick": "sl3nd",
+   "slug": "sl3nd",
+   "team": "INFINITE ESPORTS"
+  },
+  {
+   "nick": "Muciek",
+   "slug": "muciek",
+   "team": "Nordic Partners Gaming"
   },
   {
    "nick": "anber",
@@ -2274,9 +2274,39 @@
    "team": "Spectre"
   },
   {
-   "nick": "sl3nd",
-   "slug": "sl3nd",
-   "team": "INFINITE ESPORTS"
+   "nick": "Banjo",
+   "slug": "banjo",
+   "team": "Fokus Clan"
+  },
+  {
+   "nick": "sSen",
+   "slug": "ssen",
+   "team": "Spectre"
+  },
+  {
+   "nick": "vinaabEAST",
+   "slug": "vinaabeast",
+   "team": "ALKA"
+  },
+  {
+   "nick": "Djoko",
+   "slug": "djoko",
+   "team": "GenOne"
+  },
+  {
+   "nick": "prosus",
+   "slug": "prosus",
+   "team": "BIG Academy"
+  },
+  {
+   "nick": "drop",
+   "slug": "drop",
+   "team": "BESTIA"
+  },
+  {
+   "nick": "AZUWU",
+   "slug": "azuwu",
+   "team": "Luminosity"
   },
   {
    "nick": "Flayy",
@@ -2289,19 +2319,19 @@
    "team": "Fokus Clan"
   },
   {
-   "nick": "mawth",
-   "slug": "mawth",
-   "team": "Vasco Esports"
+   "nick": "tomate",
+   "slug": "tomate",
+   "team": "Galorys"
   },
   {
-   "nick": "szejn",
-   "slug": "szejn",
-   "team": "Glitch"
+   "nick": "HOLY",
+   "slug": "holy",
+   "team": "Nexus Gaming"
   },
   {
-   "nick": "Graviti",
-   "slug": "graviti",
-   "team": "Team Envy"
+   "nick": "Plopski",
+   "slug": "plopski",
+   "team": "Metizport"
   },
   {
    "nick": "KEi",
@@ -2309,29 +2339,9 @@
    "team": "Phantom Esports"
   },
   {
-   "nick": "Avid",
-   "slug": "avid",
-   "team": "Alliance"
-  },
-  {
-   "nick": "AZUWU",
-   "slug": "azuwu",
-   "team": "Luminosity"
-  },
-  {
    "nick": "Kunai",
    "slug": "kunai",
    "team": "Phantom Esports"
-  },
-  {
-   "nick": "twist",
-   "slug": "twist",
-   "team": "Alliance"
-  },
-  {
-   "nick": "prosus",
-   "slug": "prosus",
-   "team": "BIG Academy"
   },
   {
    "nick": "spooke",
@@ -2339,14 +2349,14 @@
    "team": "OG Esports"
   },
   {
+   "nick": "ICY",
+   "slug": "icy",
+   "team": "6yuBoJlbl"
+  },
+  {
    "nick": "Sdaim",
    "slug": "sdaim",
    "team": "Team Nemesis"
-  },
-  {
-   "nick": "drop",
-   "slug": "drop",
-   "team": "BESTIA"
   },
   {
    "nick": "aNdu",
@@ -2359,29 +2369,9 @@
    "team": "Nexus Gaming"
   },
   {
-   "nick": "nicx",
-   "slug": "nicx",
-   "team": "Marsborne"
-  },
-  {
-   "nick": "Cher1on",
-   "slug": "cher1on",
-   "team": "FaZe Up Next"
-  },
-  {
-   "nick": "Tapewaare",
-   "slug": "tapewaare",
-   "team": "Copenhagen Wolves"
-  },
-  {
-   "nick": "Banjo",
-   "slug": "banjo",
-   "team": "Fokus Clan"
-  },
-  {
-   "nick": "jared",
-   "slug": "jared",
-   "team": "Chicken Coop"
+   "nick": "eSx",
+   "slug": "esx",
+   "team": "MOUZ NXT"
   },
   {
    "nick": "mhN1",
@@ -2389,14 +2379,9 @@
    "team": "aimclub"
   },
   {
-   "nick": "Plopski",
-   "slug": "plopski",
-   "team": "Metizport"
-  },
-  {
-   "nick": "olimp",
-   "slug": "olimp",
-   "team": "Walczaki"
+   "nick": "nicx",
+   "slug": "nicx",
+   "team": "Marsborne"
   },
   {
    "nick": "maxxkor",
@@ -2404,34 +2389,44 @@
    "team": "DENDELE"
   },
   {
+   "nick": "Tapewaare",
+   "slug": "tapewaare",
+   "team": "Copenhagen Wolves"
+  },
+  {
    "nick": "Reqqen",
    "slug": "reqqen",
    "team": "Team Vitality Academy"
   },
   {
-   "nick": "Bibu",
-   "slug": "bibu",
-   "team": "JiJieHao"
+   "nick": "Cher1on",
+   "slug": "cher1on",
+   "team": "FaZe Up Next"
   },
   {
-   "nick": "sowalio",
-   "slug": "sowalio",
-   "team": "PRIVATE"
-  },
-  {
-   "nick": "vilga",
-   "slug": "vilga",
-   "team": "NIP Impact"
-  },
-  {
-   "nick": "S0TF1k",
-   "slug": "s0tf1k",
-   "team": "Team Spirit Academy"
+   "nick": "jared",
+   "slug": "jared",
+   "team": "Chicken Coop"
   },
   {
    "nick": "steel",
    "slug": "steel",
    "team": "Without a Roof"
+  },
+  {
+   "nick": "glowiing",
+   "slug": "glowiing",
+   "team": "CYBERSHOKE"
+  },
+  {
+   "nick": "fejtZ",
+   "slug": "fejtz",
+   "team": "Prestige"
+  },
+  {
+   "nick": "PKL",
+   "slug": "pkl",
+   "team": "Galorys"
   },
   {
    "nick": "AcilioN",
@@ -2444,49 +2439,24 @@
    "team": "ASTRAL ESPORTS"
   },
   {
-   "nick": "Djoko",
-   "slug": "djoko",
-   "team": "GenOne"
-  },
-  {
-   "nick": "glowiing",
-   "slug": "glowiing",
-   "team": "CYBERSHOKE"
-  },
-  {
-   "nick": "ICY",
-   "slug": "icy",
-   "team": "6yuBoJlbl"
-  },
-  {
-   "nick": "fejtZ",
-   "slug": "fejtz",
-   "team": "Prestige"
-  },
-  {
-   "nick": "snowiee",
-   "slug": "snowiee",
-   "team": "FC Famalicão"
-  },
-  {
    "nick": "exit",
    "slug": "exit",
    "team": "Fluxo"
   },
   {
-   "nick": "BiBiAhn",
-   "slug": "bibiahn",
-   "team": "FlyQuest Red"
+   "nick": "olimp",
+   "slug": "olimp",
+   "team": "Walczaki"
   },
   {
-   "nick": "Skrimo",
-   "slug": "skrimo",
-   "team": "Acend"
+   "nick": "Svedjehed",
+   "slug": "svedjehed",
+   "team": "Johnny Speeds"
   },
   {
-   "nick": "eSx",
-   "slug": "esx",
-   "team": "MOUZ NXT"
+   "nick": "vilga",
+   "slug": "vilga",
+   "team": "NIP Impact"
   },
   {
    "nick": "Katkame",
@@ -2494,19 +2464,39 @@
    "team": "Team Vitality Academy"
   },
   {
+   "nick": "snowiee",
+   "slug": "snowiee",
+   "team": "FC Famalicão"
+  },
+  {
+   "nick": "Bibu",
+   "slug": "bibu",
+   "team": "JiJieHao"
+  },
+  {
+   "nick": "BiBiAhn",
+   "slug": "bibiahn",
+   "team": "FlyQuest Red"
+  },
+  {
    "nick": "tenzki",
    "slug": "tenzki",
    "team": "NIP Impact"
   },
   {
-   "nick": "PKL",
-   "slug": "pkl",
-   "team": "Galorys"
+   "nick": "S0TF1k",
+   "slug": "s0tf1k",
+   "team": "Team Spirit Academy"
   },
   {
-   "nick": "Bart4k",
-   "slug": "bart4k",
-   "team": "The Huns Esports"
+   "nick": "Marix",
+   "slug": "marix",
+   "team": "Nordic Partners Gaming"
+  },
+  {
+   "nick": "ckzao",
+   "slug": "ckzao",
+   "team": "AXORFY"
   },
   {
    "nick": "Dragon",
@@ -2519,14 +2509,39 @@
    "team": "EYEBALLERS"
   },
   {
+   "nick": "upE",
+   "slug": "upe",
+   "team": "Alliance"
+  },
+  {
+   "nick": "sowalio",
+   "slug": "sowalio",
+   "team": "PRIVATE"
+  },
+  {
+   "nick": "ANa",
+   "slug": "ana",
+   "team": "Imperial fe"
+  },
+  {
+   "nick": "Cryptic",
+   "slug": "cryptic",
+   "team": "LAG"
+  },
+  {
+   "nick": "bl1x1",
+   "slug": "bl1x1",
+   "team": "CYBERSHOKE"
+  },
+  {
+   "nick": "Skrimo",
+   "slug": "skrimo",
+   "team": "Acend"
+  },
+  {
    "nick": "Polbandana",
    "slug": "polbandana",
    "team": "PURE"
-  },
-  {
-   "nick": "mou",
-   "slug": "mou",
-   "team": "HOTU"
   },
   {
    "nick": "bajmi",
@@ -2534,14 +2549,24 @@
    "team": "Walczaki"
   },
   {
+   "nick": "timo",
+   "slug": "timo",
+   "team": "BESTIA"
+  },
+  {
+   "nick": "xns",
+   "slug": "xns",
+   "team": "Team oNe eSports"
+  },
+  {
    "nick": "NBK-",
    "slug": "nbk",
    "team": "Phantom Esports"
   },
   {
-   "nick": "ckzao",
-   "slug": "ckzao",
-   "team": "AXORFY"
+   "nick": "Bart4k",
+   "slug": "bart4k",
+   "team": "The Huns Esports"
   },
   {
    "nick": "salazar",
@@ -2554,59 +2579,19 @@
    "team": "Drama Esports"
   },
   {
-   "nick": "Cryptic",
-   "slug": "cryptic",
-   "team": "LAG"
+   "nick": "VENO",
+   "slug": "veno-serbian",
+   "team": "Falcons Force"
   },
   {
-   "nick": "ANa",
-   "slug": "ana",
-   "team": "Imperial fe"
+   "nick": "detr0ittJ",
+   "slug": "detr0ittj",
+   "team": "Galorys"
   },
   {
-   "nick": "Svedjehed",
-   "slug": "svedjehed",
-   "team": "Johnny Speeds"
-  },
-  {
-   "nick": "snav",
-   "slug": "snav",
-   "team": "Voca"
-  },
-  {
-   "nick": "n1cks",
-   "slug": "n1cks",
-   "team": "RED Canids Academy"
-  },
-  {
-   "nick": "bl1x1",
-   "slug": "bl1x1",
-   "team": "CYBERSHOKE"
-  },
-  {
-   "nick": "mixer",
-   "slug": "mixer",
-   "team": "MOUZ NXT"
-  },
-  {
-   "nick": "Marix",
-   "slug": "marix",
-   "team": "Nordic Partners Gaming"
-  },
-  {
-   "nick": "xns",
-   "slug": "xns",
-   "team": "Team oNe eSports"
-  },
-  {
-   "nick": "abr",
-   "slug": "abr",
-   "team": "MEIA NOITE"
-  },
-  {
-   "nick": "seangares",
-   "slug": "seangares",
-   "team": "100 Thieves"
+   "nick": "mou",
+   "slug": "mou",
+   "team": "HOTU"
   },
   {
    "nick": "Kiy0o",
@@ -2614,19 +2599,44 @@
    "team": "Lazer Cats"
   },
   {
-   "nick": "clockzi",
-   "slug": "clockzi",
-   "team": "Falcons Force"
+   "nick": "abr",
+   "slug": "abr",
+   "team": "MEIA NOITE"
   },
   {
-   "nick": "Boye",
-   "slug": "boye",
-   "team": "ASTRAL ESPORTS"
+   "nick": "tom1jed",
+   "slug": "tom1jed",
+   "team": "ShindeN"
   },
   {
    "nick": "SHiNE",
    "slug": "shine",
    "team": "G2 Ares"
+  },
+  {
+   "nick": "snav",
+   "slug": "snav",
+   "team": "Voca"
+  },
+  {
+   "nick": "AccuracyTG",
+   "slug": "accuracytg",
+   "team": "NEXVOID"
+  },
+  {
+   "nick": "mixer",
+   "slug": "mixer",
+   "team": "MOUZ NXT"
+  },
+  {
+   "nick": "seangares",
+   "slug": "seangares",
+   "team": "100 Thieves"
+  },
+  {
+   "nick": "clockzi",
+   "slug": "clockzi",
+   "team": "Falcons Force"
   },
   {
    "nick": "Aaron",
@@ -2639,69 +2649,9 @@
    "team": "Sangal"
   },
   {
-   "nick": "AccuracyTG",
-   "slug": "accuracytg",
-   "team": "NEXVOID"
-  },
-  {
-   "nick": "VENO",
-   "slug": "veno-serbian",
-   "team": "Falcons Force"
-  },
-  {
-   "nick": "tom1jed",
-   "slug": "tom1jed",
-   "team": "ShindeN"
-  },
-  {
-   "nick": "Nexius",
-   "slug": "nexius",
-   "team": "Nexus Gaming"
-  },
-  {
-   "nick": "upE",
-   "slug": "upe",
-   "team": "Alliance"
-  },
-  {
-   "nick": "pancc",
-   "slug": "pancc",
-   "team": "BARCA"
-  },
-  {
-   "nick": "happ",
-   "slug": "happ",
-   "team": "BARCA"
-  },
-  {
-   "nick": "Kursy",
-   "slug": "kursy",
-   "team": "Team Envy"
-  },
-  {
-   "nick": "sstiNiX",
-   "slug": "sstinix",
-   "team": "XMETA"
-  },
-  {
-   "nick": "zeRRoFIX",
-   "slug": "zerrofix",
-   "team": "Inner Circle"
-  },
-  {
-   "nick": "nut nut",
-   "slug": "nut-nut",
-   "team": "OG Esports"
-  },
-  {
-   "nick": "myltsi",
-   "slug": "myltsi",
-   "team": "HYPERSPIRIT"
-  },
-  {
-   "nick": "detr0ittJ",
-   "slug": "detr0ittj",
-   "team": "Galorys"
+   "nick": "n1cks",
+   "slug": "n1cks",
+   "team": "RED Canids Academy"
   },
   {
    "nick": "fNk",
@@ -2709,14 +2659,9 @@
    "team": "Nexus Gaming"
   },
   {
-   "nick": "zmb",
-   "slug": "zmb",
-   "team": "BARCA"
-  },
-  {
-   "nick": "timo",
-   "slug": "timo",
-   "team": "BESTIA"
+   "nick": "Boye",
+   "slug": "boye",
+   "team": "ASTRAL ESPORTS"
   },
   {
    "nick": "smekk",
@@ -2724,9 +2669,34 @@
    "team": "Glitch"
   },
   {
+   "nick": "Liazz",
+   "slug": "liazz",
+   "team": "Off Chops"
+  },
+  {
    "nick": "Qikert",
    "slug": "qikert",
    "team": "Team Spirit Academy"
+  },
+  {
+   "nick": "Kursy",
+   "slug": "kursy",
+   "team": "Team Envy"
+  },
+  {
+   "nick": "Nexius",
+   "slug": "nexius",
+   "team": "Nexus Gaming"
+  },
+  {
+   "nick": "sstiNiX",
+   "slug": "sstinix",
+   "team": "XMETA"
+  },
+  {
+   "nick": "tenzy",
+   "slug": "tenzy",
+   "team": "magic"
   },
   {
    "nick": "dexter",
@@ -2734,19 +2704,9 @@
    "team": "Off Chops"
   },
   {
-   "nick": "Blytz",
-   "slug": "blytz",
-   "team": "INFINITE ESPORTS"
-  },
-  {
-   "nick": "Yoghi",
-   "slug": "yoghi",
-   "team": "Team Vitality Academy"
-  },
-  {
-   "nick": "podi",
-   "slug": "podi",
-   "team": "Fokus Clan"
+   "nick": "pancc",
+   "slug": "pancc",
+   "team": "BARCA"
   },
   {
    "nick": "xerolte",
@@ -2754,13 +2714,93 @@
    "team": "NEXVOID"
   },
   {
+   "nick": "myltsi",
+   "slug": "myltsi",
+   "team": "HYPERSPIRIT"
+  },
+  {
+   "nick": "Yoghi",
+   "slug": "yoghi",
+   "team": "Team Vitality Academy"
+  },
+  {
+   "nick": "happ",
+   "slug": "happ",
+   "team": "BARCA"
+  },
+  {
+   "nick": "nut nut",
+   "slug": "nut-nut",
+   "team": "OG Esports"
+  },
+  {
+   "nick": "righi",
+   "slug": "righi",
+   "team": "ODDIK"
+  },
+  {
+   "nick": "Icarus",
+   "slug": "icarus",
+   "team": "Rebels Gaming"
+  },
+  {
+   "nick": "Vacancy",
+   "slug": "vacancy",
+   "team": "The Last Resort"
+  },
+  {
+   "nick": "deemO",
+   "slug": "deemo",
+   "team": "Yawara"
+  },
+  {
+   "nick": "zeRRoFIX",
+   "slug": "zerrofix",
+   "team": "Inner Circle"
+  },
+  {
+   "nick": "laser",
+   "slug": "laser",
+   "team": "KRÜ Esports"
+  },
+  {
    "nick": "Folke",
    "slug": "folke",
    "team": "Prestige"
   },
   {
-   "nick": "tenzy",
-   "slug": "tenzy",
+   "nick": "kraghen",
+   "slug": "kraghen",
+   "team": "9INE"
+  },
+  {
+   "nick": "zmb",
+   "slug": "zmb",
+   "team": "BARCA"
+  },
+  {
+   "nick": "b0RUP",
+   "slug": "b0rup",
+   "team": "MASONIC"
+  },
+  {
+   "nick": "cptkurtka023",
+   "slug": "cptkurtka023",
+   "team": "Inner Circle"
+  },
+  {
+   "nick": "VLDN",
+   "slug": "vldn",
+   "team": "Hype Tech"
+  },
+  {
+   "nick": "podi",
+   "slug": "podi",
+   "team": "Fokus Clan"
+  },
+  {
+   "nick": "MaSvAl",
+   "slug": "masval",
    "team": "magic"
   },
   {
@@ -2769,54 +2809,9 @@
    "team": "ALKA"
   },
   {
-   "nick": "Vacancy",
-   "slug": "vacancy",
-   "team": "The Last Resort"
-  },
-  {
    "nick": "zock9",
    "slug": "zock9",
    "team": "BORRACHEIROS"
-  },
-  {
-   "nick": "VLDN",
-   "slug": "vldn",
-   "team": "Hype Tech"
-  },
-  {
-   "nick": "laser",
-   "slug": "laser",
-   "team": "KRÜ Esports"
-  },
-  {
-   "nick": "starplajerz",
-   "slug": "starplajerz",
-   "team": "Balkan Outlaws"
-  },
-  {
-   "nick": "Icarus",
-   "slug": "icarus",
-   "team": "Rebels Gaming"
-  },
-  {
-   "nick": "b0RUP",
-   "slug": "b0rup",
-   "team": "MASONIC"
-  },
-  {
-   "nick": "Jonji",
-   "slug": "jonji",
-   "team": "Elusive"
-  },
-  {
-   "nick": "deemO",
-   "slug": "deemo",
-   "team": "Yawara"
-  },
-  {
-   "nick": "Lekr0",
-   "slug": "lekr0",
-   "team": "Johnny Speeds"
   },
   {
    "nick": "synyx",
@@ -2824,9 +2819,9 @@
    "team": "LUNTIKI"
   },
   {
-   "nick": "freshie",
-   "slug": "freshie",
-   "team": "SportsBetExpert"
+   "nick": "Blytz",
+   "slug": "blytz",
+   "team": "INFINITE ESPORTS"
   },
   {
    "nick": "AdrieN",
@@ -2834,24 +2829,14 @@
    "team": "Nordic Partners Gaming"
   },
   {
-   "nick": "kraghen",
-   "slug": "kraghen",
-   "team": "9INE"
+   "nick": "freshie",
+   "slug": "freshie",
+   "team": "SportsBetExpert"
   },
   {
-   "nick": "Liazz",
-   "slug": "liazz",
-   "team": "Off Chops"
-  },
-  {
-   "nick": "cptkurtka023",
-   "slug": "cptkurtka023",
-   "team": "Inner Circle"
-  },
-  {
-   "nick": "xenn",
-   "slug": "xenn",
-   "team": "BIG"
+   "nick": "starplajerz",
+   "slug": "starplajerz",
+   "team": "Balkan Outlaws"
   },
   {
    "nick": "proSHOW",
@@ -2859,29 +2844,9 @@
    "team": "ALKA"
   },
   {
-   "nick": "Girafffe",
-   "slug": "girafffe",
-   "team": "The Last Resort"
-  },
-  {
    "nick": "stadodo",
    "slug": "stadodo",
    "team": "Rebels Gaming"
-  },
-  {
-   "nick": "righi",
-   "slug": "righi",
-   "team": "ODDIK"
-  },
-  {
-   "nick": "Grashog",
-   "slug": "grashog",
-   "team": "GamerLegion"
-  },
-  {
-   "nick": "Cabbi",
-   "slug": "cabbi",
-   "team": "Sashi"
   },
   {
    "nick": "Chay",
@@ -2889,9 +2854,9 @@
    "team": "RED Canids"
   },
   {
-   "nick": "naitte",
-   "slug": "naitte",
-   "team": "Turma do Pagode"
+   "nick": "xenn",
+   "slug": "xenn",
+   "team": "BIG"
   },
   {
    "nick": "Qlocuu",
@@ -2899,44 +2864,34 @@
    "team": "Betclic Apogee"
   },
   {
-   "nick": "Wolffe",
-   "slug": "wolffe",
-   "team": "Chicken Coop"
-  },
-  {
    "nick": "k4nfuz",
    "slug": "k4nfuz",
-   "team": "Sparta"
+   "team": "Lunacy Team"
   },
   {
-   "nick": "nawwk",
-   "slug": "nawwk",
-   "team": "Johnny Speeds"
+   "nick": "Grashog",
+   "slug": "grashog",
+   "team": "GamerLegion"
   },
   {
-   "nick": "ERSIN",
-   "slug": "ersin",
-   "team": "aimclub"
+   "nick": "Jonji",
+   "slug": "jonji",
+   "team": "Elusive"
+  },
+  {
+   "nick": "Cabbi",
+   "slug": "cabbi",
+   "team": "Sashi"
+  },
+  {
+   "nick": "naitte",
+   "slug": "naitte",
+   "team": "Turma do Pagode"
   },
   {
    "nick": "t9rnay",
    "slug": "t9rnay",
    "team": "Low Cortisol"
-  },
-  {
-   "nick": "Pimp",
-   "slug": "pimp",
-   "team": "00Nation"
-  },
-  {
-   "nick": "Kind0",
-   "slug": "kind0",
-   "team": "Hype Tech"
-  },
-  {
-   "nick": "choiv7",
-   "slug": "choiv7",
-   "team": "Drama Esports"
   },
   {
    "nick": "Zesta",
@@ -2949,19 +2904,29 @@
    "team": "SemperFi"
   },
   {
-   "nick": "Alisson",
-   "slug": "alisson",
-   "team": "BARCA"
+   "nick": "nawwk",
+   "slug": "nawwk",
+   "team": "Johnny Speeds"
   },
   {
-   "nick": "MaSvAl",
-   "slug": "masval",
-   "team": "magic"
+   "nick": "ERSIN",
+   "slug": "ersin",
+   "team": "aimclub"
   },
   {
-   "nick": "Altekz",
-   "slug": "altekz",
-   "team": "STATE Esport"
+   "nick": "Wolffe",
+   "slug": "wolffe",
+   "team": "Chicken Coop"
+  },
+  {
+   "nick": "Pimp",
+   "slug": "pimp",
+   "team": "00Nation"
+  },
+  {
+   "nick": "Girafffe",
+   "slug": "girafffe",
+   "team": "The Last Resort"
   },
   {
    "nick": "divine",
@@ -2969,39 +2934,24 @@
    "team": "BARCA"
   },
   {
-   "nick": "AyeZ",
-   "slug": "ayez",
-   "team": "Wave Esports"
+   "nick": "choiv7",
+   "slug": "choiv7",
+   "team": "Drama Esports"
   },
   {
-   "nick": "Lack1",
-   "slug": "lack1",
-   "team": "FORZE Reload"
+   "nick": "GaBi",
+   "slug": "gabi",
+   "team": "MIBR fe"
   },
   {
-   "nick": "tele",
-   "slug": "tele",
-   "team": "Yawara"
+   "nick": "Altekz",
+   "slug": "altekz",
+   "team": "STATE Esport"
   },
   {
-   "nick": "OWNER",
-   "slug": "owner",
-   "team": "Basement Boys"
-  },
-  {
-   "nick": "nosraC",
-   "slug": "nosrac",
-   "team": "Voca"
-  },
-  {
-   "nick": "Cjoffo",
-   "slug": "cjoffo",
+   "nick": "Kind0",
+   "slug": "kind0",
    "team": "Hype Tech"
-  },
-  {
-   "nick": "nyezin",
-   "slug": "nyezin",
-   "team": "RUSH GAMING"
   },
   {
    "nick": "jresy",
@@ -3009,14 +2959,14 @@
    "team": "PCIFIC Esports"
   },
   {
-   "nick": "tein",
-   "slug": "tein",
-   "team": "PURE"
+   "nick": "sFade8",
+   "slug": "sfade8",
+   "team": "magic"
   },
   {
-   "nick": "TjP",
-   "slug": "tjp",
-   "team": "THUNDER dOWNUNDER"
+   "nick": "tele",
+   "slug": "tele",
+   "team": "Yawara"
   },
   {
    "nick": "SELLTER",
@@ -3029,19 +2979,14 @@
    "team": "Partizan Esports"
   },
   {
-   "nick": "KWERTZZ",
-   "slug": "kwertzz",
-   "team": "UNiTY ESPORTS"
+   "nick": "Cjoffo",
+   "slug": "cjoffo",
+   "team": "Hype Tech"
   },
   {
-   "nick": "Fruitcupx",
-   "slug": "fruitcupx",
-   "team": "Chicken Coop"
-  },
-  {
-   "nick": "yepz",
-   "slug": "yepz",
-   "team": "Case Esports"
+   "nick": "nyezin",
+   "slug": "nyezin",
+   "team": "RUSH GAMING"
   },
   {
    "nick": "poppins",
@@ -3049,9 +2994,14 @@
    "team": "MIBR fe"
   },
   {
-   "nick": "Neqy",
-   "slug": "neqy",
-   "team": "ASTRAL ESPORTS"
+   "nick": "Alisson",
+   "slug": "alisson",
+   "team": "BARCA"
+  },
+  {
+   "nick": "gtw",
+   "slug": "gtw",
+   "team": "paiN Gaming"
   },
   {
    "nick": "daps",
@@ -3059,14 +3009,69 @@
    "team": "NRG"
   },
   {
+   "nick": "Lack1",
+   "slug": "lack1",
+   "team": "FORZE Reload"
+  },
+  {
+   "nick": "OWNER",
+   "slug": "owner",
+   "team": "Basement Boys"
+  },
+  {
+   "nick": "KWERTZZ",
+   "slug": "kwertzz",
+   "team": "UNiTY ESPORTS"
+  },
+  {
+   "nick": "hazr",
+   "slug": "hazr",
+   "team": "SemperFi"
+  },
+  {
+   "nick": "AyeZ",
+   "slug": "ayez",
+   "team": "Wave Esports"
+  },
+  {
+   "nick": "tein",
+   "slug": "tein",
+   "team": "PURE"
+  },
+  {
+   "nick": "ritchiE",
+   "slug": "ritchie",
+   "team": "Project G"
+  },
+  {
+   "nick": "nosraC",
+   "slug": "nosrac",
+   "team": "Voca"
+  },
+  {
+   "nick": "yepz",
+   "slug": "yepz",
+   "team": "Case Esports"
+  },
+  {
+   "nick": "M1key",
+   "slug": "m1key",
+   "team": "UNiTY ESPORTS"
+  },
+  {
+   "nick": "manguss",
+   "slug": "manguss",
+   "team": "Dynamo Eclot"
+  },
+  {
+   "nick": "tiziaN",
+   "slug": "tizian",
+   "team": "Nordic Partners Gaming"
+  },
+  {
    "nick": "sL1m3",
    "slug": "sl1m3",
    "team": "STATE Esport"
-  },
-  {
-   "nick": "reiko",
-   "slug": "reiko",
-   "team": "Walczaki"
   },
   {
    "nick": "majky",
@@ -3079,46 +3084,6 @@
    "team": "UNiTY ESPORTS"
   },
   {
-   "nick": "hazr",
-   "slug": "hazr",
-   "team": "SemperFi"
-  },
-  {
-   "nick": "M1key",
-   "slug": "m1key",
-   "team": "UNiTY ESPORTS"
-  },
-  {
-   "nick": "bekker",
-   "slug": "bekker",
-   "team": "Spectre"
-  },
-  {
-   "nick": "GaBi",
-   "slug": "gabi",
-   "team": "MIBR fe"
-  },
-  {
-   "nick": "OLGA",
-   "slug": "olga",
-   "team": "MIBR fe"
-  },
-  {
-   "nick": "sFade8",
-   "slug": "sfade8",
-   "team": "magic"
-  },
-  {
-   "nick": "FreeZe",
-   "slug": "freeze",
-   "team": "AM Gaming"
-  },
-  {
-   "nick": "DARE",
-   "slug": "dare",
-   "team": "Voca"
-  },
-  {
    "nick": "zock",
    "slug": "zock",
    "team": "Bounty Hunters"
@@ -3129,8 +3094,58 @@
    "team": "ShindeN"
   },
   {
+   "nick": "bekker",
+   "slug": "bekker",
+   "team": "Spectre"
+  },
+  {
    "nick": "yungher",
    "slug": "yungher",
+   "team": "MIBR fe"
+  },
+  {
+   "nick": "Neqy",
+   "slug": "neqy",
+   "team": "ASTRAL ESPORTS"
+  },
+  {
+   "nick": "NaToSaphiX",
+   "slug": "natosaphix",
+   "team": "Falcons Force"
+  },
+  {
+   "nick": "nython",
+   "slug": "nython",
+   "team": "Galorys"
+  },
+  {
+   "nick": "FreeZe",
+   "slug": "freeze",
+   "team": "AM Gaming"
+  },
+  {
+   "nick": "cej0t",
+   "slug": "cej0t",
+   "team": "ASTRAL ESPORTS"
+  },
+  {
+   "nick": "kwezz",
+   "slug": "kwezz",
+   "team": "STATE Esport"
+  },
+  {
+   "nick": "DARE",
+   "slug": "dare",
+   "team": "Voca"
+  },
+  {
+   "nick": "andr1x",
+   "slug": "andr1x",
+   "team": "Drama Esports"
+  },
+  {
+   "nick": "OLGA",
+   "slug": "olga",
    "team": "MIBR fe"
   },
   {
@@ -3139,39 +3154,9 @@
    "team": "Bounty Hunters"
   },
   {
-   "nick": "NaToSaphiX",
-   "slug": "natosaphix",
-   "team": "Falcons Force"
-  },
-  {
-   "nick": "tiziaN",
-   "slug": "tizian",
-   "team": "Nordic Partners Gaming"
-  },
-  {
-   "nick": "manguss",
-   "slug": "manguss",
-   "team": "Dynamo Eclot"
-  },
-  {
    "nick": "j0w",
    "slug": "j0w",
    "team": "Yawara"
-  },
-  {
-   "nick": "nython",
-   "slug": "nython",
-   "team": "Galorys"
-  },
-  {
-   "nick": "ritchiE",
-   "slug": "ritchie",
-   "team": "Project G"
-  },
-  {
-   "nick": "kwezz",
-   "slug": "kwezz",
-   "team": "STATE Esport"
   },
   {
    "nick": "bevve",
@@ -3179,24 +3164,29 @@
    "team": "The Last Resort"
   },
   {
-   "nick": "andr1x",
-   "slug": "andr1x",
-   "team": "Drama Esports"
-  },
-  {
    "nick": "ADDICT",
    "slug": "addict",
    "team": "SemperFi"
   },
   {
-   "nick": "nbqq",
-   "slug": "nbqq",
-   "team": "BRUTE"
+   "nick": "Fruitcupx",
+   "slug": "fruitcupx",
+   "team": "Chicken Coop"
+  },
+  {
+   "nick": "urban0",
+   "slug": "urban0",
+   "team": "Bounty Hunters"
   },
   {
    "nick": "hfah",
    "slug": "hfah",
    "team": "HYPERSPIRIT"
+  },
+  {
+   "nick": "Dani",
+   "slug": "dani",
+   "team": "MIBR fe"
   },
   {
    "nick": "lash",
@@ -3209,54 +3199,19 @@
    "team": "Glitch"
   },
   {
-   "nick": "SZPERO",
-   "slug": "szpero",
-   "team": "Venom"
-  },
-  {
    "nick": "delle",
    "slug": "delle",
    "team": "AM Gaming"
   },
   {
-   "nick": "Dani",
-   "slug": "dani",
-   "team": "MIBR fe"
+   "nick": "reiko",
+   "slug": "reiko",
+   "team": "Walczaki"
   },
   {
-   "nick": "lcf",
-   "slug": "lcf",
-   "team": "TropiCaos"
-  },
-  {
-   "nick": "urban0",
-   "slug": "urban0",
-   "team": "Bounty Hunters"
-  },
-  {
-   "nick": "patrenzo",
-   "slug": "patrenzo",
-   "team": "Team Vitality Academy"
-  },
-  {
-   "nick": "gtw",
-   "slug": "gtw",
-   "team": "paiN Gaming"
-  },
-  {
-   "nick": "MiQ",
-   "slug": "miq",
-   "team": "NEXVOID"
-  },
-  {
-   "nick": "Q-Q",
-   "slug": "q-q",
-   "team": "HYPERSPIRIT"
-  },
-  {
-   "nick": "cej0t",
-   "slug": "cej0t",
-   "team": "ASTRAL ESPORTS"
+   "nick": "nbqq",
+   "slug": "nbqq",
+   "team": "BRUTE"
   },
   {
    "nick": "leen",
@@ -3264,14 +3219,39 @@
    "team": "Leo Team"
   },
   {
-   "nick": "Drop",
-   "slug": "drop-canadian",
-   "team": "Chicken Coop"
+   "nick": "kade0",
+   "slug": "kade0",
+   "team": "HOTU"
+  },
+  {
+   "nick": "SZPERO",
+   "slug": "szpero",
+   "team": "Venom"
+  },
+  {
+   "nick": "frontales",
+   "slug": "frontales",
+   "team": "HOTU"
   },
   {
    "nick": "superflik",
    "slug": "superflik",
    "team": "MASQ"
+  },
+  {
+   "nick": "patrenzo",
+   "slug": "patrenzo",
+   "team": "Team Vitality Academy"
+  },
+  {
+   "nick": "MiQ",
+   "slug": "miq",
+   "team": "NEXVOID"
+  },
+  {
+   "nick": "Drop",
+   "slug": "drop-canadian",
+   "team": "Chicken Coop"
   },
   {
    "nick": "matios",
@@ -3284,14 +3264,29 @@
    "team": "LAG"
   },
   {
+   "nick": "lcf",
+   "slug": "lcf",
+   "team": "TropiCaos"
+  },
+  {
+   "nick": "Q-Q",
+   "slug": "q-q",
+   "team": "HYPERSPIRIT"
+  },
+  {
+   "nick": "Porya",
+   "slug": "porya",
+   "team": "QUAZAR"
+  },
+  {
    "nick": "Skejs",
    "slug": "skejs",
    "team": "Spectre"
   },
   {
-   "nick": "f4stzin",
-   "slug": "f4stzin",
-   "team": "Game Hunters"
+   "nick": "Brain47",
+   "slug": "brain47",
+   "team": "Betclic Apogee"
   },
   {
    "nick": "sNx",
@@ -3304,9 +3299,9 @@
    "team": "Hype Tech"
   },
   {
-   "nick": "fREQ",
-   "slug": "freq",
-   "team": "MEIA NOITE"
+   "nick": "dwushka",
+   "slug": "dwushka",
+   "team": "HOTU"
   },
   {
    "nick": "bsd",
@@ -3319,34 +3314,14 @@
    "team": "EAC"
   },
   {
-   "nick": "Brain47",
-   "slug": "brain47",
-   "team": "Betclic Apogee"
-  },
-  {
-   "nick": "Porya",
-   "slug": "porya",
-   "team": "QUAZAR"
-  },
-  {
-   "nick": "frontales",
-   "slug": "frontales",
-   "team": "HOTU"
-  },
-  {
-   "nick": "dwushka",
-   "slug": "dwushka",
-   "team": "HOTU"
+   "nick": "fREQ",
+   "slug": "freq",
+   "team": "MEIA NOITE"
   },
   {
    "nick": "Ciocardau",
    "slug": "ciocardau",
    "team": "Balkan Outlaws"
-  },
-  {
-   "nick": "kade0",
-   "slug": "kade0",
-   "team": "HOTU"
   },
   {
    "nick": "oyesil",
